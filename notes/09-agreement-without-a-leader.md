@@ -384,6 +384,8 @@ runs one way. The user's challenge requires that this not be confused with leade
 - **Authority (authorisation):** j's will on a matter is to stay within i's (08 §5.2, §5.7).
 - **Leadership:** sole difference-making on a matter (09.DEF3).
 
+*(Row "rank without direction" corrected in 10.REV1.)*
+
 **09.CEX2 (these are independent).**
 
 | Has | Lacks | Model |
@@ -418,6 +420,8 @@ Recorded so that the correction does not overshoot.
    correction relocates those verses: they are to be modelled as **cases within** the symmetric
    framework, not used to define it. Whether they describe direction, authority or leadership (§8) is
    still open.
+*(Qualified in 10.REV3: only under an imposed requirement of resolute decision.)*
+
 4. **A leader may sometimes be the only available anchor.** 09.THM2(b) shows that some tie-breaking is
    unavoidable when the agreement set has symmetric options. When no shared convention or chance
    device exists, one party's choice may be the only resource. Leadership is then contingent but not

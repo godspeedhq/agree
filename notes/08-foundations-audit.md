@@ -603,6 +603,7 @@ does not. ∎
    only for individuation by *different symmetric* relations; six for a single symmetric relation.
    Which regime applies depends on what relations the theory admits. This is recorded because the user
    asked that any significance of number emerge from the mathematics, if it has any.
+   *(Qualified in 10.REV2: irreflexive symmetric relations ground numerical distinctness.)*
 3. **Symmetric relations express unity; they cannot express distinction between two.** In the texts:
    mutual indwelling ("I in thee"), mutual possession (17:10), mutual knowledge (10:15) and love in both
    directions (3:35, 14:31) are symmetric. Sending, giving, showing and "proceeding from" are

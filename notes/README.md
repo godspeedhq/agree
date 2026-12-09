@@ -54,9 +54,11 @@ refer back precisely.
 - [07 — Breach and restoration](07-breach-and-restoration.md)
 - [08 — Audit of the foundations](08-foundations-audit.md)
 - [09 — Agreement without a leader](09-agreement-without-a-leader.md)
+- [10 — Direction, rank, authority, leadership; distinguishing; must there be a decision?](10-direction-rank-authority-decision.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
-a leader is treated as a special case, not as the definition.
+a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither
+symmetry nor asymmetry is foundational; the theory must represent both without privileging either.
 
 See also the [glossary of terms and notation](GLOSSARY.md). Each stage now begins with a plain-language summary.
 

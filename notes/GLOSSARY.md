@@ -119,6 +119,24 @@ listen to that person. Nobody assigns it.
 and tracks another's will. Joint agreement (J1–J5): the outcome fits *everyone's* will and responds to
 each.
 
+**Direction, rank, authority, leadership** [09, 10] — Direction: a relation that runs one way
+(giving). Rank: one is greater than another. Authority: one has committed to keep its will within
+another's. Leadership: one is the only party whose will makes a difference. Most of these do not imply
+one another (10.CEX1). *Example:* A leads on cooking and B on travel. There is leadership, but no rank.
+
+**Discernibility: absolute, relative, weak** [10] — Absolute: some property holds of one and not the
+other. Relative: some relation runs from one to the other but not back. Weak: some relation that
+nothing bears to itself holds between them. *Example:* two points one metre apart are weakly
+discernible. "Is one metre from" shows there are two, but not which is which.
+
+**Default; abstention; deferral** [10] — The default is what happens when no choice is made; time
+always moves on. Abstention is choosing the default. Deferral is keeping the choice open for later.
+*Example:* not deciding where to eat until the restaurants close means the default (eating at home)
+happens.
+
+**Resolute rule** [10] — A rule that always picks exactly one real option. It cannot also treat all
+parties alike and all options alike (10.THM8).
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
