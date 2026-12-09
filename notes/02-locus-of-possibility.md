@@ -2,6 +2,10 @@
 
 *Stage 2. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> "The same will" is ambiguous. It could mean two identical copies, or one will shared by two. By content alone, mathematics cannot tell these apart; the difference lies in what *could* happen (copies can come apart). *Example:* two people making one object, one choosing its colour and the other its shape, are each free and can never conflict. A pair who can only ever vary *together* is different. This gives options α, β and γ, distinguished by where freedom lives: nowhere, in the whole, or in each part.
+
 **Aim.** The user asks that "sameness of will" and "compatibility of distinct wills" not be
 assumed, but that the distinction itself be investigated, and that other options be sought.
 This stage (i) records revisions forced by the user's clarification, (ii) records the textual

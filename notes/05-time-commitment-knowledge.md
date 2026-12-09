@@ -2,6 +2,10 @@
 
 *Stage 5. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> Time is added. If you act on instructions received earlier, you are safe only if the instruction-giver does not withdraw what was allowed, so authority carries an obligation. Agreement in action does not need equal knowledge. Among equals, weighting self and other equally is the only symmetric weighting that guarantees agreement. A relationship and someone's belief about it can come apart. *Example:* a servant left in charge, not knowing when the master returns, is safe acting in ways the master accepts whenever he comes. (Challenge 2 at the end is later found overstated, in 06.)
+
 **Aim.** 04.REV2 judged the static setting inadequate. This stage introduces time, as little as
 possible, and uses it to examine:
 1. agreement when acting on what was *heard* (a lag) — this leads to a first structural notion of

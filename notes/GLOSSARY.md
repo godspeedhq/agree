@@ -1,0 +1,133 @@
+# Glossary of terms and notation
+
+Maintained alongside the research log. Each entry gives a plain meaning, the notation and, where
+possible, a small example. The stage where a term was introduced is in brackets.
+
+## Basic notation
+
+| Symbol | Read as | Meaning and example |
+|---|---|---|
+| {a, b, c} | "the set containing a, b, c" | A collection, where order and repetition don't matter. {red, green} = {green, red}. |
+| x ∈ A | "x is in A" | Membership. red ∈ {red, green}. |
+| A ⊆ B | "A is a subset of B" | Everything in A is also in B. {red} ⊆ {red, green}. |
+| A ⊊ B | "A is a proper subset of B" | A ⊆ B and B has something A lacks. |
+| A ∩ B | "A intersect B" | What is in both. {1,2} ∩ {2,3} = {2}. |
+| ⋂𝓛 | "the intersection of the family 𝓛" | What is in *every* set of the family 𝓛. |
+| ∅ | "the empty set" | The set with nothing in it. |
+| A × B, ∏ | "product" | All pairs (or tuples) with one part from each set. {0,1} × {x,y} = {(0,x),(0,y),(1,x),(1,y)}. |
+| f : A → B | "f is a function from A to B" | A rule giving exactly one output in B for each input in A. s : {red, amber, green} → {stop, wait, go}. |
+| f ∘ g | "f after g" | Composition: first apply g, then f. |
+| ∀, ∃ | "for all", "there exists" | Quantifiers. |
+| ⇒, ⇔, iff | "implies", "if and only if" | Logical connectives. "A iff B" means each implies the other. |
+| ∎ | "end of proof" | |
+| ℝ | "the real numbers" | Ordinary numbers on a line, such as 0, −1.5, π. |
+| argmax | "the argument that maximises" | The option(s) with the highest score. argmax of {x: 3, y: 5} is y. |
+
+## Concepts
+
+**Anchor** [08] — An input that is not itself another party's choice. Without one, "I choose what you
+choose and you choose what I choose" settles nothing (08.THM1). *Example:* two friends who will each
+"go wherever the other goes" need a fixed point such as "unless one names a place", or they never
+move.
+
+**Automorphism; rigid** [08] — An automorphism is a relabelling of the entities that leaves every
+property and relation unchanged. A structure is *rigid* if no relabelling except "do nothing" works.
+*Example:* two identical twins standing side by side can be swapped without changing anything, so the
+structure is not rigid. If one is the other's teacher, swapping changes who teaches whom, so it is
+rigid.
+
+**Bijection; one-to-one** [01] — A function is *one-to-one* (injective) if different inputs give
+different outputs. A *bijection* pairs two sets off exactly.
+
+**Branching structure; history** [08] — A tree of moments. Each branch, called a *history*, is one way
+things could go. At each moment each agent's options are marked (its *choice partition*), as is what it
+can and cannot tell apart (its *information partition*). This is the setting of stit theory.
+
+**Choice partition** [08] — At a moment, the possible futures are grouped by an agent's available
+choices. Picking a choice narrows the future to one group; others and chance decide which history
+within the group occurs.
+
+**Co-determined** [01] — Entities whose responses each fully reveal the others' (equal kernels).
+*Example:* a traffic light's word ("stop/wait/go") and a driver's action ("halt/slow/move").
+
+**Common prior** [06] — A shared probability assignment over scenarios.
+
+**Compatibility** [00, 01] — Positions that could all be true together. *Example:* "not both p and q",
+"p" and "q" are pairwise compatible but not jointly compatible.
+
+**Compliance** [08] — An act lying inside another's will (condition G1 only). Not yet genuine
+agreement; see *genuine agreement*.
+
+**Contingent / necessary** [02] — Contingent: true but could have been otherwise. Necessary: true in
+every possibility under consideration.
+
+**Counterfactual; counterpossible** [00, 04] — A counterfactual asks what *would* have happened had
+things been different. A counterpossible asks about a situation that is *not possible* in the model.
+
+**Equivalence relation; partition** [01] — A way of grouping things that is reflexive, symmetric and
+transitive. It splits a set into non-overlapping groups (a *partition*). *Example:* grouping days by
+weekday.
+
+**Execution, origin, authorisation** [08] — Three senses of "source". *Execution*: who does it.
+*Origin*: whose earlier choice made the difference. *Authorisation*: whose will permits it.
+*Example:* a soldier fires (execution) on a general's order (origin) under a law (authorisation).
+
+**Extensional** [02] — Two mathematical objects with the same content are the same object. Two functions
+that give the same output for every input are one function.
+
+**Factive** [05] — Knowledge is factive: you cannot know something false. Belief is not factive.
+
+**Fixed point** [04, 06, 08] — A value left unchanged by a rule. "Choose what the other chooses" has
+every common choice as a fixed point.
+
+**Genuine agreement in act** [08] — Compliance (G1) plus agency (G2), tracking the other's choice (G3),
+awareness (G4) and absence of duress (G5).
+
+**Kernel** [01] — The record of which circumstances an entity treats alike. A finer kernel means it
+discerns more.
+
+**Lexicographic** [04] — Ranking by a first criterion, using a second only to break ties, as in
+dictionary order.
+
+**Modal** [02] — Concerning possibility and necessity: what *could* or *must* be.
+
+**Monotone** [07] — Only ever growing, or only ever shrinking. Under perfect recall, knowledge is
+monotone.
+
+**Perfect recall** [07] — An agent never forgets what it has observed.
+
+**Positive affine transformation** [06] — Rescaling a score by a·u + c with a > 0. It changes the units,
+not the ranking or attitudes to risk. *Example:* Celsius to Fahrenheit.
+
+**Preorder; partial order** [01, 03] — A preorder is a reflexive, transitive comparison in which two
+different things may tie. A partial order also forbids ties between different things.
+
+**Primitive** [all] — A notion taken as given, not defined from others.
+
+**Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
+
+**Symmetric / one-directional relation** [08] — Symmetric: if a relates to b, then b relates to a ("is
+a sibling of"). One-directional: a relates to b but not b to a ("is a parent of").
+
+## Symbols used in the notes
+
+| Symbol | Meaning | Stage |
+|---|---|---|
+| Ω | set of scenarios or circumstances | 01 |
+| sᵢ, Sᵢ | entity i's response function; its set of possible outputs | 01 |
+| ker s | kernel of s | 01 |
+| W, ⟦x⟧ | worlds; the worlds consistent with output x | 01 |
+| P | joint possibility space | 02 |
+| α, β, γ, ε | options: no alternatives; one will (linked); compatible wills (independent); priority | 02, 04 |
+| Src | source set (later split into execution, origin and authorisation) | 04, 08 |
+| X | set of possible outcomes | 04 |
+| L, Lₜ | a (leader's) will: the outcomes it admits (at time t) | 04, 05 |
+| u, uᵢ | evaluation: how an agent ranks or scores outcomes | 04 |
+| 𝓛ₜ | the wills an agent considers possible at t | 05 |
+| Next(L), Cap(L) | wills still open after commitments; wills the agent is capable of | 05, 06 |
+| K | commitment: the acts or wills an agent binds itself to | 07 |
+| Pᵢ, Bᵢ | information set; belief set | 05 |
+| [R] | the set of states in which a relationship R holds | 05, 07 |
+| λ | degree of regard for the other's whole good | 06 |
+| b | base good: what an agent cares about on its own account | 06 |
+| T | times {0, 1, 2, …} | 05 |

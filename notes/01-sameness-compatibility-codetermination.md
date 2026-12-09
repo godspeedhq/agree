@@ -2,6 +2,10 @@
 
 *Stage 1. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> Each entity is modelled by how it responds across circumstances. Three ideas are compared: giving the *same* response, giving *compatible* responses, and being *co-determined* (each one's responses fully reveal the other's). *Example:* at a traffic light one party says "stop / wait / go" and another does "halt / slow / move". The roles differ, yet the two are perfectly bound together, and neither ranks above the other. The key negative result: someone who always does the *opposite* is just as tightly bound. Being bound together is not being one.
+
 **Aim.** Examine sameness and compatibility independently (as instructed in 00 §4), look
 for further candidate notions, and test whether distinct entities with different functions
 and capabilities can stand in an *intrinsic* unity, as opposed to a negotiated one.
@@ -276,7 +280,7 @@ what was found. 00.OPEN2 receives a provisional answer (ASM1, index), flagged as
 - **01.OPEN1** What supplies "shared direction" in general? Readings into a common world
   (DEF5) are one option. Evaluation (each entity *values* outcomes) is another, and is
   where "recognition of another's good" and "absence of rivalry" might live.
-- **01.OPEN2** *Internal vs external source.* Two accurate clocks are co-determined, but by
+- **01.OPEN2** *Internal vs external source.* *(Partly answered in 08.REV7 via interventional tracking, G3.)* Two accurate clocks are co-determined, but by
   an *external* common cause (time), not an internal unity. Is there a structural difference
   between "bound by a shared nature" and "bound by tracking the same outside thing"? The
   setting cannot yet tell them apart.

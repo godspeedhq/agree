@@ -2,6 +2,10 @@
 
 *Stage 7. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> After a breach, restoration is always *forward*, never a return to the earlier state, because memory remains. A relationship defined by an unbroken record can never be restored; one defined by present commitments can. Forgiveness can be read as choosing not to let the future depend on the past. One party cannot complete the restoration of a relationship damaged on both sides, though it can make restoration possible. Identity must rest on something the change does not touch. *Example:* after a betrayal, trust of the form "he cannot" is gone for good; trust of the form "he will not" can be rebuilt.
+
 **Questions (user, plus 05.OPEN5).**
 1. What exactly is broken in a breach?
 2. Can agreement break without the relationship breaking?
@@ -364,6 +368,6 @@ envisages a relationship that is not restored but **changed** ("as an heathen ma
   be justified structurally, or is it a primitive choice?
 - **07.OPEN4** An evaluation of relationships themselves (ARG3): needed to say when restoration is good.
   Does it reduce to the legitimacy criteria of 06.CEX1 (G, C, W)?
-- **07.OPEN5** Three-party breach. Joseph's brothers attributed his restraint to their father. How do
+- **07.OPEN5** Three-party breach. *(Withdrawn as a research direction in 08.REV5.)* Joseph's brothers attributed his restraint to their father. How do
   breach and restoration behave when a third party is a source of one party's restraint? (This is the
   first place where more than two participants appear essential since 00.CEX1.)

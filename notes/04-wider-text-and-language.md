@@ -2,6 +2,10 @@
 
 *Stage 4. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> The Greek shows that "of himself" in John 5:19, 5:30 and 10:18 is a single phrase, and that the "power" of 10:18 is *authority*, not ability. Passages that challenge the account (Mark 13:32, Gethsemane, "forsaken") are brought in. A new option, *priority*, is introduced: one party can genuinely want something else yet choose within another's will. *Example:* a friend picks a restaurant from a list the partner has approved. Mutual total deference can fail, as in "The Gift of the Magi". (Parts of this stage are revised in 05 and 08.)
+
 **Aim.** At the user's instruction (answer to 03.OPEN1/OPEN2):
 - use the full chapter context **and** other relevant passages, especially those that challenge
   or complicate emerging readings;
@@ -132,6 +136,8 @@ All `[PHIL]` (what the text says, and which earlier entry it presses on). KJV ve
   S ∈ Src(*a*), and Src(*a*) ∩ Outsiders = ∅.
 - R3 (10:18): the act is commanded by the Father. Under R1 the Father is a source of every act of the
   Son's, so also of this one.
+
+*(Conclusion "joint sourcing forced" withdrawn in 08.REV1: Src splits into execution, origin, authorisation.)*
 
 **04.THM1.** If Src(*a*) ⊆ {F, S} ∪ Outsiders and R1–R2 hold for the act of 10:18, then
 Src(*a*) = {F, S}.

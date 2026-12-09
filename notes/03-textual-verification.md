@@ -2,6 +2,10 @@
 
 *Stage 3. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> The Scripture quotations were checked against the fetched KJV, and the full chapters were read. Verses that complicate the picture (5:30 "mine own will", 10:18, 14:28 "greater than I") are recorded rather than ignored. A small result: "equal" and "greater" cannot both hold within a single ranking, so any consistent account needs two different relations. *Example:* two siblings can be equal in worth while one is older.
+
 **Aim.** Stage 02 quoted Scripture from recollection (02 §2, tagged [REF?]). At the user's
 instruction the text was fetched and read. This stage records (i) the verification, (ii) what
 the surrounding chapters contain that bears on the investigation, and (iii) the revisions this

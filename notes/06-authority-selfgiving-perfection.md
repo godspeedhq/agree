@@ -2,6 +2,10 @@
 
 *Stage 6. Date: 2026-12-09.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> The user's three counter-challenges are examined. **Authority:** restraint by the one in authority is needed when information lags or acts cannot be undone, and voluntary and built-in restraint look identical to the person relying on it. **Self-giving:** the user was right. When each cares for the other's *whole* good, complete mutual self-giving works, though a purely mutual good still needs an anchor for its content. **Perfection:** it splits into independent dimensions. *Example:* two strangers can agree perfectly now (in action, knowledge and preference) with nothing binding the future.
+
 ## 0. The three challenges and the user's responses
 
 The three challenges of 05 §7 stand as written there. They are not edited. The user responded:
@@ -63,7 +67,7 @@ Enduring agreement under reliance always needs *some* constraint on the authorit
 
 ### 1b. Voluntary vs intrinsic restraint
 
-**06.DEF2.** For a leader at will L:
+**06.DEF2.** For a leader at will L: *(Circularity with 05.DEF5 identified and repaired in 08 CIRC1 / 08.REV3.)*
 - **Cap(L)**: the wills it is *capable* of moving to;
 - **Next(L) ⊆ Cap(L)**: the wills still open to it after its own commitments.
 
@@ -242,7 +246,7 @@ probability over scenarios). Each agent has:
 - an evaluation uᵢ : Ω × X → ℝ;
 - a policy xᵢ : Ω → X, which may depend only on what i can tell apart.
 
-**06.DEF7 (four perfections).**
+**06.DEF7 (four perfections).** *(P-Act renamed "compliance" in 08.REV2; genuine agreement in act needs G1–G5.)*
 - **P-Act**: x_A = x_B, i.e. the same act in every scenario.
 - **P-Know**: Π_A = Π_B, i.e. equal knowledge (co-determination, 01.DEF6).
 - **P-Pref**: u_A = a·u_B + c for constants a > 0 and c, i.e. the same preferences, including over

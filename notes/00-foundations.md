@@ -2,6 +2,10 @@
 
 *Stage 0. Date: 2026-12-09. Recorded after the fact from the opening discussion.*
 
+> **Plain-language summary** *(added in stage 08; the original text below is unchanged)*
+>
+> Before asking whether two things agree, some things must already be true. They must differ in some way the agreement does not erase: if two things agreed about absolutely everything, including whatever makes them different, they would be one thing. There must be a shared topic to agree *about*. And one snapshot cannot tell real agreement from coincidence: a stopped clock matches a working one twice a day. *Example:* three people saying "not both p and q", "p" and "q" are consistent in every pair, yet the three together contradict each other. Three is the smallest number where this can happen.
+
 ## 0. The question and a challenge to its wording
 
 Starting question: *What does it mean for distinct entities to agree?*

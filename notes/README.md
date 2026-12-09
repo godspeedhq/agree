@@ -52,6 +52,9 @@ refer back precisely.
 - [05 — Time, commitment and knowledge](05-time-commitment-knowledge.md)
 - [06 — Authority's restraint, self-giving re-examined, dimensions of perfect agreement](06-authority-selfgiving-perfection.md)
 - [07 — Breach and restoration](07-breach-and-restoration.md)
+- [08 — Audit of the foundations](08-foundations-audit.md)
+
+See also the [glossary of terms and notation](GLOSSARY.md). Each stage now begins with a plain-language summary.
 
 ## Scripture policy (from stage 04)
 
@@ -59,3 +62,7 @@ KJV is the primary English text; Greek (MorphGNT SBLGNT) and Hebrew (OSHB/WLC) a
 where wording matters. Full chapter context and passages that challenge emerging readings are
 included. Scholarship may clarify language and history but its interpretations are never
 assumptions of this investigation.
+
+**Refined in stage 08:** the primary inspiration is the relationship of the Father, Son and Holy
+Spirit. Other scriptural relationships serve only as illustrations, tests or counterexamples and do
+not set foundations.
