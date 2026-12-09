@@ -50,6 +50,7 @@ refer back precisely.
 - [03 — Textual verification and context](03-textual-verification.md)
 - [04 — Wider Scripture, original language, and what they challenge](04-wider-text-and-language.md)
 - [05 — Time, commitment and knowledge](05-time-commitment-knowledge.md)
+- [06 — Authority's restraint, self-giving re-examined, dimensions of perfect agreement](06-authority-selfgiving-perfection.md)
 
 ## Scripture policy (from stage 04)
 

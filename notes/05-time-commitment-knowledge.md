@@ -284,6 +284,8 @@ holds**. *Proof:* check each against DEF8. ∎
 
 ## 7. Challenges to the user's framing
 
+*(User responses and re-examination in 06; challenge 2 found overstated, 06.REV1; challenges 1 and 3 qualified, 06.REV2–3.)*
+
 1. **Authority carries obligation.** The brief asks whether authority can exist without superiority,
    and treats humility and restraint mainly as properties of the one who submits. THM2–3 say that
    the one *with* authority must restrict its own future will if submission is to be safe. In this
