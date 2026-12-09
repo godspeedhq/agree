@@ -137,6 +137,22 @@ happens.
 **Resolute rule** [10] — A rule that always picks exactly one real option. It cannot also treat all
 parties alike and all options alike (10.THM8).
 
+**Levels of joint agreement K1–K5** [11] — K1: agree on an outcome. K2: act together intentionally.
+K3: commit to preserve the agreement (a: not narrowing one's will; b: doing one's part; c: securing the
+joint outcome). K4: support one another (a: help with the shared task; b: care for the other as a
+person). K5: act to preserve the relationship. *Example:* chess players have K2 but not K4a.
+
+**Agreement pattern; simplicial complex** [11] — The list of sub-groups that can find a common
+outcome. If a group agrees, so does every smaller part of it; a family with that property is a
+simplicial complex. *Example:* Ann {Italian, Thai}, Ben {Thai, Greek}, Cat {Italian, Greek}. Every
+pair agrees and the three do not, so the pattern is a "hollow triangle".
+
+**Helly's theorem** [11] — If wills are ranges on one scale, agreement of every pair gives agreement of
+all. On d scales, with "convex" wills, every d + 1 must be checked.
+
+**Veto player** [11] — Someone who can block agreement alone. When agreement is the overlap of
+individual wills, everyone is one.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

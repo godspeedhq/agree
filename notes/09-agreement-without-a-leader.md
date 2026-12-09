@@ -454,7 +454,7 @@ Recorded so that the correction does not overshoot.
 
 - **09.OPEN1** Are J1–J5 sufficient for genuine joint agreement? Search for a counterexample. Is common
   knowledge (rather than each knowing) required in J4?
-- **09.OPEN2** Bratman's *commitment to mutual support* has no counterpart in J1–J5. Is it needed, and
+- *(09.OPEN2 answered in 11.REV1.)* **09.OPEN2** Bratman's *commitment to mutual support* has no counterpart in J1–J5. Is it needed, and
   can it be derived from mutual covenant (09.THM5) and self-giving (06.THM6–7)?
 - **09.OPEN3** Restate the perfections of 06 (P-Act, P-Know, P-Pref, Rel) jointly, and re-run the
   independence analysis (merges with 08.OPEN4).

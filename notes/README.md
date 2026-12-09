@@ -55,6 +55,7 @@ refer back precisely.
 - [08 — Audit of the foundations](08-foundations-audit.md)
 - [09 — Agreement without a leader](09-agreement-without-a-leader.md)
 - [10 — Direction, rank, authority, leadership; distinguishing; must there be a decision?](10-direction-rank-authority-decision.md)
+- [11 — Levels of joint agreement; mutual support; many participants](11-levels-of-joint-agreement-and-many-parties.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither
