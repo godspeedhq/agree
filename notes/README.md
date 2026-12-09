@@ -1,0 +1,49 @@
+# Research log — conventions
+
+This directory is the running log of the AGREE investigation. One file per stage,
+numbered sequentially (`00-…`, `01-…`, …). Files are append-only in spirit:
+earlier conclusions are **never silently rewritten**. When understanding changes,
+the later file records a revision (tag `[REV]`) that names the original claim
+by its identifier, says what changed and why. The earlier file may receive a
+one-line forward pointer ("revised in 03, R3.1") but its original text stays.
+
+## Status tags
+
+Every substantive statement carries one tag.
+
+| Tag | Meaning |
+|---|---|
+| `[DEF]` | Definition. A choice of meaning; neither true nor false, only useful or not. |
+| `[ASM]` | Assumption adopted for the current stage of work; may be dropped later. |
+| `[AX]` | Axiom: an assumption proposed as fundamental to the theory. (None yet.) |
+| `[THM]` | Proven statement, with proof given, *relative to the stated definitions and assumptions*. |
+| `[CEX]` | Counterexample: a concrete model showing an implication fails. |
+| `[ARG]` | Informal argument: persuasive reasoning that is not a proof. |
+| `[CONJ]` | Conjecture: suspected, not established. |
+| `[REJ]` | Rejected hypothesis, with the reason it was rejected. Kept on record. |
+| `[OPEN]` | Unresolved question. |
+| `[PHIL]` | Philosophical observation or interpretation. **Not a mathematical claim.** |
+| `[REF✓]` | Literature reference checked against a source. |
+| `[REF?]` | Literature reference from recollection, not yet checked. |
+| `[REV]` | Revision of an earlier entry (must cite the entry's identifier). |
+
+In implication tables, ✔ marks a proven implication and ✘ one refuted by a counterexample.
+
+Identifiers have the form `<stage>.<tag><n>`, e.g. `01.THM3`, so later notes can
+refer back precisely.
+
+## Ground rules (from the project brief)
+
+- The theological inspiration informs the questions; it does not constrain the conclusions.
+- No significance is attached to the number three unless the mathematics supplies one.
+- A proof establishes a claim relative to its definitions. Whether the definitions
+  capture the intended concept is a separate, always-open question, recorded as `[PHIL]` or `[OPEN]`.
+- Negative results and rejected lines of investigation are recorded, not deleted.
+- Lean formalisation comes much later.
+
+## Index
+
+- [00 — Foundations: what must be true for "agree" to mean anything](00-foundations.md)
+- [01 — Sameness, compatibility, co-determination; differentiated unity](01-sameness-compatibility-codetermination.md)
+- [02 — Where possibility lives: "one will" vs "compatible wills"](02-locus-of-possibility.md)
+- [03 — Textual verification and context](03-textual-verification.md)
