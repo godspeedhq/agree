@@ -130,6 +130,8 @@ but only *together*.
 
 ## 5. Three structurally distinct options, not two
 
+*(Extended in 04.REV3: option ε, priority, and joint sourcing.)*
+
 Putting §3–§4 together, the user's "one will vs compatible wills" splits into at least three
 options. They differ in **where possibility lives**.
 

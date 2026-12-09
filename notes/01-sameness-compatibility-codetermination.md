@@ -33,7 +33,7 @@ hold even when two entities behave identically. §6 asks when distinction is *me
 
 **01.ASM2 (determinism).** Each entity has exactly one response per scenario. Probabilistic or
 free (non-functional) responses are deferred; this is a real restriction, since 00.ARG2 suggests
-freedom may matter to agreement.
+freedom may matter to agreement. *(Static setting judged inadequate: 04.REV2.)*
 
 **01.DEF2 (kernel).** The *kernel* of a function s : Ω → S is the relation
 ker s = { (ω, ω′) : s(ω) = s(ω′) },
@@ -217,7 +217,7 @@ The pieces now point the same way:
 - but binding is meaning-blind (THM6), so something must supply *shared direction*;
 - compatibility under shared readings of a common world W does exactly that (CEX2 fails it).
 
-*(Status revised in 02.REV3.)*
+*(Status revised in 02.REV3.)* *(Clause (a) under textual pressure: 04.REV1.)*
 
 **01.CONJ1.** The structural core of "differentiated intrinsic unity" is:
 (a) co-determination, (b) robust compatibility relative to a common world W with fixed

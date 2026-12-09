@@ -23,6 +23,7 @@ Every substantive statement carries one tag.
 | `[REJ]` | Rejected hypothesis, with the reason it was rejected. Kept on record. |
 | `[OPEN]` | Unresolved question. |
 | `[PHIL]` | Philosophical observation or interpretation. **Not a mathematical claim.** |
+| `[LING]` | Linguistic observation about the text (wording, grammar, parsing), stated without interpretation. (From stage 04.) |
 | `[REF✓]` | Literature reference checked against a source. |
 | `[REF?]` | Literature reference from recollection, not yet checked. |
 | `[REV]` | Revision of an earlier entry (must cite the entry's identifier). |
@@ -47,3 +48,11 @@ refer back precisely.
 - [01 — Sameness, compatibility, co-determination; differentiated unity](01-sameness-compatibility-codetermination.md)
 - [02 — Where possibility lives: "one will" vs "compatible wills"](02-locus-of-possibility.md)
 - [03 — Textual verification and context](03-textual-verification.md)
+- [04 — Wider Scripture, original language, and what they challenge](04-wider-text-and-language.md)
+
+## Scripture policy (from stage 04)
+
+KJV is the primary English text; Greek (MorphGNT SBLGNT) and Hebrew (OSHB/WLC) are consulted
+where wording matters. Full chapter context and passages that challenge emerging readings are
+included. Scholarship may clarify language and history but its interpretations are never
+assumptions of this investigation.

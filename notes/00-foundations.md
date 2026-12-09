@@ -79,7 +79,7 @@ consequence) vs unity by coordination of independent states (agreement as achiev
 
 User's position (recorded as context, **not** as a constraint): the Father, Son and Holy
 Spirit possess one divine will while remaining distinct Persons; their unity is intrinsic,
-not negotiated. *(Reading clarified in 02.REV2.)* Instructions arising:
+not negotiated. *(Reading clarified in 02.REV2.)* *(Split into two questions in 04.REV4.)* Instructions arising:
 
 1. Investigate sameness and compatibility **independently**, and look for other notions.
 2. Particular interest: can distinct entities with **different functions, responsibilities
