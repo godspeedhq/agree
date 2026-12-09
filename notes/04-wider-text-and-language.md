@@ -218,6 +218,8 @@ the gifts no longer fit.)
 whatever the other chooses", then every outcome x (both choosing x) satisfies both rules, and nothing in
 the rules selects among them. *Proof:* if both choose x, each has chosen what the other chose. ∎
 
+*(Revised in 05.REV1: authority not necessary given impartiality with common information.)*
+
 **04.CONJ1.** For agents whose own evaluations differ and who each fully defer, determinate agreement
 requires at least one of:
 - (i) a *shared* standard both refer to (sameness at some level);
@@ -255,7 +257,7 @@ At least one must go, or be restricted to an aspect or a time. Candidates:
 - restrict (C) to a time or aspect: 5:20 "will shew", Heb 5:8 "learned", Phil 2:7 "made in the likeness
   of men" all mark change.
 
-**Not decided.** Recorded as 04.OPEN1.
+**Not decided.** Recorded as 04.OPEN1. *(Partly addressed in 05.REV2.)*
 
 ### 4f. What unity is vs how it arises
 

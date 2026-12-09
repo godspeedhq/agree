@@ -49,6 +49,7 @@ refer back precisely.
 - [02 — Where possibility lives: "one will" vs "compatible wills"](02-locus-of-possibility.md)
 - [03 — Textual verification and context](03-textual-verification.md)
 - [04 — Wider Scripture, original language, and what they challenge](04-wider-text-and-language.md)
+- [05 — Time, commitment and knowledge](05-time-commitment-knowledge.md)
 
 ## Scripture policy (from stage 04)
 
