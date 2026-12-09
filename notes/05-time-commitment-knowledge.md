@@ -99,6 +99,8 @@ This is a first structural candidate for the brief's *covenant*: a self-imposed 
 one's future options that makes another's reliance safe. Recorded as candidate **05.DEF6** below;
 not adopted.
 
+*(Conjectured in 07.CONJ1 to also cover forgiveness.)*
+
 **05.DEF6 (covenant, candidate).** A *covenant* by agent *i* is a restriction *i* places on its own
 future possibilities (here, on Next) such that another agent's policy of reliance becomes safe.
 *Breach* = acting outside the restriction.
