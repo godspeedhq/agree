@@ -102,6 +102,23 @@ not the ranking or attitudes to risk. *Example:* Celsius to Fahrenheit.
 **Preorder; partial order** [01, 03] — A preorder is a reflexive, transitive comparison in which two
 different things may tie. A partial order also forbids ties between different things.
 
+**Agreement set; selection; coordination** [09] — The agreement set is what every party's will
+admits. Selection picks one outcome from it; coordination is how separate acts land on that outcome.
+*Example:* Ann admits {Italian, Thai} and Ben {Thai, Greek}. The agreement set is {Thai}, so there is
+nothing to select.
+
+**Difference-maker; leader** [09] — A party is a difference-maker if changing its will could change
+the result. A leader on a matter is the *only* difference-maker. *Example:* if Ben simply adopts
+whatever Ann wants, only Ann's will matters, so Ann leads.
+
+**Effective authority** [09] — In a consensus where each person averages others' views with fixed
+weights, the share of the final view that comes from each person. It is set by how much others
+listen to that person. Nobody assigns it.
+
+**Genuine following vs genuine joint agreement** [08, 09] — Following (G1–G5): one party's act fits
+and tracks another's will. Joint agreement (J1–J5): the outcome fits *everyone's* will and responds to
+each.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
@@ -122,6 +139,9 @@ a sibling of"). One-directional: a relates to b but not b to a ("is a parent of"
 | Src | source set (later split into execution, origin and authorisation) | 04, 08 |
 | X | set of possible outcomes | 04 |
 | L, Lₜ | a (leader's) will: the outcomes it admits (at time t) | 04, 05 |
+| Lᵢ, P, A(P) | party i's will; the profile of all wills; the agreement set ⋂ Lᵢ | 09 |
+| f | selection rule: picks one outcome from the agreement set | 09 |
+| wᵢⱼ, π | consensus weight i gives j; effective authority | 09 |
 | u, uᵢ | evaluation: how an agent ranks or scores outcomes | 04 |
 | 𝓛ₜ | the wills an agent considers possible at t | 05 |
 | Next(L), Cap(L) | wills still open after commitments; wills the agent is capable of | 05, 06 |

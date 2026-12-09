@@ -53,6 +53,10 @@ refer back precisely.
 - [06 — Authority's restraint, self-giving re-examined, dimensions of perfect agreement](06-authority-selfgiving-perfection.md)
 - [07 — Breach and restoration](07-breach-and-restoration.md)
 - [08 — Audit of the foundations](08-foundations-audit.md)
+- [09 — Agreement without a leader](09-agreement-without-a-leader.md)
+
+**From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
+a leader is treated as a special case, not as the definition.
 
 See also the [glossary of terms and notation](GLOSSARY.md). Each stage now begins with a plain-language summary.
 

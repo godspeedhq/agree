@@ -179,6 +179,8 @@ willing"), then deferral ("not as I will"). 5:30, 6:38 and 4:34 express the same
 pattern. None of α, β, γ (02 §5) has room for a differing wish that is real yet never becomes a
 differing act.
 
+*(Re-classified as a special case, not a foundation, in 09.REV5; THM4–5 below re-classified in 09.REV3.)*
+
 **04.DEF3 (priority / lexicographic deference).** Fix a set X of possible outcomes. The *leader's will*
 is a non-empty subset L ⊆ X: the outcomes it admits. A single point is a command; a larger set is a
 delegation of choice. The *deferrer* has its own evaluation u on X (any ranking of X). The deferrer

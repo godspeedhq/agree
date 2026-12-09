@@ -374,6 +374,8 @@ The user objects that an act lying within another's will can arise through **coi
 **coercion**, **ignorance** or **independent intention**, and asks what distinguishes genuine agreement
 from mere compatibility of action. The objection is **upheld**.
 
+*(Renamed "genuine following" in 09.REV1; the joint notion is 09.DEF6.)*
+
 **08.DEF5 (candidate conditions).** j's act x *genuinely agrees* with i's will L_i if:
 - **G1 Fit:** x ∈ L_i.
 - **G2 Agency:** j executes x (§5.2). It is j's own choice, not settled by others regardless of j.
@@ -425,6 +427,8 @@ The same structure has now appeared three times:
 party's value (choice, good, will) is defined as a copy of the others' values and nothing else:
 xᵢ = xⱼ for all i, j. Then every common assignment (all xᵢ equal to the same c) is a solution. The
 system fixes **that** the values coincide, never **which** value they take. *Proof:* substitute. ∎
+
+*(Anchor list incomplete: completed in 09.REV2.)*
 
 **08.ARG5 (so what is necessary is an anchor, not a leader).** Determinacy requires some input that is
 not itself another party's value. Candidates:

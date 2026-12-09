@@ -91,6 +91,8 @@ Genesis 6:6 and Jonah 3:10 say God "repented". These concern God and the world, 
 and are recorded only to show that "constancy of will" is itself contested ground in the source
 material. Not resolved.
 
+*(Generalised in 09.THM5 / 09.REV4: commitment is required of whoever is relied upon.)*
+
 **05.PHIL3 (a structural answer about authority).** THM2 says that, if the deferrer's deference is
 to be safe for any deferrer, the one with authority must be bound: it must restrict its own future
 will. Authority with *no* self-restriction makes faithful deference unsafe (THM3). So, in this
