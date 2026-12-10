@@ -350,6 +350,10 @@ support. Forced performers are those in no collapsible group.
 established if it begins at some time. With endless past, a fixed rule and finitely many states,
 nothing is established.
 
+**Persistence (P6)** [81] — That a party at one time is a particular party later. Not needed to tell
+whether people agree; needed to tell whether anyone broke their word, and not fixed by memory, acts or
+causal links.
+
 **Mutual provenance** [73] — Each party knows through the other's act. It is symmetric, and no one is
 related to themselves, so it can tell apart two parties that are otherwise identical.
 

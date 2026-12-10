@@ -124,6 +124,9 @@ refer back precisely.
 - [77 — One theory of the branching tree](77-one-tree.md)
 - [78 — When some branching is nature's: escaping busy choosers](78-escaping-busy-choosers.md)
 - [79 — What remains foundational: a census of open questions](79-what-remains-foundational.md)
+- [80 — Can one change a will that cannot differ?](80-interventions-on-one-will.md)
+- [81 — Is "the same party over time" a primitive?](81-persistence.md)
+- [82 — Is a will always a set?](82-is-a-will-a-set.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

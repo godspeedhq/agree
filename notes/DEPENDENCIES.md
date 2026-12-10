@@ -24,7 +24,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | P4b | **evaluation**: the preference role (a chain of sets) | preference, cost of restraint | basic |
 | P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
 | P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6) |
-| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1); open (25.OPEN1) |
+| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach, keeping, entitlement, records), not derivable from memory, act types, causal links or non-narrowing; **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) |
 | P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from acts and promises (by construction, 67.THM2, 74.REV2); a reductive T_N could define it; existence not addressed |
 
 ## 2. Primitive assumptions and standing conditions
@@ -37,7 +37,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
 | A5 | **party-neutral outcomes**, where identity gives alignment | 23.THM1 | no: fails otherwise (24.REV3) |
 | A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available (35); p-belief (49). S5's introspection not argued for |
-| A7 | wills are **sets** (no degrees) | 09 onward | open; bags change 28 |
+| A7 | wills are **sets** (no degrees) | 09 onward | WLOG relative to the graph enrichment (conditions, priorities as feasibility, reasons, covenant states), 82; wills about arbitrary wills need a hierarchy (82.OPEN1); bags change 28 |
 | A8 | **finitely many relations**, where gluing is used | 28.COR1 | **weakened**: infinite paths by dependent choice (50.THM1); join trees argued (50.COR1) |
 | A9 | the T_S / T_N fork | 08, 29 | kept open |
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
@@ -80,6 +80,9 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 82 ✓L | a will is a set without loss once conditions, priorities and reasons move into the outcomes; 66's consistent states are an agreement set; uniqueness notions are never overlap; will vs evaluation by act law | 09, 20, 25, 66 |
+| 81 ✓L | persistence idle for agreement and its endurance; for breach and keeping it is not fixed by memory, act types, causal links or non-narrowing; plurality not fixed by the choice structure | 25, 58, 60, 08 |
+| 80.THM1–5 ✓L | among necessarily linked wills no one alone makes a difference; the group does iff the rule varies on the possible profiles; who makes it is mechanism-relative (same generator, different surgery verdicts) | 12, 09.DEF3, 39, 30 |
 | 78.THM3 ✓L | robust realisation ⇔ IA everywhere ∧ escapability (no NoNature needed); a viability family suffices for plain realisation | 71, 62.CEX2 |
 | 77.THM1–4 ✓L | finite inductive trees are partial-order trees; histories = maximal chains (no dead ends); NC, IA, realisation agree; 14.THM2 from 71.THM2 | 32, 71, 14.DEF1 |
 | 76.THM3 ✓L | on a domain closed under relabelling, a neutral determinate rule exists iff every profile's symmetries fix some outcome | 17.THM1, 10.THM8, 75 |
@@ -157,7 +160,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 504 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 559 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -189,6 +192,9 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | NeutralRules | 76.THM1–3, 76.COR1, 76.EX1 |
 | TreeBridge | 77.THM1–4, 77.CEX1, 77.COR1 |
 | Escape | 78.THM1–4, 78.COR1, 78.CEX1 |
+| Intervene | 80.THM1–5, 80.CEX1–4 |
+| Persistence | 81.THM1–5, 81.CEX1–2 |
+| WillShape | 82.THM1–5, 82.CEX1–4 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

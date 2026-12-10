@@ -41,3 +41,6 @@ import Agree.ReductiveTN
 import Agree.NeutralRules
 import Agree.TreeBridge
 import Agree.Escape
+import Agree.Intervene
+import Agree.Persistence
+import Agree.WillShape

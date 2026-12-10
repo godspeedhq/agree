@@ -165,7 +165,7 @@ decided here.
 
 ## 6. Open questions
 
-- **20.OPEN1** Is the will always a set, or must it sometimes carry structure (conditions, reasons,
+- **20.OPEN1** *([REV] answered in 82: a set without loss, given the graph enrichment.)* Is the will always a set, or must it sometimes carry structure (conditions, reasons,
   08 H10)? Does costly restraint for a *reason* need more than two sets?
 - **20.OPEN2** Can numerical evaluation (H3) be avoided in 05.THM6 and 06.THM7 by an ordinal argument,
   or are weights essential to self-giving and impartiality?

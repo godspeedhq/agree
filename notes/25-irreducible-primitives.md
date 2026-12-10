@@ -171,9 +171,9 @@ THM3. This is the form of the core the evidence currently supports. It is not de
 
 ## 8. Open questions
 
-- **25.OPEN1** Is persistence (P6) derivable from act types plus memory, as "the agent that remembers
+- **25.OPEN1** *([REV] answered in 81: primitive for attribution, idle for agreement.)* Is persistence (P6) derivable from act types plus memory, as "the agent that remembers
   having done that"? Or is it irreducible? A separating pair would decide this.
-- **25.OPEN2** Can direction of fit be expressed *only* through update laws (what changes when world
+- **25.OPEN2** *([REV] answered in 82: yes, with two laws, information and action.)* Can direction of fit be expressed *only* through update laws (what changes when world
   and attitude diverge)? If so, roles would be fully characterised by dynamics.
 - **25.OPEN3** Does a hyperintensional P5 add a new primitive, or can it be built from the existing
   material (for example, propositions as sets of *impossible* as well as possible histories)?

@@ -315,5 +315,5 @@ only jointly.
   distinction be drawn structurally, for instance by whether W responds to reasons or evaluations?
 - **12.OPEN3** For n ≥ 3, do shared wills over sub-groups (a will of A and B, another of B and C)
   produce agreement patterns that individual wills cannot (connecting to 11.THM4)?
-- **12.OPEN4** Do interventions on individual wills make sense at all when wills are necessarily
+- **12.OPEN4** *([REV] answered in 80: coherent, but splits into group, counterpossible and mechanism readings.)* Do interventions on individual wills make sense at all when wills are necessarily
   linked? That is, are the counterfactuals in 12.THM3 well-defined, or counterpossible?

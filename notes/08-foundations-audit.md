@@ -710,7 +710,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 - **08.OPEN5** F-E vs F-W: is there a case only one of them can represent?
 - **08.OPEN6** Do the brief's central questions (unity, love, covenant) require T_N, or can they be
   answered in T_S?
-- **08.OPEN7** Must continuity preserve an immutable core beyond origin? What, if anything, is the core?
+- **08.OPEN7** *([REV] 81.PHIL3: an injective preserved core suffices; origin cannot serve in the tree.)* Must continuity preserve an immutable core beyond origin? What, if anything, is the core?
 - **08.OPEN8** The directional relations that individuate (§9e): must they be **rigid**, and must they be
   free of rank (03.THM1)? What structure must the directional relations have for distinction without
   division?

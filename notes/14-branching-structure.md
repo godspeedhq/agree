@@ -236,5 +236,5 @@ Recorded so that reductions are not over-claimed:
   choice suffice, or can realisability fail at the limit?
 - **14.OPEN2** Act types: must they be shared between agents (so that "the same act by two agents" makes
   sense, needed for 01's sameness), or only within each agent?
-- **14.OPEN3** Can persistence (P6) be given in the tree without identity by index, e.g. by continuity
+- **14.OPEN3** *([REV] 81.)* Can persistence (P6) be given in the tree without identity by index, e.g. by continuity
   of attitude labels along histories?
