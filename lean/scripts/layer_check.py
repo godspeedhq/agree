@@ -8,8 +8,8 @@ import pathlib, re, sys
 LAYERS = {
     0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives"]),
     1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries", "Restraint",
-                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits"]),
-    2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation"]),
+                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Persons", "Unformed", "Chains"]),
+    2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
                               "Source", "Witness", "Freedoms"]),
     4: ("integration", ["Bridges"]),

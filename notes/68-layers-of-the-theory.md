@@ -59,7 +59,7 @@ duplicates that matter to the normative layer. Other duplicates remain unconnect
 
 **68.DEF2 (the composition rule).** A module may import only modules of the same or a lower layer.
 
-**68.THM1 (`layer_check.py`) [checked by script].** All 32 Lean modules are assigned a layer, and no
+**68.THM1 (`layer_check.py`) [checked by script].** *([REV] 37 modules after 71: Persons, Unformed, Chains in layer 1; Threshold, Reputation in layer 2.)* All 32 Lean modules are assigned a layer, and no
 module imports from a higher layer.
 
 **68.THM2 (`Bridges.lean`) [✓L].**

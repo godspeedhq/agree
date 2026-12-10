@@ -30,3 +30,8 @@ import Agree.Limits
 import Agree.Trust
 import Agree.Obligation
 import Agree.Bridges
+import Agree.Persons
+import Agree.Unformed
+import Agree.Threshold
+import Agree.Reputation
+import Agree.Chains

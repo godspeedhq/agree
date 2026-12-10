@@ -203,7 +203,7 @@ possession (04.LING10). The framework's later stages dropped giving. See §4.
   structure (a ground of giving and disclosure) or is exhausted by that content is not decided
   (59.OPEN1).
 
-**59.PHIL6 (knowing a person).**
+**59.PHIL6 (knowing a person).** *([REV] 69.PHIL1: disclosure is now definable as an act.)*
 - The framework's knowledge is of propositions (P3, P5). Matt 11:27 and John 10:15 speak of
   knowing a **person**.
 - Luke's form "who the Son is" is partly expressible: knowing the answer to a question (27.PHIL1,
@@ -308,7 +308,7 @@ possession (04.LING10). The framework's later stages dropped giving. See §4.
 - **59.OPEN2 (indwelling).** Is there a mathematical relation that is symmetric, reflexive and
   "inclusion-like" without being containment? Candidates such as mutual co-determination (01.THM2)
   or mutual possession (17:10) are not yet tested against the texts' use.
-- **59.OPEN3 (unformed relationships).** In a relationship with no first moment, what plays the role
+- **59.OPEN3 (unformed relationships).** *([REV] answered for deterministic finite dynamics in 69.)* In a relationship with no first moment, what plays the role
   of the selecting event (33.THM4) and of the anchor (08.THM1)? Is a fixed point that "always held"
   a solution that needs no selection, or does the selection problem simply have no answer there?
 - **59.OPEN4 (grounds).** Do the texts' "because" and "for" (10:17, 8:29) mark live conditions or
@@ -318,7 +318,7 @@ possession (04.LING10). The framework's later stages dropped giving. See §4.
 - **59.OPEN6 (two senses of commitment).** Separate commitment as self-consistency from covenant as
   making another's reliance safe. Do they come apart in the structural core? Example: a commitment
   kept but undisclosed, which is safe in fact but not justifiably relied on.
-- **59.OPEN7 (knowledge of persons).** Can "knowing a person" be expressed as knowing the answers to
+- **59.OPEN7 (knowledge of persons).** *([REV] answered in 69: not reducible; provenance.)* Can "knowing a person" be expressed as knowing the answers to
   a family of questions about them, or does it need a non-propositional relation?
 
 ## 7. Bearing on the next step

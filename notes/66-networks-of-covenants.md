@@ -76,5 +76,5 @@ every consistent state. ✓L (`all_consistent`: "everyone performs" is consisten
   For finite networks, that means some cycle of mutual conditioning contains no unconditional member
   (standard; argued, not machine-checked).
 
-**66.OPEN1.** Disjunctive and threshold conditions ("bound if at least k of them keep") give
+**66.OPEN1.** *([REV] answered for finite dependency sets in 70 §1.)* Disjunctive and threshold conditions ("bound if at least k of them keep") give
 non-monotone or different fixed-point structures. Which results survive?

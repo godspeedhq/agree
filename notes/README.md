@@ -113,6 +113,9 @@ refer back precisely.
 - [66 — Networks of conditional covenants](66-networks-of-covenants.md)
 - [67 — Obligations not created by commitment (T_N alongside T_S)](67-t-n-alongside-t-s.md)
 - [68 — The layers of the theory, and checking that they compose](68-layers-of-the-theory.md)
+- [69 — Knowing a person, and relationships with no first moment](69-persons-and-no-first-moment.md)
+- [70 — Threshold networks of covenants, and reputation](70-thresholds-and-reputation.md)
+- [71 — Maximal chains in Lean, and busy choosers characterised](71-busy-choosers-characterised.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -60,7 +60,7 @@ arrangements, plans that work in one town may fail in the other, and no one coul
   incomparable upper bounds with no upper bound of D below both. *(Paper; the converse uses Zorn's
   lemma.)*
 
-**62.CEX1 (limit rescue, no explicit nature) [model; paper].**
+**62.CEX1 (limit rescue, no explicit nature) [model; paper].** *([REV] ✓L in 71.THM6.)*
 - *Construction:*
   - a chain r₀ < r₁ < … with two incomparable limits ℓₐ and ℓ_b;
   - at ℓₐ two agents choose independently, giving four endings;
@@ -75,11 +75,11 @@ arrangements, plans that work in one town may fail in the other, and no one coul
 - *Caveat (referee):* calling the ℓₐ/ℓ_b split "nature" extends 32's definition; it is a definition,
   not a theorem. It is well motivated by THM1: no agent can control it.
 
-**62.LEM1 [general; paper].** If every history is well-ordered, there is a global least moment.
+**62.LEM1 [general; paper].** *([REV] ✓L in 71.THM1.)* If every history is well-ordered, there is a global least moment.
 *Proof:* take a history h (Zorn) and its least element r. For any x, a common lower bound c of x and
 r lies in h by downward closure, so c = r ≤ x.
 
-**62.THM3 [general; paper, uses choice].** If every history is well-ordered and IA holds at every
+**62.THM3 [general; paper, uses choice].** *([REV] ✓L and strengthened in 71.THM2.)* If every history is well-ordered and IA holds at every
 moment, every profile is realised. *Proof:* transfinite recursion from the root of LEM1.
 - *Successor step:* by IA, a history h lies in the joint cell; step to the next moment of h. By NC,
   every history through it stays in the prescribed cells.
@@ -90,7 +90,7 @@ It holds **robustly**, in the sense that every initial segment that obeys the pr
 realising history, whatever history in the joint cell and whatever limit is taken. (38.DEF1 is
 defined only for discrete trees; this is its stated extension.) This generalises 50.THM2(a) past ω.
 
-**62.THM4 [general; paper].** Under global NoNature, if every profile is realised, then IA holds at
+**62.THM4 [general; paper].** *([REV] ✓L in 71.THM4.)* Under global NoNature, if every profile is realised, then IA holds at
 every moment.
 *Proof:*
 - Suppose IA fails at m for a selection k. Prescribe k at m, and below m the one cell containing H_m.
@@ -135,7 +135,7 @@ new obstacle limits bring is the limit split, and that is precisely uncontrolled
     source only).
   - Whether *Facing the Future* has a postulate excluding limit splits: REF?.
 
-**62.OPEN1.** Which non-well-ordered trees satisfy "IA everywhere ⇒ every profile realised"? Is "no
+**62.OPEN1.** *([REV] answered under global NoNature in 71.THM5; open without it, 71.OPEN1.)* Which non-well-ordered trees satisfy "IA everywhere ⇒ every profile realised"? Is "no
 busy choosers" (every chain of choice points has a minimum after any moment) sufficient? (CONJ.)
 
-**62.OPEN2.** Formalise maximal chains in Lean (32.OPEN1) so that CEX1 and THM3 can be machine-checked.
+**62.OPEN2.** *([REV] done in 71.)* Formalise maximal chains in Lean (32.OPEN1) so that CEX1 and THM3 can be machine-checked.

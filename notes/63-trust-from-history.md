@@ -117,5 +117,5 @@ party's faithfulness. It does not bear on that text, and none is claimed.
 
 - **63.OPEN1 (reconceiving).** Model changes in the space of possibilities themselves, e.g. as
   awareness growth. Does any established result depend on the space being fixed?
-- **63.OPEN2 (strategic reliability).** If i knows j's expectations depend on i's record, i's
+- **63.OPEN2 (strategic reliability).** *([REV] partly answered in 70 §2, for a non-strategic relier.)* If i knows j's expectations depend on i's record, i's
   performance becomes strategic (reputation). When does reputation make a commitment self-enforcing?

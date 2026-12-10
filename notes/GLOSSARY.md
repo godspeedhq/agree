@@ -334,6 +334,21 @@ restricting oneself so that another can safely rely. The log used one word for b
 Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
 perform. All four come apart, except that justified implies entitled.
 
+**Acquaintance by disclosure** [69] — Knowing a person through that person's own act, not only knowing
+facts about them. It can't be defined from what one can tell apart, but needs no new primitive.
+
+**Busy chooser** [62, 71] — An infinite run of choices crowding down toward a moment with no first one.
+If every split is someone's choice, every plan is carried out exactly when choices are independent at
+every moment and there are no busy choosers.
+
+**Collapsible / sustaining group** [70] — In a "bound if at least k keep" network: a collapsible group
+can all fail together even if everyone outside keeps; a sustaining group can all keep on its own
+support. Forced performers are those in no collapsible group.
+
+**Fundamental vs established** [69] — A relationship is fundamental if it holds at every time,
+established if it begins at some time. With endless past, a fixed rule and finitely many states,
+nothing is established.
+
 **Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
 is the case where there are none. Representing them is not showing that they exist.
 
