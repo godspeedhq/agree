@@ -329,6 +329,10 @@ questions about them (59.OPEN7).
 **Self-consistency vs covenant** [59] — Two senses of commitment: keeping one's own will constant, and
 restricting oneself so that another can safely rely. The log used one word for both (59.OPEN6).
 
+**Entitlement; justified reliance; trust; trustworthiness** [60] — Entitled: the other promised *you*.
+Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
+perform. All four come apart, except that justified implies entitled.
+
 **Derived will; relational restraint** [29] — The best one can do, by one's own preferences, among
 what one's commitments to others allow. Restraint then comes from the relationship. The capacity to be
 bound by a commitment cannot itself be derived.

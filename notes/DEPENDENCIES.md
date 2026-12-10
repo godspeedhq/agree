@@ -58,6 +58,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | knows, believes, can establish, can attest, distributed knowledge | P3 (and plausibility for belief) | 27.DEF1 |
 | sufficient knowledge | P3, P2 | 27.DEF2 |
 | capability, permission, obligation (T_S) | P2; P4a (commitments) | 29.DEF1 |
+| entitlement, justified reliance, trust, trustworthiness (T_S) | P2 (labelled promise acts), P3 (knowledge, belief), P4a | 60.DEF1–2 |
 | derived will (relational restraint) | P4a (reflexive), P4b, P2 | 29.DEF2 |
 | five freedoms | P1a, P2, P4a, P4b, P4ˢ | 21.DEF1 |
 | distinctness, identity, unity, coexistence on a matter | automorphisms of P2–P4 | 23, 24.REV3, 30.THM1 |
@@ -79,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
+| 60.THM1–9 ✓L | trust in a free agent is not knowledge; expectation tracks information; obligation can change unknown; status knowable iff measurable; consequences of breach come apart | P2, P3 (belief), P4a; T_S |
 | 58.THM1–5 ✓L | commitment over time: non-narrowing keeps agreement; its end is a narrowing; endurance without an anchor | 05.DEF5, 13.REV3 |
 | 58.THM6–8 ✓L | in the tree: faithfulness composes; all commitments jointly keepable ⇔ every profile realised; robustly ⇔ IA everywhere | 14.DEF9, P1a, P2 |
 | 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
@@ -142,7 +144,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 211 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 223 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -162,6 +164,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Perfections | 06.THM8, 52.THM1–2 |
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
+| Normative | 60.THM1–9 |
 | Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–8, 58.CEX3; 59.THM1–2 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |

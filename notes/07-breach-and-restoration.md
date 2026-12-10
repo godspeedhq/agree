@@ -67,7 +67,8 @@ important distinction is between:
 - an **act-breach**: an act outside agreement, with commitments intact (e.g. honest error); and
 - a **commitment-breach**: an agent acts outside its *own* commitment Kᵢ.
 
-A commitment-breach has a characteristic secondary effect on the *other* party's component:
+A commitment-breach has a characteristic secondary effect on the *other* party's component *([REV]
+60.ARG3: only if observed and the other's beliefs respond to evidence)*:
 
 **07.THM1 (a breach reveals a capability) [general, given ASM1].** If B observes A act outside K_A at
 time t, then at every later time B knows that acting outside K_A is within A's capabilities (06.DEF2).

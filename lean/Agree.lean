@@ -24,3 +24,4 @@ import Agree.Perfections
 import Agree.Source
 import Agree.Levels
 import Agree.Commitment
+import Agree.Normative
