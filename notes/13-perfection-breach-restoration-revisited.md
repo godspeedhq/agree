@@ -243,6 +243,7 @@ action. Nothing had to be rescued by a new primitive.
 
 - **13.OPEN1** Re-run the independence analysis of 06.CEX2 with J1–J5 in place of P-Act, including
   J4 and J5 as separate dimensions (continues 08.OPEN4 and 09.OPEN3).
+- *(13.OPEN2 answered in part in 17 §3.)*
 - **13.OPEN2** Under F-S, what are the change rules for **membership**, meaning who may enter and
   leave a shared will? Is exit always a breach?
 - **13.OPEN3** Forgiveness (07.CONJ1), in its restated form, remains deferred (08.OPEN10).

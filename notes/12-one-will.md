@@ -307,6 +307,7 @@ only jointly.
 
 ## 7. Open questions
 
+- *(12.OPEN1 and 12.OPEN3 answered in part in 17 §2 and §4.)*
 - **12.OPEN1** In the mixed model, which relations between W and the Lᵢ are coherent? For example,
   Lᵢ ⊇ Wᵢ(·) always, Lᵢ free, or Lᵢ = Wᵢ except under dissent. Each choice gives different breach
   structures.

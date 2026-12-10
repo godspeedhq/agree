@@ -212,6 +212,20 @@ unless "we chose" counts as "I chose".
 needed for guaranteed coordination when people must act at the same moment over an unreliable channel,
 but not for agreement as such.
 
+**Frame vs choice (shared will)** [17] — In a frame, each individual will stays within the shared will.
+In a choice, the shared will is a joint pick from what everyone accepts.
+
+**Dissent dilemma** [17] — If a member can dissent from a shared will, either it can leave alone (a
+veto), or it is held to a will it rejects.
+
+**Gluing; frustrated triangle; divided loyalty** [17] — Shared wills of overlapping sub-groups glue if
+one outcome satisfies them all. "Ann and Ben do the same; Ben and Cat do the same; Cat and Ann do
+differently" does not glue, though any two of these wills can be satisfied together. Ben may be pulled
+two ways at once.
+
+**Buridan's ass** [17] — A single agent equally content with two options cannot pick one without
+favouring it. Tie-breaking is not a problem that comes from plurality.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

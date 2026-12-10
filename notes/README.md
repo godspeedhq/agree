@@ -61,6 +61,7 @@ refer back precisely.
 - [14 — The branching structure: definitions and reductions](14-branching-structure.md)
 - [15 — Re-deriving stages 01–07 in the branching structure](15-rederivation-in-the-tree.md)
 - [16 — Genuine joint agreement, tested](16-genuine-joint-agreement-tested.md)
+- [17 — Shared and individual wills together; membership; overlapping wholes](17-shared-and-individual-wills.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

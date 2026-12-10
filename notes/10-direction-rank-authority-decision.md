@@ -323,6 +323,7 @@ individuates two who share everything else.
 
 ## 7. Open questions
 
+- *(10.OPEN1 answered in 17.THM1: for will sets, no such rule exists for any n ≥ 1 when |X| ≥ 2.)*
 - **10.OPEN1** For n parties and will profiles (sets, not rankings), characterise exactly when an
   anonymous, neutral, fitting, resolute rule exists. Is it the will-set analogue of Moulin's condition?
 - **10.OPEN2** Does weak discernibility ground distinctness or presuppose it (PHIL2)? Does the answer
