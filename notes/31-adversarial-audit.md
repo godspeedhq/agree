@@ -168,6 +168,11 @@ common knowledge needed only for simultaneous coordination over unreliable chann
   does is elsewhere (for example in J3′, responsiveness, or in the reflexive structure of commitment).
 - Recorded as **31.OPEN1**, to investigate, not to defend.
 
+> **[REV] 33.REV1, 33.REV3.** The Bratman reference is downgraded to [REF?] (not stated in the SEP entry
+> read). Answered in 33.ARG1: common knowledge is forced by mutual epistemic conditioning or
+> transparency, and absent under one-way responsiveness. The suspicion that it "does no work" is
+> withdrawn.
+
 **31.ARG3 (Gilbert on rescission).** Gilbert's view that joint commitments cannot be rescinded
 unilaterally ([REF?], 12) takes the second horn of the dissent dilemma (17.THM3). That is consistent
 with our result, which says the horns are exhaustive and does not choose between them.
@@ -190,7 +195,7 @@ bring Arrow in full.
 
 ## 9. Open questions
 
-- **31.OPEN1** The common-knowledge tension (ARG2): does the concept of joint agreement require
+- *(Answered in 33.ARG1.)* **31.OPEN1** The common-knowledge tension (ARG2): does the concept of joint agreement require
   common knowledge for reasons other than coordination?
 - **31.OPEN2** For which pairs of roles (26) and freedoms (21) can both occur on the **same** matter?
 - **31.OPEN3** Check the "possibly known" rows of §6 against the literature.

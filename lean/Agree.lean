@@ -8,3 +8,4 @@ import Agree.Gluing
 import Agree.Restraint
 import Agree.Boundaries
 import Agree.Tree
+import Agree.Common

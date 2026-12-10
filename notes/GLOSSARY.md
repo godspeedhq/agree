@@ -329,6 +329,10 @@ needs none.
 parties distinct on the matter. Agr_J: genuine joint agreement. Agr_that: a common accepted
 proposition. Agr_test: equal reports. GE and GK: collective existence and consistency (28).
 
+**Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
+
+**Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.
+
 **Nature (branching by)** [14, 32] — Branching at a moment that no agent's cells separate. When present, every plan can be possible without independence at every moment (32.CEX1).
 
 **Viable (tree)** [32] — Every selection of cells at a moment is realised through some successor whose subtree is again viable. Exactly the condition for every profile of strategies to be realised (32.THM1); equal to independence at every moment when there is no nature (32.THM2).

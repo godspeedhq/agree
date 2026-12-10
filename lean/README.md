@@ -96,6 +96,10 @@ The plain-language reading of each result is in the right-hand column.
 | `allRealisable_of_iaAll` | 14.THM2 | In trees where every history is finite, independence at every moment makes every combination of plans possible. |
 | `viable_iff_allRealisable` | 32.THM1 | The exact condition for every combination of plans to be possible. |
 | `viable_iff_iaAll_of_noNature`, `natureRescue_viable_not_iaAll` | 32.THM2, 32.CEX1, **corrects 14.CEX1** | Without chance branching, every plan being possible **is** independence at every moment. With it, chance can keep every plan possible even where independence fails. |
+| `transparent_iff_ck`, `largest_transparent` (+ `ck_no_agents`) | 33.THM1–2 | If you can never be in an agreement without everyone knowing it, then wherever it exists it is common knowledge. *Standard; re-proved.* |
+| `interdependent_coincide`, `interdependent_iff_public`, `interdependent_gives_ck` | 33.THM3 | If each intends only when knowing the others do, they intend at exactly the same times, and then everyone's willingness is common knowledge. |
+| `interdependent_extremes` | 33.THM4 | Those conditions are also met by nobody intending: they never force anyone to start. |
+| `oneway_without_mutual_knowledge` | 33.THM5 | If only one party waits on the other, both can intend while the first doesn't even know the second does. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation

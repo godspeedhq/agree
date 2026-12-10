@@ -174,6 +174,10 @@ structure**, not from agreement. Further:
 - **Variant J4ᶜ (common knowledge of fit)** is preserved as a stronger notion, appropriate where
   agreement must be **public**, for example as the basis of others' reliance (05.THM8 hierarchy).
 
+> **[REV] 33.REV2.** ARG3 stands for J1–J5, whose responsiveness is counterfactual. Under **mutual
+> epistemic conditioning** (each intends because it knows the others do) common knowledge is forced,
+> whatever the timing (33.THM3), and such intentions cannot form over unreliable channels (33.ARG2).
+
 **16.REV2 (of 06.OPEN4 and 06.OPEN-note).** Awareness (and common knowledge of agreement) is an
 independent dimension. Its necessity is relative to the timing and information structure (ARG3), not
 to agreement.
