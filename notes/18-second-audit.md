@@ -29,7 +29,7 @@ recorded:
 | 2 | Direction, rank, authority and leadership are distinct. Of the twelve implications among them, only a few hold, and some only conditionally | 10.CEX1, THM1–5 |
 | 3 | Distinguishing two otherwise identical entities needs direction only for absolute discernibility. Weak discernibility needs only a symmetric irreflexive relation | 10.THM6–7 |
 | 4 | Tie-breaking: treating all parties alike, treating all options alike, fitting and always deciding cannot all hold, even for one agent. Abstention, deferral and unresolved disagreement are admissible | 10.THM8–11, 17.THM1 |
-| 5 | Five levels of joint agreement are independent *(overstated: 39.REV9)*. Mutual support is not constitutive of joint agreement, and in its role sense follows from commitment to a group strategy | 11.CEX1, THM2–3, 14.ARG2 |
+| 5 | Five levels of joint agreement are independent *(overstated: 39.REV9; corrected in 54.REV1)*. Mutual support is not constitutive of joint agreement, and in its role sense follows from commitment to a group strategy | 11.CEX1, THM2–3, 14.ARG2 |
 | 6 | Pairwise agreement never determines the whole in general. Every agreement pattern is possible, and the shape of the matter decides when pairs suffice | 11.THM4–6 |
 | 7 | "One will" vs coinciding wills: the same under possibility-only semantics; different under interventions, role restriction or joint change rules. Only a common source is both anonymous and determinate | 12.THM2–7 |
 | 8 | Perfection in act allows different roles. Breach needs a broken commitment, otherwise it is divergence. Pairwise reconciliation does not restore the whole | 13 |

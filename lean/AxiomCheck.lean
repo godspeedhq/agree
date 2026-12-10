@@ -92,6 +92,9 @@ import Agree
 #print axioms Agree.redundant_report
 #print axioms Agree.testimony_needs_trust
 #print axioms Agree.unanimous_but_false
+#print axioms Agree.Levels.k2_k1
+#print axioms Agree.Levels.one_sided_regard
+#print axioms Agree.Levels.all_combinations
 #print axioms Agree.Messenger.transparent_empty
 #print axioms Agree.Messenger.no_ck
 #print axioms Agree.Messenger.no_interdependent

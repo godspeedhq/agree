@@ -72,4 +72,4 @@ need the same machinery.
 
 ## 3. Open questions
 
-- **52.OPEN1** Build 06.CEX3 (Rel₂ against Act, Know, Pref) together with 11.CEX1's commitment levels.
+- *(Settled in 54.REV2.)* **52.OPEN1** Build 06.CEX3 (Rel₂ against Act, Know, Pref) together with 11.CEX1's commitment levels.

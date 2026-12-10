@@ -71,7 +71,7 @@ given as a set of states (07.DEF1).
 ### A2. Independence
 
 *(**[REV] 39.REV9.** Overstated: K2 ⇒ K1 (11.THM1); K3a needs A(P) fixed at commitment; some rows need
-repair, and six separations are not exhibited. See 39 §6.)*
+repair, and six separations are not exhibited. See 39 §6. **Rebuilt and repaired in 54.**)*
 
 **11.CEX1 (each level can occur without the others).**
 

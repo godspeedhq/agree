@@ -22,3 +22,4 @@ import Agree.PBelief
 import Agree.Infinite
 import Agree.Perfections
 import Agree.Source
+import Agree.Levels
