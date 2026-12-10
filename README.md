@@ -35,13 +35,21 @@ Holy Spirit. The mathematics must stand on its own:
 - **Readable.** Each stage opens with a plain-language summary, and terms are collected in the
   [glossary](notes/GLOSSARY.md).
 - **Formal verification later.** Formalisation in Lean 4 begins once the foundations are stable,
-  with no `sorry` and no unjustified axioms. It has not started yet.
+  with no `sorry` and no unjustified axioms. A first prototype is in [lean/](lean/README.md).
 
 ## Status
 
-The research log has reached stage 21. Stage 08 audited the foundations. Stages 09–17 rebuilt agreement
-as a joint relation among any number of parties, in a tree of possible histories, with leadership and
-authority as derived special cases, and examined what "one will" can mean mathematically. Stage 18 is a
-second audit: [the current core, competing formulations and open questions](notes/18-second-audit.md).
-Stages 19–20 resolve two of its forks (individual vs shared will; will vs evaluation), and stage 21
-separates the kinds of freedom on which "the possibility of disagreement" depends.
+The research log has reached stage 24.
+- Stage 08 audited the foundations.
+- Stages 09–17 rebuilt agreement as a joint relation among any number of parties, in a tree of
+  possible histories, with leadership and authority as derived special cases. They also examined what
+  "one will" can mean mathematically.
+- Stage 18 is a second audit: [the current core, competing formulations and open
+  questions](notes/18-second-audit.md).
+- Stage 19 reduced the choice between individual and shared will to three independent choices. Stage
+  22 keeps all three open and states exactly when they make a difference.
+- Stage 20 showed that will and evaluation are both needed.
+- Stages 21 and 23 separate the kinds of freedom, and the relations of agreement, unity, identity and
+  coexistence, by their properties.
+- Stage 24 is a third audit, together with a first Lean 4 prototype ([lean/](lean/README.md)). The
+  prototype machine-checks a small set of results and corrected three of them.

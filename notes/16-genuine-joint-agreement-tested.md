@@ -167,7 +167,7 @@ required for **guaranteed** coordination when contributions are **simultaneous**
 **unreliable** (THM3). So the demand for common knowledge comes from the **information and timing
 structure**, not from agreement. Further:
 - **Approximate common knowledge does not approximate.** In Rubinstein's electronic mail game
-  ("Strategic behavior under 'almost common knowledge'", *AER* 79(3) (1989) 385–391 **[REF✓]**), high
+  ("Strategic behavior under 'almost common knowledge'", *AER* 79(3) (1989) 385–391 **[REF✓]**) *(full title in 24.REV10)*, high
   finite levels of mutual knowledge yield behaviour very different from common knowledge.
 - **Variant J4ᶜ (common knowledge of fit)** is preserved as a stronger notion, appropriate where
   agreement must be **public**, for example as the basis of others' reliance (05.THM8 hierarchy).

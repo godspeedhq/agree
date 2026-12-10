@@ -97,6 +97,8 @@ is x whatever the others will. Changing Lᵢ changes x. ∎
 Without commands, authority does **not** give leadership. With delegation (|Lᵢ| ≥ 2), each deferrer
 chooses within Lᵢ and is a difference-maker (04.THM3(b); 09.CEX2).
 
+*(10.THM4 assumes finitely many parties in its first step: 24.REV1. Part (a) is machine-checked as `leader_cannot_delegate`.)*
+
 **10.THM4 (leadership with delegation needs dependence) [general].** Let f be fitting, with i the only
 difference-maker on a domain D of profiles. Then on D, whenever A(P) ≠ ∅, every Lⱼ contains g(Lᵢ),
 where g(Lᵢ) := f(P). Hence:
@@ -227,6 +229,8 @@ The mathematics does not choose among them.
 
 **10.DEF3.** A rule f on profiles is **resolute** if it always returns exactly one **substantive**
 option (an element of X). Anonymity, neutrality and fitting are as in 09.DEF5.
+
+*(10.THM8 needs anonymity on the disagreement profile, but not on the indifference profile: 24.REV2.)*
 
 **10.THM8 (anonymity, neutrality, resoluteness cannot all hold) [general].** Two parties,
 X = {x, y}, and the profile P = ({x}, {y}) (open disagreement), or P = ({x,y}, {x,y}) (agreement with

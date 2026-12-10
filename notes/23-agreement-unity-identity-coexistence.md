@@ -61,6 +61,8 @@ Findings, in plain terms:
 Fix a matter M: an outcome space X_M, the parties' attitudes on M (two roles, 20), and possibly shared
 wills (12, 17). All notions are relative to M unless stated.
 
+*(23.DEF1: the swap also permutes outcomes that mention parties; see 24.REV3 and 24.REV6.)*
+
 **23.DEF1 (distinctness on M).** i and j are **indistinct on M** if swapping them is an automorphism of
 the M-structure (their M-attitudes, roles, acts and M-relations) and no irreflexive M-relation holds
 between them (they are not even weakly discernible on M, 10.DEF2). Otherwise they are **distinct on M**.
@@ -101,6 +103,8 @@ These are **not** mutually exclusive. Coexistence underlies the other three: eve
 in the theory has it.
 
 ## 3. Relations among them
+
+*(23.THM1 is false as stated when outcomes mention the parties. Corrected in 24.REV3; machine-checked as `aligned_of_swap_fixed`, with counterexample `symmetric_but_disjoint`.)*
 
 **23.THM1 (identity on M gives alignment on M) [general].** If the parties are indistinct on M and
 their wills are non-empty, they are aligned on M.
@@ -170,6 +174,8 @@ intuition that agreement presupposes possible disagreement is to be kept, it mus
 choice of D matters (§1, DEF4), and each choice gives a different notion.
 
 ## 6. Necessary agreement without identity or unity
+
+*(23.THM6 (G2) needs each role-set to have at least two elements: 24.REV8.)*
 
 **23.THM6 (three grounds of necessary agreement) [general].** Each of the following gives agreement
 (distinct, aligned) that is necessary in the stated sense, **without identity and without unity**:

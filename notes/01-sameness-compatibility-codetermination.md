@@ -87,6 +87,8 @@ should be recoverable from each participant, not just assembled from all of them
 
 **Second attempt.** Require that *each* participant, on its own, carries the whole.
 
+*(01.THM1 needs a non-empty output type; machine-checked as `factorisation`: 24.REV4.)*
+
 **01.THM1 (factorisation lemma; standard).** For s : Ω → S and t : Ω → T with T non-empty,
 there is a function f : S → T with t = f ∘ s **if and only if** ker s ⊆ ker t.
 In words: t can be computed from s exactly when s distinguishes at least everything t does.

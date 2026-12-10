@@ -44,6 +44,8 @@ a loose end from stage 10.
 
 ## 1. The tie-breaking theorem for wills (10.OPEN1)
 
+*(17.THM1 strengthened: neutrality and resoluteness suffice, for any number of parties including none; machine-checked as `no_neutral_resolute`: 24.REV2.)*
+
 **17.THM1 (no anonymous, neutral, fitting, resolute rule on will profiles) [general].** For any number
 of parties n ≥ 1 and any outcome set X with |X| ≥ 2, no rule on will profiles is anonymous, neutral,
 fitting and resolute.

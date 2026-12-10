@@ -227,6 +227,8 @@ This is E1: leadership is defined from wills and the rule, not taken as primitiv
 which defined a leader by others' deference. The two agree: if every j ≠ i defers to i, so that
 Lⱼ := Lᵢ, then only i's will can change A(P).
 
+*(09: finitely many parties is assumed when "sole difference-maker" is read as "depends only on that party": 24.REV1. 09.THM3 itself is machine-checked as `anonymous_differenceMaker`.)*
+
 **09.THM3 (anonymity excludes a leader) [general].** If f is anonymous and some party is a
 difference-maker, then every party is.
 

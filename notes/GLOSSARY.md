@@ -271,6 +271,13 @@ brings it about. Agentive implies practical, which implies logical. Epistemic is
 non-interference (they choose separate things); linked options (one's choice removes the other's
 option to clash).
 
+**Party-neutral vs self-indexed content** [24] — Content is party-neutral if swapping the parties
+leaves every outcome unchanged ("we eat Thai"). It is self-indexed if outcomes mention the parties ("I
+get the cake"). Symmetric parties with self-indexed content need not agree.
+
+**Machine-checked** [24] — Proved in the Lean 4 prototype (`lean/`) with no `sorry` and only Lean's
+standard axioms. This status is separate from the claim tags, and does not replace them.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

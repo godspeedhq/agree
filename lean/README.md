@@ -1,0 +1,89 @@
+# Lean 4 prototype
+
+A small formalisation of results from the notes. Its purpose is to **test** the informal definitions,
+not to translate the whole investigation. See `notes/24-third-audit-and-lean.md` for what it changed.
+
+## Build
+
+```
+elan toolchain: leanprover/lean4:v4.36.0   (lean-toolchain)
+Mathlib:        v4.36.0                    (lakefile.toml, pinned in lake-manifest.json)
+
+lake exe cache get   # prebuilt Mathlib
+lake build
+lake env lean AxiomCheck.lean   # prints the axioms each theorem depends on
+```
+
+## Status
+
+- No `sorry`, no `admit`, no `axiom` declarations.
+- Every theorem depends only on Lean's three standard axioms, as `AxiomCheck.lean` shows:
+  - `propext`;
+  - `Quot.sound`;
+  - `Classical.choice`. Some theorems do not use it.
+- The Mathlib structures used are:
+  - `Set`, with `⋂` and image;
+  - `Equiv.Perm` and `Equiv.swap`;
+  - `Finset.induction_on`;
+  - `Function.comp`.
+
+## Modelling choices
+
+Each choice below is a **definition**, not an axiom. Each could be made differently, and a different
+choice might change the results.
+
+| Choice | Where | Informal counterpart | Consequence |
+|---|---|---|---|
+| A will is a bare `Set X` | `Profiles` | 09.DEF1. Hidden assumption 08 H10 | No ranking, no reasons. Stage 20's two roles are not modelled |
+| A profile is `ι → Set X` | `Profiles` | Parties are identified by index (01.ASM1) | Anonymity becomes invariance under `Equiv.Perm ι` |
+| A rule is defined on **all** profiles | `Profiles` | "Unrestricted domain" | Restricted domains are expressed as hypotheses |
+| The joint response is the function `ω ↦ (sᵢ ω)ᵢ` | `Kernel` | 01.THM2 | — |
+| Wills may be empty | `Profiles` | 09 assumed non-empty wills | The tie-breaking results do not need non-emptiness. Fitting is vacuous on empty agreement sets |
+
+## Results
+
+The plain-language reading of each result is in the right-hand column.
+
+| Lean name | Informal | Plain language |
+|---|---|---|
+| `factorisation` | 01.THM1 | One response can be computed from another exactly when it never tells apart two situations that the other treats alike. *Requires `Nonempty T`.* |
+| `each_carries_whole_iff` | 01.THM2 | Each party carries the whole joint response exactly when every party's response determines every other's. |
+| `kerLe_comp_injective` | 01.THM6 | Renaming outputs one-to-one changes nothing structural. |
+| `codetermined_but_opposed` | 01.CEX2 | Two parties can each determine the other completely and still always say opposite things. |
+| `anonymous_differenceMaker` | 09.THM3 | Under an even-handed rule, if any one party can make a difference, every party can. So no leader. |
+| `depends_only_of_sole` | step in 09–10 | **With finitely many parties**: if only i can make a difference, the result depends only on i's will. |
+| `eventuallyTrue_noDifferenceMaker`, `eventuallyTrue_nonconstant` | **new: boundary** | With infinitely many parties, a rule can depend on everyone together while **no single party** can make a difference. |
+| `mutual_authority_eq`, `mutual_authority_any` | 10.THM2 | Honoured mutual authority means equal wills, and says nothing about what they are. |
+| `leader_cannot_delegate` | 10.THM4(a) | If a fitting rule depends only on the leader, the leader can never leave more than one option open. |
+| `no_neutral_resolute` | 17.THM1, **strengthened** | No rule that always picks exactly one outcome can treat outcomes even-handedly, given at least two outcomes. Anonymity and fitting are **not needed**. This holds for any number of parties, **including none**. |
+| `no_anonymous_neutral_on_disagreement` | 10.THM8 | Two parties wanting opposite things: no rule can be even-handed about both the parties and the outcomes. Here anonymity **is** needed. |
+| `neutral_of_subsingleton` | 10.THM9 boundary | With only one outcome, there is nothing to break. |
+| `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
+| `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
+
+## Discrepancies between the notes and the formalisation
+
+Each is recorded as a revision in notes/24.
+
+1. **Finiteness was hidden** (09, 10.THM4). The step from "i is the only difference-maker" to "the
+   result depends only on Lᵢ" needs finitely many parties (`depends_only_of_sole`). It fails for
+   infinitely many (`eventuallyTrue_*`).
+2. **17.THM1 had surplus hypotheses.** Neutrality and resoluteness alone give the impossibility on the
+   unrestricted domain. Anonymity matters only when profiles of complete indifference are excluded
+   (`no_anonymous_neutral_on_disagreement`). This **strengthens** stage 17's conclusion that
+   tie-breaking has nothing to do with there being many parties.
+3. **23.THM1 is false as stated** when outcomes mention the parties (`symmetric_but_disjoint`). The
+   corrected version requires the swap to fix every outcome. The counterexample was found in the
+   audit and confirmed by Lean.
+4. **Factorisation needs a non-empty output type**, or an empty scenario space. The informal proof
+   used this silently.
+
+## Not formalised yet
+
+Stage 18 §5 also listed:
+- the branching structure and independence of agents (14.THM1);
+- Helly (11.THM5–6). Mathlib v4.36.0 has `Convex.helly_theorem` in `Mathlib/Analysis/Convex/Radon.lean` (checked); not yet connected;
+- BFMY acyclicity (18.THM1);
+- the evaluation results of stage 20.
+
+These are the next candidates.

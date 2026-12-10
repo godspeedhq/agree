@@ -39,6 +39,8 @@ recorded:
 | 12 | Shared and individual wills relate in four ways. The dissent dilemma. Overlapping shared wills may fail to combine, and a participant may be divided | 17 |
 | 13 | Overlapping shared wills that agree on every overlap combine iff the overlap pattern is acyclic | 18.THM1 (below) |
 
+*(18.THM1 is checked against secondary sources only: 24.REV9.)*
+
 **18.THM1 (when overlapping shared wills glue) [REF✓].** Beeri, Fagin, Maier & Yannakakis, "On the
 desirability of acyclic database schemes", *JACM* (1983), as reported in later work: Atserias &
 Kolaitis, "Structure and Complexity of Bag Consistency", and NSF PAR copies. For a family of relations
