@@ -39,7 +39,7 @@ Holy Spirit. The mathematics must stand on its own:
 
 ## Status
 
-The research log has reached stage 13. Stage 08 audited the foundations. Stages 09–13 rebuilt
-agreement as a joint relation among any number of parties, with leadership and authority as derived
-special cases. They also examined what "one will" can mean mathematically. Open questions are listed
-at the end of each stage.
+The research log has reached stage 18. Stage 08 audited the foundations. Stages 09–17 rebuilt agreement
+as a joint relation among any number of parties, in a tree of possible histories, with leadership and
+authority as derived special cases, and examined what "one will" can mean mathematically. Stage 18 is a
+second audit: [the current core, competing formulations and open questions](notes/18-second-audit.md).

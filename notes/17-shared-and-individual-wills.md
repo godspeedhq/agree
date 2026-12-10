@@ -188,6 +188,7 @@ does not have: **overlapping wholes must glue**.
 - **17.OPEN1** Under M2 (W as a joint selection), how is W formed, given THM1? By convention, default
   or chance (anonymous), or by one party (leadership)? Or is W's formation itself a further shared will
   (regress)?
+- *(17.OPEN2 answered in 18.THM1: iff the overlap pattern is acyclic.)*
 - **17.OPEN2** Is there a characterisation of families of shared wills that always glue (for example,
   when the overlap pattern has no cycles), analogous to Helly for individual wills (11.THM5)?
 - **17.OPEN3** In 17.ARG1, does the impossibility of dissent conflict with J6⁺ (16.THM2) or with the

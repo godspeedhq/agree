@@ -226,6 +226,9 @@ two ways at once.
 **Buridan's ass** [17] — A single agent equally content with two options cannot pick one without
 favouring it. Tie-breaking is not a problem that comes from plurality.
 
+**Acyclic pattern of overlaps** [18] — Sub-groups whose overlaps form no loop, for example AB, BC, CD
+but not AB, BC, AC. For such patterns, shared wills that agree on every overlap always combine.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

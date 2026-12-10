@@ -643,6 +643,8 @@ does not. ∎
 
 ---
 
+*(Updated in 18 §2.)*
+
 ## 12. A provisional core (to be tested, not adopted)
 
 If the reductions above survive checking, the primitives needed are:
