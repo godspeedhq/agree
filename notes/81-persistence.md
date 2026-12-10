@@ -24,6 +24,9 @@ else? Candidates: memory, the same available acts, causal links, a will that kee
    trust all change with who is identified with whom (81.CEX1–2).
    - In one model, every candidate criterion holds under **both** ways of matching the Monday
      parties to the Tuesday parties: memory, same acts, causal links and non-narrowing will.
+     *[REV 83.REV1: in that model the act-type and will criteria cannot discriminate at all. The
+     precise claim is that, **after full disclosure**, memory and causal links fail to fix who is
+     who. Breach and keeping are ✓L; entitlement and records are argued (83.REV2).]*
    - Under one matching there is a breach. Under the other there is none.
    - So no combination of those criteria settles whether anyone broke their word.
 3. **It can be derived only under special conditions.** For example, when each party remembers only
@@ -76,7 +79,16 @@ there is a breach; under the swap there is none. ✓L
 stricter continuity ("the later will keeps the earlier commitment") would discriminate, but it is
 exactly "commitment kept", so using it would be circular. Requiring the same will would forbid any
 change of will (13). So the counterexample tests (a)–(c) seriously, and (d) only in its non-circular
-form.
+form. *[REV 83.REV1: wrong. In this model (b) holds for every pairing (all holders have the same act
+types), and `Causal` ignores the later holder, so (b)–(d) cannot discriminate here. Only memory (a)
+can, and public information switches it off. Repaired in Lean: a causal criterion that reads the
+later holder, `CausalInfo`, **discriminates** under private information
+(`causalInfo_private_discriminates`) and does not under disclosure (`causalInfo_public_all`). The
+strengthened pair is `disclosure_breaks_criteria`: under public information, memory and the
+discriminating causal criterion admit both matchings, which differ on breach; under private
+information they admit only one. The honest content of CEX2 is therefore: **after full disclosure,
+memory and causal criteria cannot fix persistence**, in a two-holder, two-time model. Act types
+would fix it if they individuated the holders (an instance of THM4).]*
 
 **81.THM2 (`twins_not_separated`) [general].** No criterion computed from slices separates later
 holders with identical slices. ✓L

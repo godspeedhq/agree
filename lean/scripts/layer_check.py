@@ -8,11 +8,11 @@ Run from lean/:  python -I scripts/layer_check.py
 import pathlib, re, sys
 
 LAYERS = {
-    0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives"]),
+    0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives", "Chains"]),
     1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries",
-                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains", "NeutralRules", "Escape"]),
+                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "NeutralRules", "Escape"]),
     2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies",
-                              "Restraint", "Persons", "Indwelling", "ReductiveTN", "Intervene", "Persistence", "WillShape"]),
+                              "Restraint", "Persons", "Indwelling", "ReductiveTN", "Intervene", "Persistence", "WillShape", "PrimarySense", "Reconceive"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
                               "Source", "Witness", "Freedoms", "Unformed"]),
     4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges", "TreeBridge"]),

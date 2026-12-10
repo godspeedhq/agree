@@ -176,6 +176,50 @@ every earlier holder to every later holder. -/
 theorem public_memory_total (i j : Fin 2) : Memory info1Public i j := by
   intro a b h; simp [info1Public] at h; rw [h]
 
+/-- (c') Causal continuity read through the later holder (83.REV1): the later holder's information
+varies with the earlier holder's choice alone. Unlike `Causal`, this depends on `j`. -/
+def CausalInfo {K₁ : Type*} (info1 : Fin 2 → Bool × Bool → K₁) (i j : Fin 2) : Prop :=
+  ∃ ω ω' : Bool × Bool, info0 (1 - i) ω = info0 (1 - i) ω' ∧ info0 i ω ≠ info0 i ω' ∧
+    info1 j ω ≠ info1 j ω'
+
+/-- (c') discriminates without disclosure: each later holder is causally linked to its own earlier
+holder only. -/
+theorem causalInfo_private_discriminates :
+    (∀ i, CausalInfo info1Private i i) ∧ ¬ CausalInfo info1Private 0 1 ∧
+      ¬ CausalInfo info1Private 1 0 := by
+  refine ⟨fun i => ?_, ?_, ?_⟩
+  · fin_cases i
+    · exact ⟨(false, false), (true, false), by simp [info0], by simp [info0], by simp [info1Private]⟩
+    · exact ⟨(false, false), (false, true), by simp [info0], by simp [info0], by simp [info1Private]⟩
+  · rintro ⟨ω, ω', h1, _, h3⟩
+    simp [info0, info1Private] at h1 h3
+    exact h3 h1
+  · rintro ⟨ω, ω', h1, _, h3⟩
+    simp [info0, info1Private] at h1 h3
+    exact h3 h1
+
+/-- (c') does not discriminate after disclosure: every later holder's information varies with
+every earlier holder's choice. -/
+theorem causalInfo_public_all (i j : Fin 2) : CausalInfo info1Public i j := by
+  fin_cases i
+  · exact ⟨(false, false), (true, false), by simp [info0], by simp [info0], by simp [info1Public]⟩
+  · exact ⟨(false, false), (false, true), by simp [info0], by simp [info0], by simp [info1Public]⟩
+
+/-- CEX-2, strengthened (83.REV1): with public information, memory and the discriminating causal
+criterion (c') hold for both identifications, which differ on whether a breach occurred. Without
+disclosure, the same two criteria allow only the given identification. -/
+theorem disclosure_breaks_criteria :
+    (∀ i, Memory info1Public i i ∧ CausalInfo info1Public i i) ∧
+    (∀ i, Memory info1Public i (Equiv.swap 0 1 i) ∧ CausalInfo info1Public i (Equiv.swap 0 1 i)) ∧
+    SomeBreach 1 ∧ ¬ SomeBreach (Equiv.swap 0 1) ∧
+    ¬ (∀ i, Memory info1Private i (Equiv.swap 0 1 i)) ∧
+    ¬ (∀ i, CausalInfo info1Private i (Equiv.swap 0 1 i)) := by
+  obtain ⟨-, -, hb, hnb⟩ := criteria_admit_both_breach_differs
+  refine ⟨fun i => ⟨public_memory_total i i, causalInfo_public_all i i⟩,
+    fun i => ⟨public_memory_total i _, causalInfo_public_all i _⟩, hb, hnb,
+    private_memory_unique.2, fun h => causalInfo_private_discriminates.2.1 ?_⟩
+  simpa using h 0
+
 /-! ## 4. When a criterion determines persistence: an injective immutable core (08.OPEN7) -/
 
 /-- THM-F. If a slice feature `κ` is preserved along persistence and distinguishes the holders at

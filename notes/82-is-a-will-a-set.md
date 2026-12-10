@@ -20,19 +20,23 @@ outcomes (82.THM1).**
 - A priority becomes a condition on what is feasible.
 - A reason becomes a coordinate of the outcome.
 
-Nothing is lost: each structured will corresponds exactly to one such set, and agreement under each
+Nothing is lost *[REV 83.REV6: proved bijective for conditional wills only. For covenants the map is
+not injective (vacuous = unconditional), losing only agreement-irrelevant detail; for priorities and
+reasons this is argued, and `reasonWill r ∅` forgets r]*: each structured will corresponds exactly to one such set, and agreement under each
 condition is overlap of those sets. Stage 66's networks of conditional promises are already an
 instance: their consistent states are exactly the agreement set of the corresponding set-wills
 (82.THM2).
 
 **Two limits:**
-1. **The move must be honest.** If each party may encode its will in its own way, or the outcome
+1. **The move must be honest.** *[REV 83.REV7: the operative condition is **uniformity**. 82.CEX3
+   needs per-party encodings; with a uniform encoding even over a space built from attitudes,
+   non-hereditary notions stay excluded. "Outcomes must not be made of the wills" is not formalised.]* If each party may encode its will in its own way, or the outcome
    space may be built from the attitudes themselves, then **anything** can be called overlap, and
    the claim becomes empty (82.CEX3). The encoding must be the same for everyone, and the outcomes
    must not be made of the wills.
 2. **Wills about wills.** A will conditioned on other parties' arbitrary wills cannot live on a single
    outcome space that records every will over itself. This is Cantor's theorem (82.THM4). That needs
-   a hierarchy, as in type spaces for beliefs. It is the one place where set-wills over a single
+   a hierarchy, as in type spaces for beliefs. It is the one place *[REV 83.REV8: the one place found; exhaustiveness is not proved]* where set-wills over a single
    space genuinely fail.
 
 **What really separates kinds of agreement** is not "set vs structured will". It is whether the
@@ -44,7 +48,8 @@ the agreement set and its order.
 **Will vs evaluation (25.OPEN2).** Both are unmoved by evidence about which world is actual: neither
 is a belief. What separates a will from an evaluation is how each relates to **action**. Acts are
 guided by the will when the two diverge (costly restraint, 20). So the roles are distinguished by
-two laws, one for information and one for action. Two attitudes with the same static content can
+two laws, one for information and one for action. *[REV 83.REV8: the laws are stipulated, so CEX4 holds by construction; no evaluation appears in the
+Lean; `cond_agreement` and `evidential_loses` assume at least one party.]* Two attitudes with the same static content can
 behave differently under the same evidence (82.CEX4).
 
 ---

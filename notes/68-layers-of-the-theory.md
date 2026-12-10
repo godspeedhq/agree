@@ -44,7 +44,8 @@ duplicates that matter to the normative layer. Other duplicates remain unconnect
   - Lean: `Common`, `Belief`, `Roles`, `Identity`, `Deference`, `Boundaries`, `Restraint`, `Outcome`,
     `Cyclic`, `Embedding`, `Infinite`, `Limits`.
   - *[REV 74.REV1] `Restraint` adds commitment, a primitive shown not definable there; it moves to layer 2.
-    `Chains` (71) is a re-formalisation of P1/P2, not yet bridged to `Tree` (71.OPEN2), kept in layer 1
+    `Chains` (71) is a re-formalisation of P1/P2, not yet bridged to `Tree` (71.OPEN2) *[REV 83.REV13:
+    bridged in 77; since `Tree` is an instance of `Chains`, `Chains` moves to layer 0]*, kept in layer 1
     on that understanding. See 74 for the current assignment.*
 - **Layer 2, optional extensions** (extra structure or bridge principles, each conservative):
   *[REV 74.REV9] "each conservative" holds only for extensions without bridge principles (ARG1 below).*

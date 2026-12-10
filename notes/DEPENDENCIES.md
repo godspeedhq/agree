@@ -16,15 +16,15 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 
 | ID | Structure | Why needed (separating pair) | Status |
 |---|---|---|---|
-| P1a | **branching**: a tree of moments and histories (14.DEF1) | modal distinctions, freedom in act, necessity of agreement (25.THM1) | basic |
+| P1a | **branching**: a tree of moments and histories (14.DEF1) | modal distinctions, freedom in act, necessity of agreement (25.THM1) | basic; fixed per model. Reconceiving is an awareness-growth law over it, not a new primitive (85) |
 | P1b | **time**: the order of moments | commitment, breach, restoration, persistence | basic |
 | P2 | **choice**: each agent's partition of histories at a moment (NC), with **act types** (or, equivalently, labelled actions, 25.THM4) | agency, execution, responsibility, difference-making by acts | basic |
 | P3 | **information** πᵢ (indistinguishability ~ᵢ) | knowledge, testimony, epistemic possibility, J4 | basic |
 | P4a | **will**: the admissibility role. First-order, and reflexive (commitment) | admissibility, restraint (20, 29.THM3) | basic |
 | P4b | **evaluation**: the preference role (a chain of sets) | preference, cost of restraint | basic |
 | P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
-| P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6) |
-| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach, keeping, entitlement, records), not derivable from memory, act types, causal links or non-narrowing; **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) |
+| P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6). Sufficient for agreement of wills; agreement-that on necessary matters needs an optional description layer (85.PHIL2) |
+| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach and keeping ✓L in a toy model; entitlement and records argued); after full disclosure not fixed by memory or causal links (83.REV1); **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) |
 | P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from acts and promises (by construction, 67.THM2, 74.REV2); a reductive T_N could define it; existence not addressed |
 
 ## 2. Primitive assumptions and standing conditions
@@ -80,9 +80,12 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
-| 82 ✓L | a will is a set without loss once conditions, priorities and reasons move into the outcomes; 66's consistent states are an agreement set; uniqueness notions are never overlap; will vs evaluation by act law | 09, 20, 25, 66 |
-| 81 ✓L | persistence idle for agreement and its endurance; for breach and keeping it is not fixed by memory, act types, causal links or non-narrowing; plurality not fixed by the choice structure | 25, 58, 60, 08 |
-| 80.THM1–5 ✓L | among necessarily linked wills no one alone makes a difference; the group does iff the rule varies on the possible profiles; who makes it is mechanism-relative (same generator, different surgery verdicts) | 12, 09.DEF3, 39, 30 |
+| 85.THM1–6, CEX1–4 ✓L | surprise-driven reconceiving is lexicographic learning; unsurprised reconceiving is learning under no fixed rank; awareness not definable from plausibility; overlap of wills is intensional; agreement-that is not | 25, 60, 63, 70 |
+| 84.THM0–1, CEX1–4 ✓L | overlap under a uniform encoding generates sameness, coincidence, fit, covenant consistency; sameness and fit do not generate overlap; role wills do not generate a shared will | 00, 01, 09, 12, 82 |
+| 81 disclosure_breaks_criteria ✓L (83.REV1) | after disclosure, memory and causal links admit both identifications; without it, only one | 81 |
+| 82.THM1–5, CEX1–4 ✓L | conditional wills are exactly sets over condition × outcome; 66's consistent states are an agreement set; uniqueness notions are never overlap under a uniform encoding; will vs evaluation by act law (argued) | 09, 20, 25, 66 |
+| 81.THM1–5, CEX1–2 ✓L | persistence idle for agreement and its endurance; after disclosure, breach and keeping are not fixed by memory or causal links (83.REV1); plurality not fixed by the choice structure | 25, 58, 60, 08 |
+| 80.THM1–5 ✓L | among necessarily linked wills no one alone makes a difference; the whole group (83.REV9) does iff the rule varies on the possible profiles; who makes it is mechanism-relative (same generator, different surgery verdicts) | 12, 09.DEF3, 39, 30 |
 | 78.THM3 ✓L | robust realisation ⇔ IA everywhere ∧ escapability (no NoNature needed); a viability family suffices for plain realisation | 71, 62.CEX2 |
 | 77.THM1–4 ✓L | finite inductive trees are partial-order trees; histories = maximal chains (no dead ends); NC, IA, realisation agree; 14.THM2 from 71.THM2 | 32, 71, 14.DEF1 |
 | 76.THM3 ✓L | on a domain closed under relabelling, a neutral determinate rule exists iff every profile's symmetries fix some outcome | 17.THM1, 10.THM8, 75 |
@@ -160,7 +163,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 559 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 591 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -195,6 +198,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Intervene | 80.THM1–5, 80.CEX1–4 |
 | Persistence | 81.THM1–5, 81.CEX1–2 |
 | WillShape | 82.THM1–5, 82.CEX1–4 |
+| PrimarySense | 84.THM0–1, 84.CEX1–4 |
+| Reconceive | 85.THM1–6, 85.CEX1–4 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

@@ -65,7 +65,7 @@ do (a set of possibilities) and what it *does*.
 ## 2. Boundary cases
 
 - **0 participants:** most definitions make agreement vacuously true — a warning sign, not a result.
-- **1 participant:** agreement reduces to internal consistency. **00.CONJ1:** agreement may be
+- **1 participant:** agreement reduces to internal consistency. **00.CONJ1** *([REV] supported in 84.PHIL1)*: agreement may be
   consistency taken across entities rather than a separate concept.
 - **2 participants:** first case where agreement is defined; cannot separate sameness from compatibility.
 - **3+ participants:** first case where the whole can fail while every pair succeeds (00.CEX1).
@@ -92,6 +92,8 @@ not negotiated. *(Reading clarified in 02.REV2.)* *(Split into two questions in 
 
 ## 5. Open questions carried forward
 
-- **00.OPEN1** Which reading of "agree" is primary, or does one generate the others?
+- **00.OPEN1** *([REV] answered in 84: overlap under a uniform encoding generates the thin senses;
+  sameness and fit do not generate it; the attitudes stay several; under 12's F-S the shared will is a
+  second bearer.)* Which reading of "agree" is primary, or does one generate the others?
 - **00.OPEN2** Should identity be grounded in state, role, relation or bare index?
 - **00.OPEN3** How should "the entity's own disposition" (00.ARG2) be made precise?

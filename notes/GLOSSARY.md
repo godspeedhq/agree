@@ -350,12 +350,21 @@ support. Forced performers are those in no collapsible group.
 established if it begins at some time. With endless past, a fixed rule and finitely many states,
 nothing is established.
 
-**Persistence (P6)** [81] — That a party at one time is a particular party later. Not needed to tell
-whether people agree; needed to tell whether anyone broke their word, and not fixed by memory, acts or
-causal links.
+**Reconceiving** [85] — Coming to consider a possibility one had not thought of. It differs from
+learning, which only rules possibilities out, unless new possibilities come to mind only when all the
+old ones have failed, in a fixed order.
 
-**Mutual provenance** [73] — Each party knows through the other's act. It is symmetric, and no one is
-related to themselves, so it can tell apart two parties that are otherwise identical.
+**Primary sense of agreement** [84] — Overlap: some outcome is acceptable to every party. Agreeing
+on a value, wills coinciding, and a will fitting the world are all special cases. Sameness alone
+cannot produce overlap.
+
+**Persistence (P6)** [81] — That a party at one time is a particular party later. Not needed to tell
+whether people agree; needed to tell whether anyone broke their word. Once parties have shared all their information,
+memory and causal links no longer fix who is who (81, 83.REV1).
+
+**Mutual provenance** [73] — Each party knows through the other's act. It is symmetric and, for two parties
+assumed distinct, no one is related to themselves, so it tells them apart without grounding their
+distinctness (83.REV3).
 
 **Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
 is the case where there are none. Representing them is not showing that they exist.

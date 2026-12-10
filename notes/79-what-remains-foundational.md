@@ -32,7 +32,10 @@ The log has asked 177 numbered open questions.
    - The space of possibilities is fixed in every model, so nothing can be reconceived (63.OPEN1).
    - Content is sets of possibilities, so two necessarily equivalent contents cannot differ
      (25.OPEN3).
-   - Must kinds of act be shared between agents (14.OPEN2)?
+   - Must kinds of act be shared between agents (14.OPEN2)? *[REV 83.REV14: ARG2 below moves this to
+     the optional layers; the counts above are as of stage 75. Since then 68.OPEN2, 71.OPEN2,
+     75.OPEN1, 12.OPEN4, 25.OPEN1, 20.OPEN1, 25.OPEN2 and 50.OPEN1 are closed, and 71.OPEN1 is
+     replaced by 78.OPEN1.]*
 6. **Optional layers (lower priority):**
    - does a covenant need a shared linking will (22.OPEN2)?
    - do the central questions need T_N (08.OPEN6)?
@@ -235,7 +238,7 @@ the core, not changes to it.
 | 46.OPEN1 | General level-n THM2; runs with time | first half answered (46.THM3); second half open | E | Richer model |
 | 47.OPEN1 | Formalise 41's embedding | answered (61) | — | |
 | 49.OPEN1 | p-intentions without coincidence | answered (49.THM3) | — | |
-| 50.OPEN1 | Robust realisation on ω-histories with nature | open (argued, 56.REV1) | E | Infinite-time generalisation of 38.THM1 |
+| 50.OPEN1 | Robust realisation on ω-histories with nature | open (argued, 56.REV1); *[REV 83.REV14: answered, modulo 71.DOUBT1: sufficiency by 71.THM2, necessity by 78's `ia_of_robust`]* | E | Infinite-time generalisation of 38.THM1 |
 | 52.OPEN1 | Build 06.CEX3 with 11.CEX1 | settled (54.REV2) | — | |
 | 58.OPEN1 | Commitment inside the tree | partly (58 §5, THM6–8); wills over histories open | E | Layer-2 model integration |
 | 58.OPEN2 | Cross-intersecting families need a common point? | answered (58: no, trivially); non-trivial version not pursued | — | |

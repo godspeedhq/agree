@@ -7,7 +7,8 @@ admitting it. Lean: `TreeBridge.lean` (integration layer).*
 ## Plain-language summary
 
 The log had formalised branching time twice:
-- `Tree` (stage 32): finite trees built up step by step;
+- `Tree` (stage 32): finite trees built up step by step *[REV 83.REV12: finite-**depth**: any number of
+  successors is allowed]*;
 - `Chains` (stage 71): any partial order, with histories as maximal chains (14.DEF1 as written).
 
 This stage proves the first is a special case of the second. The positions in a finite tree, ordered
@@ -54,8 +55,9 @@ profile realised) follows from 71.THM2, given `Live`, or given well-formedness (
 `Live`). ✓L
 
 **77.ARG1 (what this does for the core).**
-- The tree of P1a/P2 is now **one** theory. `Tree` is its finite, inductive fragment, and every
-  theorem of 32 and 38 about it is, via the bridge, a theorem about maximal chains.
+- The tree of P1a/P2 is now **one** theory. `Tree` is its finite, inductive fragment, and every theorem of 32 and 38 about it is, via the bridge, a theorem about maximal chains. *[REV
+  83.REV12: overstated; the bridge covers NC, IA, realisation and 14.THM2. 38's robust realisation is
+  not bridged (77.OPEN1).]*
 - 68.OPEN2 and 71.OPEN2 are answered.
 - **Remaining:**
   - GlobalNoNature ⇔ `NoNature` (which would let 71.THM5 be read on finite trees);

@@ -44,3 +44,5 @@ import Agree.Escape
 import Agree.Intervene
 import Agree.Persistence
 import Agree.WillShape
+import Agree.PrimarySense
+import Agree.Reconceive

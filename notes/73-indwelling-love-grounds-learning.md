@@ -10,14 +10,18 @@ that hold **by construction** or are **immediate from definitions** are marked a
 
 **Indwelling ("I am in the Father, and the Father in me").** Four precise readings of "a is in b and
 b is in a" were tested:
-- **Each has all the other's information.** This forces their information to be **identical**: it
+- **Each has all the other's information.** This forces their partitions *[REV 83.REV5: "partitions",
+  not "information": what each can distinguish is the same]* to be **identical**: it
   is sameness in one respect, like stage 01's agreement-as-sameness (73.THM1). The parties stay
   distinct only if they differ in something else, such as their wills (73.CEX1).
 - **Each one's will contains the other's.** Then the wills are equal: one will (stage 12) (73.THM2).
 - **Each one's will determines the other's.** This keeps the wills distinct, and they can even
   overlap at every profile without being equal (73.CEX2).
 - **Each knows through the other's act** (stage 69's provenance, made mutual). This is the only
-  reading that is symmetric, non-trivial, and **by itself** keeps the two distinct: no one knows
+  reading that is symmetric, non-trivial, and **by itself** keeps the two distinct *[REV 83.REV3:
+  overstated. Irreflexivity comes from assuming the two are distinct (a ≠ b); provenance then weakly
+  discerns them, but it does not ground their distinctness, which is 10.OPEN2. Nor is it the only
+  reading keeping them distinct: mutually determining wills can too (CEX2)]*: no one knows
   through themselves (73.THM3).
 
 A general point: any "in" that also holds of each party with itself (reflexive) cannot by itself
@@ -123,7 +127,8 @@ evaluation and acts). One tracks i's will; the other is the actual evaluation he
 Regard for **the person's will**, as opposed to for its content, is a counterfactual rule over i's
 possible wills, a dependence across profiles like 09's will-determination.
 
-**73.THM5 (`mutual_regard_any_content`) [general, Bool].** If each will is the threshold of an
+**73.THM5 (`mutual_regard_any_content`) [model: the rule `track`, threshold 1; 83.REV4].** *Not
+general: E W x = if W x then 2 else 1 tracks every W, but its threshold-1 will is everything.* If each will is the threshold of an
 evaluation that tracks the other's will, every common will is consistent (06.THM7(c) again). ✓L
 
 **73.PHIL2.**

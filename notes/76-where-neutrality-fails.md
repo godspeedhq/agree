@@ -66,7 +66,10 @@ profile has no fixed outcome. So on any domain containing it there is no neutral
   in place. Everywhere else, an even-handed rule can make the choice.
 - This parallels 26.THM5, where a leader's authority is confined to what the parties left open. Here
   the "outcome-asymmetry" of T_N, or the source-asymmetry of T_S, is needed only where the
-  attitudes' own symmetries leave the choice open.
+  attitudes' own symmetries leave the choice open. *[REV 83.REV10: wrong for T_S. 76 concerns
+  outcome symmetries only: ({x},{y}) has fixed outcomes yet admits no rule both neutral and anonymous
+  (10.THM8), and EX1's rule is itself a party asymmetry. The party (T_S) version needs the joint
+  symmetry group (ARG2), argued only. Also "elsewhere it is not" is per domain.]*
 
 **76.ARG2 (scope).**
 - The result is about **determinate** rules on profiles of wills.

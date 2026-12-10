@@ -71,7 +71,9 @@ compliant non-empty wills forces all wills to its outcome. ✓L
 - The asymmetry must lie in the **outcomes**. Something distinguishes them that the attitudes do
   not.
 - In the framework's terms, that is a non-neutral component over X: P7 "objective good" (DEPENDENCIES
-  §4), or a P4b evaluation held by no party.
+  §4), or a P4b evaluation held by no party. *[REV 83.REV11: or a mere convention, e.g. a tie-break
+  "noon when in doubt". A fixed outcome-asymmetry need not be an evaluation, nor "better"; PHIL1's
+  "some content counts as better" should read "some content is singled out".]*
 - So, for the anchoring role: **reductive T_N with a neutral rule cannot anchor; reductive T_N with a
   non-neutral rule has a primitive outcome-preference built into the rule.**
 

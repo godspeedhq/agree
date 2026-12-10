@@ -14,8 +14,9 @@ Ann's will, keep Ben's" describes an impossible situation. Is the question coher
 **Answer: yes, but it splits into three readings, and the framework separates them.**
 
 1. **Stay within what is possible.** No one alone is ever a difference-maker: two possible
-   situations never differ in one linked party alone (80.THM1). The **group together** can be: it
-   makes a difference exactly when the outcome varies across the possible situations (80.THM2). This
+   situations never differ in one linked party alone (80.THM1). The **group together** can be: the **whole** group makes a difference exactly when the outcome varies
+   across the possible situations (80.THM2) *[REV 83.REV9: for the grand coalition only; a proper
+   linked group can fail this, CEX1]*. This
    reading needs nothing beyond the possible situations. It is **the forced reading** if nothing else
    is assumed.
 2. **Imagine the impossible.** Rules are defined on all situations, possible or not (09's choice), so
@@ -78,7 +79,8 @@ counterpossibly. THM3 needs finiteness. ✓L (cf. 09's `eventuallyTrue`)
 **80.THM4 (`surgDM_le_counterpossible`) [general].** If surgery on i leaves every other will
 unchanged, a structural difference-maker is an unrestricted one. ✓L
 
-**80.CEX4 (`padoa_mechanisms`) [model].** `commonSource` and `oneWay` have **the same generator**,
+**80.CEX4 (`padoa_mechanisms`) [model; by construction, 83.REV9: the two differ only in the free
+surgery field].** `commonSource` and `oneWay` have **the same generator**,
 whose range is proved to be `allEqual`. For the rule "Ben's will", Ann is a structural difference-maker
 under one-way and not under common source. ✓L
 
@@ -90,7 +92,8 @@ coincide at the source. ✓L
 - **12:** "one will" places agency in the common source or the group (12.COR2).
 - **30:** necessity is modal (30.DEF1), so it cannot by itself separate causal roles. Only a
   mechanism can.
-- **55:** a leader among linked wills exists only in a one-way mechanism.
+- **55:** a leader among linked wills exists only in a one-way mechanism. *[REV 83.REV9: this and "only
+a mechanism can" above are argued, not proved.]*
 - **12.PHIL1 / 12.OPEN2:** whether the source "is" an agent remains a philosophical question, not
   settled here.
 

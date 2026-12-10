@@ -127,6 +127,9 @@ refer back precisely.
 - [80 — Can one change a will that cannot differ?](80-interventions-on-one-will.md)
 - [81 — Is "the same party over time" a primitive?](81-persistence.md)
 - [82 — Is a will always a set?](82-is-a-will-a-set.md)
+- [83 — Ninth audit (stages 73–82)](83-ninth-audit.md)
+- [84 — Is there one primary sense of "agree"?](84-one-primary-sense.md)
+- [85 — Coming to see a new possibility; contents finer than possibilities](85-reconceiving-and-fine-content.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
