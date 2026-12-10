@@ -273,5 +273,5 @@ suffices only under knowledge.
 
 - *(Answered in 40.THM1.)* **39.OPEN1** Does 09.THM3 have an analogue for total difference-making? For example: under an
   anonymous rule and a symmetric dependence structure, is there no leader by deference?
-- **39.OPEN2** Rebuild 16.CEX4 completely (with non-nested information) in Lean, as one model per row.
+- *(Central row answered in 43.THM1.)* **39.OPEN2** Rebuild 16.CEX4 completely (with non-nested information) in Lean, as one model per row.
 - **39.OPEN3** Re-run 30.THM2 with every sense indexed by level (39.DEF2), exhibiting all separations.

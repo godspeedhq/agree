@@ -87,6 +87,7 @@ refer back precisely.
 - [40 — Symmetry rules out leadership by deference too](40-symmetry-and-deference.md)
 - [41 — Every cyclic pattern can be locally consistent with no joint outcome](41-cyclic-patterns.md)
 - [42 — Yes-or-no wills suffice](42-yes-or-no-suffices.md)
+- [43 — Genuine joint agreement without common knowledge, built](43-the-repaired-table.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

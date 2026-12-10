@@ -206,7 +206,7 @@ Dimensions:
 > **[REV] 39.REV5.** Under J4 as written, N5 (equal information) and N2 (nested information) cannot
 > lack CK: if a party's information is the coarsest, what it knows is common knowledge (39.THM2,
 > machine-checked). GJ ⇏ CK needs non-nested information (39.CEX1). N1, N3 and N4 need
-> re-stipulation (39 §3).
+> re-stipulation (39 §3). **Replaced by 43.TAB1**; the GJ ⇏ CK row is built in Lean (43.THM1).
 
 **Consequences.**
 - GJ ⇏ Pref (N1); GJ ⇏ Know (N2); GJ ⇏ CK (N2, N5); GJ ⇏ Rel₂ (N1, N2).
