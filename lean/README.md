@@ -116,6 +116,7 @@ The plain-language reading of each result is in the right-hand column.
 | `act_measurable`, `fit_W₀`, `gj_without_ck` | 43.THM1, **replaces 16.CEX4 N2/N5** | Two people can genuinely agree, each knowing it worked, without its being common knowledge, but only if each knows something the other doesn't. |
 | `epistemic_logical`, `agentive_practical`, `all_combinations` (Senses) | 44.THM1–2, **replaces 30.THM2** | "Could they have disagreed?" splits into wills and acts. Each has one internal link; nothing connects the two, and preference is independent of both. |
 | `m5_m1`, `m4_m1`, `m3_m5`, `readings_combinations` | 45.THM1–2, **replaces 30.THM3's independence** | Achievement ⇒ contingency ⇒ ruling something out ⇐ cost; evidence stands apart. |
+| `transparent_empty`, `no_ck`, `no_interdependent`, `no_attack`, `two_levels` | 46.THM1–2 | Messengers that can be lost never produce common knowledge, so "I'll go if I know you'll go" never forms over them, and coordinated attack is impossible. Each finite level of "I know you know" is still reachable. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

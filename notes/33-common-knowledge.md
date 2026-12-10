@@ -202,6 +202,7 @@ event is not decoration: it is **what selects** which public event the intention
 
 > **[REV] 36.REV3.** ARG2 is [argued; imported theorem]: it combines a static result with Halpern &
 > Moses's run-based theorem, and the run-based model is not built here (36.OPEN2).
+> **[REV] 46.REV1.** Built for the alternating-messenger channel; machine-checked (46.THM1).
 
 **33.ARG3 (Velleman's worry, made exact).** THM4: "nobody intends" always solves the interdependence
 equations. The structure alone never forces intending; it forces only that intending, if it happens,

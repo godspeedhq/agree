@@ -158,4 +158,4 @@ the run-based model is not built here. Tag: [argued; imported theorem].
 
 - *(Answered negatively in 39.THM5.)* **36.OPEN1** For belief, does 36.THM1 hold with "coincidence" replaced by "common belief where all
   intend", for any strongly connected graph? (Expected yes, by 35.THM1's proof. Not checked.)
-- **36.OPEN2** Build a run-based model (Halpern & Moses style) to turn 33.ARG2 into a theorem.
+- *(Answered for the messenger channel in 46.)* **36.OPEN2** Build a run-based model (Halpern & Moses style) to turn 33.ARG2 into a theorem.
