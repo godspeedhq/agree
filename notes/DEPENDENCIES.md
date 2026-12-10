@@ -54,7 +54,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | authority (scoped, conditional, temporary) | P4a (commitment), P1b | 10.DEF1, 26.REV2 |
 | responsibility (directed) | P4a, P2 (dstit) | 26.DEF1 |
 | execution, but-for source | P1a, P2 | 14.DEF7–8; selection (37.DEF1) and facilitation are special cases (37.THM1) |
-| commitment, covenant, breach, restoration | P4a, P1b | 05–07, 13, 14.DEF9 |
+| commitment, covenant, breach, restoration | P4a, P1b | 05–07, 13, 14.DEF9; built over time in 58 |
 | knows, believes, can establish, can attest, distributed knowledge | P3 (and plausibility for belief) | 27.DEF1 |
 | sufficient knowledge | P3, P2 | 27.DEF2 |
 | capability, permission, obligation (T_S) | P2; P4a (commitments) | 29.DEF1 |
@@ -79,6 +79,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
+| 58.THM1–5 ✓L | commitment over time: non-narrowing keeps agreement; its end is a narrowing; endurance without an anchor | 05.DEF5, 13.REV3 |
 | 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
 | 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K2 ⇒ intended, K4a ⇒ intended (56), otherwise free | 11.DEF1 (levels as data) |
 | 53.THM1–2 ✓L | execution without origin is overdetermination (two agents; jointly for more, 56.CEX1) | 08.DEF2, H13 (IA) |
@@ -140,7 +141,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 193 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 205 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -160,6 +161,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Perfections | 06.THM8, 52.THM1–2 |
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
+| Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–5 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |

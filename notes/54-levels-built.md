@@ -85,7 +85,8 @@ Know and Pref are as in 52.
 
 **54.REV2 (of 06.CEX3, 52.OPEN1).** Settled at this level of description. A temporal model of
 commitment (what a covenant rules out at later moments) is not built. That belongs with the normative
-extension, which stays deferred with forgiveness.
+extension, which stays deferred with forgiveness. *([REV] 58.REV1: the structural part is not
+normative and is built in 58.)*
 
 ## 4. Status of the rebuild (stages 43–54)
 

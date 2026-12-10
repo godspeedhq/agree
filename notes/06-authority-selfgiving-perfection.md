@@ -283,7 +283,8 @@ Pref ⇏ Act (M5); Pref ∧ Know ⇏ Act without R (M3); Act ∧ Know ⇏ Pref (
 W ⇏ G and W ⇏ C. **[REV] 52.REV1–2:** CEX1 and CEX2 are built in Lean (`Perfections.lean`); CEX2 holds
 even with both parties rational; THM8 is machine-checked.)*
 
-**06.CEX3 (Rel is independent of the present-tense dimensions).**
+**06.CEX3 (Rel is independent of the present-tense dimensions).** *([REV] 58.CEX2: built over time;
+Rel₂ as K3a gives lasting agreement of wills, not of acts; lasting agreement does not need it.)*
 - M6: Act, Know and Pref all hold now, but the future is unconstrained: two strangers in a moment of
   perfect coincidence. ¬Rel₁, ¬Rel₂.
 - M7: Rel₂ holds (mutual commitment), but current acts differ on a matter outside the commitment's

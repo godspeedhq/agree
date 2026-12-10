@@ -315,6 +315,13 @@ LK and GK.
 **Existence, discovery, realisation** [28] — That a joint outcome exists; that it can be found; that
 the parties actually land in it. Acting separately is safe only when the agreeable set is a product.
 
+**Non-narrowing commitment** [05, 58] — Never withdrawing an outcome one has accepted. If every party
+keeps it, agreement once reached lasts; if agreement ends, someone narrowed.
+
+**Anchor; cross-intersecting covenant** [58] — An anchor is an outcome that stays acceptable to all
+throughout. Agreement of wills can last without one, if each party's possible wills always meet the
+other's. An act relied on in advance needs one.
+
 **Derived will; relational restraint** [29] — The best one can do, by one's own preferences, among
 what one's commitments to others allow. Restraint then comes from the relationship. The capacity to be
 bound by a commitment cannot itself be derived.
@@ -391,6 +398,7 @@ a sibling of"). One-directional: a relates to b but not b to a ("is a parent of"
 | 𝓛ₜ | the wills an agent considers possible at t | 05 |
 | Next(L), Cap(L) | wills still open after commitments; wills the agent is capable of | 05, 06 |
 | K | commitment: the acts or wills an agent binds itself to | 07 |
+| L_i(t), F_i | party i's will at time t; the wills i may hold under a covenant | 58 |
 | Pᵢ, Bᵢ | information set; belief set | 05 |
 | [R] | the set of states in which a relationship R holds | 05, 07 |
 | λ | degree of regard for the other's whole good | 06 |
