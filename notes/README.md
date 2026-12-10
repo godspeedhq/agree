@@ -103,6 +103,7 @@ refer back precisely.
 - [56 — Sixth audit (stages 46, 48–54)](56-sixth-audit.md)
 - [57 — Synthesis: what stages 00–56 establish](57-synthesis.md) — **start here**
 - [58 — Commitment over time, built](58-commitment-over-time.md)
+- [59 — Scripture revisited in the light of the results](59-scripture-revisited.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -322,6 +322,13 @@ keeps it, agreement once reached lasts; if agreement ends, someone narrowed.
 throughout. Agreement of wills can last without one, if each party's possible wills always meet the
 other's. An act relied on in advance needs one.
 
+**Knowledge of a person** [59] — Knowing someone, as opposed to knowing that something is true. Not
+expressible in the framework, which knows only facts; partly expressible as knowing answers to
+questions about them (59.OPEN7).
+
+**Self-consistency vs covenant** [59] — Two senses of commitment: keeping one's own will constant, and
+restricting oneself so that another can safely rely. The log used one word for both (59.OPEN6).
+
 **Derived will; relational restraint** [29] — The best one can do, by one's own preferences, among
 what one's commitments to others allow. Restraint then comes from the relationship. The capacity to be
 bound by a commitment cannot itself be derived.

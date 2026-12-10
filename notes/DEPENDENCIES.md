@@ -142,7 +142,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 209 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 211 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -162,7 +162,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Perfections | 06.THM8, 52.THM1–2 |
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
-| Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–8, 58.CEX3 |
+| Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–8, 58.CEX3; 59.THM1–2 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
@@ -215,6 +215,9 @@ classical; see the caveat in `lean/README.md`).
 - Which reading of "meaningful agreement" is intended (30.PHIL1). Each has its own answer.
 - T_S vs T_N (08.OPEN6, 29.OPEN1).
 - Whether agreement must be transparent (33.PHIL1); whether the motivating relationships run on knowledge or belief (35.PHIL1). This replaces 31.OPEN1, which 33.ARG1 answered.
+- Questions raised by rereading the texts (59.OPEN1–7): love beyond its content; mutual indwelling;
+  relationships with no first moment; grounds as conditions or explanations; learning a disposition;
+  commitment as self-consistency vs covenant; knowledge of persons.
 - Forgiveness and the moral side of restoration: **deferred**.
 
 ## 10. Is there a small, stable core?

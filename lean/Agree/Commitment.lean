@@ -147,6 +147,27 @@ theorem endures_without_anchor (L : Fin 2 → ℕ → Finset (Fin 3)) (h : ∀ i
   exact ⟨x, fun i => by fin_cases i <;> simp [hx.1, hx.2]⟩
 
 
+
+/-! ### Time without a first moment (59.ARG on John 17:5, 17:24) -/
+
+/-- 59.THM1: 58.THM1 needs no first moment. Over any ordered time (e.g. the integers), if every
+party's will is non-narrowing (monotone), agreement at `s` gives agreement at every later time. -/
+theorem covenant_endures_order {T : Type*} [Preorder T] (L : ι → T → Finset α)
+    (h : ∀ i, Monotone (L i)) {s : T} (ha : Agr fun i => L i s) :
+    ∀ t, s ≤ t → Agr fun i => L i t := by
+  intro t hst
+  obtain ⟨x, hx⟩ := ha
+  exact ⟨x, fun i => h i hst (hx i)⟩
+
+/-- 59.THM2: on integer time, an agreement can hold at every moment with no moment at which it
+begins: every moment at which it holds has an earlier one at which it already held. -/
+theorem agreement_without_beginning :
+    ∃ L : Fin 2 → ℤ → Finset Bool, (∀ i, Monotone (L i)) ∧
+      ∀ t, (Agr fun i => L i t) ∧ (Agr fun i => L i (t - 1)) :=
+  ⟨fun _ _ => {true}, fun _ _ _ _ => le_rfl,
+    fun _ => ⟨⟨true, fun _ => Finset.mem_singleton_self _⟩,
+      ⟨true, fun _ => Finset.mem_singleton_self _⟩⟩⟩
+
 /-! ### Commitment in the branching tree (58.OPEN1, 14.DEF9) -/
 
 section InTree

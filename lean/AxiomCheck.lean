@@ -23,6 +23,8 @@ import Agree
 #print axioms Agree.Commitment.restored_but_record_broken
 #print axioms Agree.Commitment.cross_no_anchor
 #print axioms Agree.Commitment.endures_without_anchor
+#print axioms Agree.Commitment.covenant_endures_order
+#print axioms Agree.Commitment.agreement_without_beginning
 #print axioms Agree.Commitment.realises_iff_faithful
 #print axioms Agree.Commitment.keepable_iff_allRealisable
 #print axioms Agree.Commitment.robustlyKeepable_iff_iaAll
