@@ -302,18 +302,18 @@ possession (04.LING10). The framework's later stages dropped giving. See §4.
 
 ## 6. Question 4: new questions [OPEN]
 
-- **59.OPEN1 (love).** Is love a structure beyond its content (giving, disclosure, commandment kept),
+- **59.OPEN1 (love).** *([REV] 73 §2.)* Is love a structure beyond its content (giving, disclosure, commandment kept),
   for example a ground of these, or is it exhausted by them? If it is a regard-type structure, what
   supplies its content, given 06.THM7(c)?
-- **59.OPEN2 (indwelling).** Is there a mathematical relation that is symmetric, reflexive and
+- **59.OPEN2 (indwelling).** *([REV] 73 §1.)* Is there a mathematical relation that is symmetric, reflexive and
   "inclusion-like" without being containment? Candidates such as mutual co-determination (01.THM2)
   or mutual possession (17:10) are not yet tested against the texts' use.
 - **59.OPEN3 (unformed relationships).** *([REV] answered for deterministic finite dynamics in 69.)* In a relationship with no first moment, what plays the role
   of the selecting event (33.THM4) and of the anchor (08.THM1)? Is a fixed point that "always held"
   a solution that needs no selection, or does the selection problem simply have no answer there?
-- **59.OPEN4 (grounds).** Do the texts' "because" and "for" (10:17, 8:29) mark live conditions or
+- **59.OPEN4 (grounds).** *([REV] 73 §3.)* Do the texts' "because" and "for" (10:17, 8:29) mark live conditions or
   explanations? The answer decides which level of possibility (44) the relationship has.
-- **59.OPEN5 (learning).** Can learning a disposition be modelled with the existing primitives
+- **59.OPEN5 (learning).** *([REV] 73 §4.)* Can learning a disposition be modelled with the existing primitives
   (change of will and evaluation over time), or does it need a primitive of policy change?
 - **59.OPEN6 (two senses of commitment).** Separate commitment as self-consistency from covenant as
   making another's reliance safe. Do they come apart in the structural core? Example: a commitment

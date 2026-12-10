@@ -350,6 +350,9 @@ support. Forced performers are those in no collapsible group.
 established if it begins at some time. With endless past, a fixed rule and finitely many states,
 nothing is established.
 
+**Mutual provenance** [73] — Each party knows through the other's act. It is symmetric, and no one is
+related to themselves, so it can tell apart two parties that are otherwise identical.
+
 **Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
 is the case where there are none. Representing them is not showing that they exist.
 
