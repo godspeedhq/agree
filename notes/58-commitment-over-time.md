@@ -133,3 +133,43 @@ replaces THM5's families?
 
 **58.OPEN2.** With more than two parties, do cross-intersecting families (every choice of one will
 per party meets) ever need a common point? Helly-type conditions (11.THM5) suggest not in general.
+
+---
+
+## 5. Addendum: commitment inside the branching tree (58.OPEN1, in part)
+
+*Plain language.* In the branching tree of stage 14, a commitment is a set of plans an agent binds
+itself to. Three things are now proved:
+- **Keeping everyone's commitments is one thing, not many.** A course of events is faithful to each
+  person's commitment separately exactly when it carries out a combined plan.
+- **My commitment can never be made impossible to keep by yours, whatever we commit to, exactly when
+  every combination of plans can be carried out.** By stage 32, that means: when the tree is viable.
+  With no chance branching, it means our choices are independent at every moment.
+- **Without that, commitments can clash through the world.** Two people whose choices are tied, so
+  that both choose yes or both choose no, can commit to "yes" and "no". Each commitment can be kept on
+  its own. Together they cannot, although neither commitment is about the other.
+
+**58.DEF2 (14.DEF9 in the tree).** At the root of a discrete tree, a commitment of i is a set K_i of
+i's strategies. A history is **faithful** to a strategy of i if, at every node it passes, it lies in
+the cell that strategy prescribes for i. The commitments are **jointly keepable** if some history is
+faithful, for each i, to some strategy in K_i.
+
+**58.THM6 (`realises_iff_faithful`) [general].** A history realises a profile iff it is faithful to
+each agent's strategy. ✓L
+
+**58.THM7 (`keepable_iff_allRealisable`) [general].** Every family of non-empty commitments is jointly
+keepable iff every profile is realised. With 32.THM1–2:
+- in well-formed trees, iff the tree is viable;
+- with no nature, iff IA holds at every node. ✓L
+
+**58.CEX3 (`conflict_through_world`) [model].** One node, two agents, successors "both yes" and "both
+no". Commitments "0 chooses yes" and "1 chooses no" are each keepable, and not jointly keepable. ✓L
+
+**58.ARG4.**
+- (a) IA has a second reading: **no commitment can be defeated by another's commitment through the
+  structure of the world.** This complements 14.THM5 (no one can guarantee what another can prevent).
+- (b) 58.THM7 is about **some** faithful history existing. If nature may still choose, keeping a
+  commitment whatever nature does is the robust version. By 38.THM1 it should hold exactly when IA
+  holds at every node, with or without nature. Argued, not proved.
+- (c) The first half of 58.OPEN1 is not answered. Wills over histories, and "every history faithful
+  to all commitments keeps agreement", are not yet modelled in the tree.

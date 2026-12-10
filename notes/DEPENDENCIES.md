@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
 | 58.THM1–5 ✓L | commitment over time: non-narrowing keeps agreement; its end is a narrowing; endurance without an anchor | 05.DEF5, 13.REV3 |
+| 58.THM6–7 ✓L | in the tree: faithfulness composes; all commitments jointly keepable ⇔ every profile realised | 14.DEF9, P1a, P2 |
 | 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
 | 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K2 ⇒ intended, K4a ⇒ intended (56), otherwise free | 11.DEF1 (levels as data) |
 | 53.THM1–2 ✓L | execution without origin is overdetermination (two agents; jointly for more, 56.CEX1) | 08.DEF2, H13 (IA) |
@@ -141,7 +142,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 205 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 208 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -161,7 +162,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Perfections | 06.THM8, 52.THM1–2 |
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
-| Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–5 |
+| Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–7, 58.CEX3 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |

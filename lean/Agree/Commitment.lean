@@ -6,6 +6,7 @@ Wills change over discrete time t : ℕ. Agreement of wills at a time is a commo
 has admitted. All notions here are structural; nothing says whether breaking a commitment is wrong.
 -/
 import Mathlib
+import Agree.Tree
 
 namespace Agree.Commitment
 
@@ -144,5 +145,76 @@ theorem endures_without_anchor (L : Fin 2 → ℕ → Finset (Fin 3)) (h : ∀ i
   obtain ⟨x, hx⟩ := Finset.nonempty_iff_ne_empty.2 hne
   rw [Finset.mem_inter] at hx
   exact ⟨x, fun i => by fin_cases i <;> simp [hx.1, hx.2]⟩
+
+
+/-! ### Commitment in the branching tree (58.OPEN1, 14.DEF9) -/
+
+section InTree
+
+open Agree.DTree
+
+universe u
+
+variable {N : Type u}
+
+/-- 14.DEF9: a history is faithful to `i`'s strategy if, at every node it passes, it lies in the
+cell the strategy prescribes for `i`. Nothing is required of the others. -/
+def Faithful (i : N) : (t : DTree N) → Strat i t → Hist t → Prop
+  | .leaf, _, _ => True
+  | .node _ _ c next, σ, ⟨s, h⟩ => c i s = σ.1 ∧ Faithful i (next s) (σ.2 s) h
+
+/-- 58.THM6: being faithful to each agent's strategy separately is the same as realising the
+profile. Faithfulness composes. -/
+theorem realises_iff_faithful :
+    ∀ (t : DTree N) (σ : ∀ i, Strat i t) (h : Hist t), Realises t σ h ↔ ∀ i, Faithful i t (σ i) h
+  | .leaf, _, _ => by simp [Realises, Faithful]
+  | .node _ _ _ next, σ, ⟨s, h⟩ => by
+      simp only [Realises, Faithful, realises_iff_faithful (next s)]
+      exact ⟨fun ⟨a, b⟩ i => ⟨a i, b i⟩, fun H => ⟨fun i => (H i).1, fun i => (H i).2⟩⟩
+
+/-- Commitments (sets of strategies, one set per agent) can be kept together: some history is
+faithful, for every agent, to some strategy within that agent's commitment. -/
+def JointlyKeepable (t : DTree N) (K : ∀ i, Set (Strat i t)) : Prop :=
+  ∃ h : Hist t, ∀ i, ∃ σ ∈ K i, Faithful i t σ h
+
+/-- 58.THM7: every combination of non-empty commitments can be kept together iff every profile
+of strategies is realised. So (32.THM1–2) iff the tree is viable, and with no nature iff IA holds
+at every node. -/
+theorem keepable_iff_allRealisable (t : DTree N) :
+    (∀ K : ∀ i, Set (Strat i t), (∀ i, (K i).Nonempty) → JointlyKeepable t K) ↔
+      AllRealisable t := by
+  constructor
+  · intro hK σ
+    obtain ⟨h, hh⟩ := hK (fun i => {σ i}) (fun i => Set.singleton_nonempty _)
+    refine ⟨h, (realises_iff_faithful t σ h).2 fun i => ?_⟩
+    obtain ⟨τ, hτ, hf⟩ := hh i
+    rw [Set.mem_singleton_iff] at hτ
+    exact hτ ▸ hf
+  · intro hall K hK
+    obtain ⟨h, hh⟩ := hall (fun i => (hK i).some)
+    exact ⟨h, fun i => ⟨_, (hK i).some_mem, (realises_iff_faithful t _ h).1 hh i⟩⟩
+
+/-- Two agents whose choices are tied: both choose `true` or both choose `false`. -/
+def tied : DTree (Fin 2) := .node Bool (fun _ => Bool) (fun _ s => s) (fun _ => .leaf)
+
+/-- The strategy of choosing `b` at the root. -/
+def choose (i : Fin 2) (b : Bool) : Strat i tied := (b, fun _ => PUnit.unit)
+
+/-- 58.CEX3: each commitment can be kept on its own; they cannot be kept together. The conflict
+comes from the world (IA fails), not from the content of the commitments. -/
+theorem conflict_through_world :
+    (∃ h, Faithful 0 tied (choose 0 true) h) ∧ (∃ h, Faithful 1 tied (choose 1 false) h) ∧
+      ¬ JointlyKeepable tied (fun i => {choose i (i = 0)}) := by
+  refine ⟨⟨⟨true, PUnit.unit⟩, by simp [Faithful, choose, tied]⟩,
+    ⟨⟨false, PUnit.unit⟩, by simp [Faithful, choose, tied]⟩, ?_⟩
+  rintro ⟨⟨s, _⟩, hh⟩
+  obtain ⟨σ0, h0, f0⟩ := hh 0
+  obtain ⟨σ1, h1, f1⟩ := hh 1
+  rw [Set.mem_singleton_iff] at h0 h1
+  subst h0 h1
+  simp [Faithful, choose, tied] at f0 f1
+  simp_all
+
+end InTree
 
 end Agree.Commitment
