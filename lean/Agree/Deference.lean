@@ -66,5 +66,34 @@ theorem leader_by_total_effect :
   have := congrArg (fun S => false ∈ S) h
   simp [agreementSet] at this
 
+/-- 40.THM1 (09.THM3 for total difference-making). Suppose the rule is anonymous and relabelling the
+free parties by `σ` relabels the generated profile by some `τ` (the dependence structure is
+symmetric under `σ`). If `i` is a total difference-maker, so is `σ⁻¹ i`. -/
+theorem total_differenceMaker_symm {F : Type*} (gen : (F → Set X) → Profile ι X)
+    (f : Profile ι X → Y) (hA : Anonymous f) (σ : Equiv.Perm F) (τ : Equiv.Perm ι)
+    (hgen : ∀ w, gen (w ∘ σ) = gen w ∘ τ) {i : F} (hi : TotalDifferenceMaker gen f i) :
+    TotalDifferenceMaker gen f (σ.symm i) := by
+  obtain ⟨w, w', hww, hne⟩ := hi
+  refine ⟨w ∘ σ, w' ∘ σ, fun j hj => hww (σ j) ?_, ?_⟩
+  · intro h
+    apply hj
+    rw [← h, Equiv.symm_apply_apply]
+  · rw [hgen, hgen, hA, hA]
+    exact hne
+
+/-- 40.COR1: if the symmetries reach every free party from every other, then with two or more free
+parties there is no sole total difference-maker: no leader by deference. -/
+theorem no_total_leader_of_symmetric {F : Type*} (gen : (F → Set X) → Profile ι X)
+    (f : Profile ι X → Y) (hA : Anonymous f)
+    (hsym : ∀ i k : F, ∃ (σ : Equiv.Perm F) (τ : Equiv.Perm ι),
+      (∀ w, gen (w ∘ σ) = gen w ∘ τ) ∧ σ.symm i = k)
+    {i k : F} (hik : i ≠ k) (hi : TotalDifferenceMaker gen f i) :
+    ¬ ∀ j, TotalDifferenceMaker gen f j → j = i := by
+  intro hsole
+  obtain ⟨σ, τ, hg, hk⟩ := hsym i k
+  have := total_differenceMaker_symm gen f hA σ τ hg hi
+  rw [hk] at this
+  exact hik (hsole k this).symm
+
 end Deference
 end Agree

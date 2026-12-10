@@ -110,6 +110,7 @@ The plain-language reading of each result is in the right-hand column.
 | `allRobust_of_iaAll`, `iaAll_of_allRobust`, `allRobust_iff_iaAll`, `natureRescue_not_robust` | 38.THM1 | Every plan can be carried out whatever chance does exactly when, at every moment, any combination of choices is possible. |
 | `deferrer_is_differenceMaker`, `nobody_on_deference_domain`, `leader_by_total_effect` | 39.THM1, **corrects 09.CEX1, 10.THM3** | A follower who copies the leader still "makes a difference" if you change the follower's will alone. Leadership by deference shows up only when the follower's will is allowed to follow. |
 | `coarsest_knowledge_common`, `equal_information_common`, `nonnested_no_ck` | 39.THM2, **corrects 16.CEX4** | If someone knows no more than anyone else, whatever they know is common knowledge. Lacking common knowledge needs each to know something the other doesn't. |
+| `total_differenceMaker_symm`, `no_total_leader_of_symmetric` | 40.THM1 | Under an even-handed rule, leadership by deference needs a lopsided pattern of who follows whom. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

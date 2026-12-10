@@ -84,6 +84,7 @@ refer back precisely.
 - [37 — Roles re-examined: selection, facilitation and execution](37-roles-reexamined.md)
 - [38 — Carrying out a plan whatever nature does](38-robust-realisation.md)
 - [39 — Sweep of models described only in words](39-sweep-of-word-models.md)
+- [40 — Symmetry rules out leadership by deference too](40-symmetry-and-deference.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
