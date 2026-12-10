@@ -195,3 +195,6 @@ bring Arrow in full.
 - **31.OPEN2** For which pairs of roles (26) and freedoms (21) can both occur on the **same** matter?
 - **31.OPEN3** Check the "possibly known" rows of §6 against the literature.
 - **31.OPEN4** Supply or refute the 12 missing separations of 21.THM1.
+
+> **[REV] 32.REV3–4.** 15.THM2 joins the restated-theorems table (a restatement of surjectivity under
+> IA). The axiom report used by this audit missed nested namespaces; fixed in 32.

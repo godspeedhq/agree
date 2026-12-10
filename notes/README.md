@@ -76,6 +76,7 @@ refer back precisely.
 - [29 — Preference, capability, admissibility, obligation, choice](29-preference-capability-admissibility-obligation.md)
 - [30 — Five kinds of possibility; necessary alignment and identity](30-possibility-necessity-identity.md)
 - [31 — Adversarial audit](31-adversarial-audit.md)
+- [32 — The branching tree in Lean](32-the-tree-in-lean.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

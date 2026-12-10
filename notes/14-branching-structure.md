@@ -132,6 +132,11 @@ avoid. Then all profiles are still realisable, though IA fails somewhere.
 correlated with the first's (IA fails at m₂). Strategies choosing m₁ at m₀ are realised regardless.
 Profiles choosing m₂ meet the failure. So the precise equivalence is THM1, at each moment.
 
+> **[REV] 32.REV1.** This model does not support its claim: a profile choosing m₂ and mismatched
+> cells there is realised by no history, as its last sentence concedes. Machine-checked in 32: without
+> branching by nature the converse of THM2 **holds** (32.THM2); with nature it fails (32.CEX1). The
+> exact condition is viability (32.THM1). THM2 itself is confirmed (`allRealisable_of_iaAll`).
+
 **14.THM3 (linked possibility is failure of IA) [general].** 02's option β (necessary sameness with
 alternatives) at a moment m is representable in the tree iff IA fails at m.
 *Proof.* By 02.THM2–3, necessary sameness with alternatives forces a non-product possibility space.
@@ -182,6 +187,9 @@ i cannot guarantee φ.
 *Proof:* by IA, every cell of i meets Kⱼ (with the other agents' cells chosen arbitrarily), and that
 intersection lies outside ‖φ‖. ∎
 
+> **[REV] 32.REV2.** Needs at least one history through m (true in 14.DEF1's trees). Machine-checked
+> as `no_guarantee_against`.
+
 **14.THM6 (group agency) [general].** Under IA, a group G ⊆ N has as choice cells the non-empty
 intersections ⋂_{i∈G} Kᵢ. G can guarantee φ at m iff some combination of its members' cells lies in
 ‖φ‖ ∩ Hₘ.
@@ -223,7 +231,7 @@ Recorded so that reductions are not over-claimed:
 
 ## 7. Open questions
 
-- **14.OPEN1** THM2 assumes finite height and discrete time. For infinite histories, does dependent
+- **14.OPEN1** *(Sharpened in 32 §5 and 32.OPEN3.)* THM2 assumes finite height and discrete time. For infinite histories, does dependent
   choice suffice, or can realisability fail at the limit?
 - **14.OPEN2** Act types: must they be shared between agents (so that "the same act by two agents" makes
   sense, needed for 01's sameness), or only within each agent?

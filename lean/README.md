@@ -40,6 +40,7 @@ choice might change the results.
 | A profile is `ι → Set X` | `Profiles` | Parties are identified by index (01.ASM1) | Anonymity becomes invariance under `Equiv.Perm ι` |
 | A rule is defined on **all** profiles | `Profiles` | "Unrestricted domain" | Restricted domains are expressed as hypotheses |
 | The joint response is the function `ω ↦ (sᵢ ω)ᵢ` | `Kernel` | 01.THM2 | — |
+| A moment is a map `chᵢ : H → Cᵢ` per agent; a tree is the inductive `DTree` with choices on immediate successors | `Tree` | 14.DEF1–3; NC holds by construction (`nc_iff_factors`) | Only discrete trees with finite histories (notes/32.ASM1). Branching not separated by any agent is nature's |
 | Wills may be empty | `Profiles` | 09 assumed non-empty wills | The tie-breaking results do not need non-emptiness. Fitting is vacuous on empty agreement sets |
 
 ## Results
@@ -86,11 +87,20 @@ The plain-language reading of each result is in the right-hand column.
 | `necessary_coincidence_not_identity` | 30.THM1(b) | Two parties whose wills coincide in every possible situation, but whose preferences differ somewhere, are necessarily in agreement and still not the same. |
 | `agreementSet_no_parties`, `agreementSet_one_party` | 31.THM1 | With no parties, "everything is agreed"; with one, agreement is just its own will. The 09 sense is vacuous here. |
 | `closed_intervals_meet`, `open_intervals_fail`, `closed_halflines_fail` | 11.THM6, 31.REV1 | Finitely many closed intervals that overlap two at a time all overlap. Infinitely many open ones, or closed unbounded ones, need not. |
+| `ia_iff`, `nc_iff_factors` | 14.THM1, 14.DEF2 | Independence means every combination of choices can happen together. "No choice between histories that have not yet split" means choices depend only on the next moment. |
+| `butFor_defined`, `butFor_undefined_without_ia` | 14.THM4 | Under independence, "had she chosen otherwise, with everyone else the same" always describes something possible; without it, it may describe nothing. |
+| `no_guarantee_against` (+ `guarantee_vacuous_without_histories`) | 14.THM5 | No one can guarantee what someone else can prevent. *Needs at least one possible history.* |
+| `group_ia`, `group_exceeds_members` | 14.THM6, 32.THM3 | A group can guarantee what none of its members can. |
+| `necessary_iff_noninterfering` | 15.THM2 | Under independence, agreement in action that cannot fail is agreement that no combination of choices can break. *A restatement.* |
+| `necessary_codetermination` (+ `_needs_nonempty`) | 15.THM1 | If every possible pair of plans is bound together, all plans share one pattern. *Needs each party to have a plan.* |
+| `allRealisable_of_iaAll` | 14.THM2 | In trees where every history is finite, independence at every moment makes every combination of plans possible. |
+| `viable_iff_allRealisable` | 32.THM1 | The exact condition for every combination of plans to be possible. |
+| `viable_iff_iaAll_of_noNature`, `natureRescue_viable_not_iaAll` | 32.THM2, 32.CEX1, **corrects 14.CEX1** | Without chance branching, every plan being possible **is** independence at every moment. With it, chance can keep every plan possible even where independence fails. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation
 
-Each is recorded as a revision in notes/24.
+Items 1–4 are revisions in notes/24; items 5–6 in notes/32.
 
 1. **Finiteness was hidden** (09, 10.THM4). The step from "i is the only difference-maker" to "the
    result depends only on Lᵢ" needs finitely many parties (`depends_only_of_sole`). It fails for
@@ -104,11 +114,15 @@ Each is recorded as a revision in notes/24.
    audit and confirmed by Lean.
 4. **Factorisation needs a non-empty output type**, or an empty scenario space. The informal proof
    used this silently.
+5. **14.CEX1's model did not support its claim** (notes/32.REV1). The converse of 14.THM2 holds
+   without nature and fails with it.
+6. **14.THM5 and 15.THM1 need non-empty cases** (32.REV2): representation artefacts.
 
 ## Not formalised yet
 
-- **The branching structure (P1)**, the largest gap: the tree, choice partitions, NC, IA and dstit
-  (14). No result that depends on time or branching is machine-checked yet.
+- **14.DEF1's order-theoretic trees** (histories as maximal chains) and their equivalence with
+  `DTree`; infinite histories (14.OPEN1); act types, attitudes on moments, commitment, restoration
+  (32 §5). `DTree` covers discrete trees with finite histories.
 - Join trees and the general acyclic case (28.COR1; 28.OPEN1). Mathlib has no hypergraph acyclicity,
   so a definition would have to be added and documented.
 - Connecting 11.THM5 to Mathlib's `Convex.helly_theorem` (`Mathlib/Analysis/Convex/Radon.lean`).

@@ -42,6 +42,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A9 | the T_S / T_N fork | 08, 29 | kept open |
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
 | A11 | "ought implies can" | — | **not adopted** (29.ARG1) |
+| A12 | **discrete time, finite histories**, where strategies across time are used (32.ASM1) | 14.THM2, 32.THM1–2 | open (14.OPEN1, 32.OPEN3) |
 
 ## 3. Derived definitions (no new primitive)
 
@@ -72,8 +73,12 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 09.THM3 ✓L | anonymity excludes a leader | P4a, rules |
 | 10.THM4(a) ✓L | a leader cannot delegate under fitting rules | P4a, A4 |
 | 12.THM4 | non-rectangular joint wills are irreducible to role wills | P4a, P4ˢ |
-| 14.THM1 | IA ⇔ product at a moment | P1a, P2 |
-| 15.THM2 | under IA, necessary agreement in act = non-interference | P1a, P2, A3 |
+| 14.THM1 ✓L | IA ⇔ product at a moment | P1a, P2 |
+| 14.THM2 ✓L | IA everywhere ⇒ every profile realisable | P1a, P2, A12 |
+| 14.THM4–6 ✓L | but-for source under IA; no guarantee against a preventer; group agency | P1a, P2 |
+| 32.THM1–2 ✓L | realisable ⇔ viable; viable ⇔ IA everywhere iff no nature | P1a, P2, A12 |
+| 15.THM1 ✓L | necessary co-determination under a product (non-empty strategy sets) | P1a, P2, kernels |
+| 15.THM2 ✓L (restatement) | under IA, necessary agreement in act = non-interference | P1a, P2, A3 |
 | 17.THM1 ✓L (strengthened, 24.REV2) | no neutral resolute rule, any number of parties | P4a |
 | 17.THM3 | the dissent dilemma | P4a, P4ˢ |
 | 20.THM1 ✓L | threshold wills cannot express restraint | P4a, P4b |
@@ -109,7 +114,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 61 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 79 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -122,6 +127,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Gluing | 28.THM1–5, 11.COR1 |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
+| Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1 |
 
 Run `python -I scripts/axiom_report.py` in `lean/` for the per-theorem axiom list (constructive or
 classical; see the caveat in `lean/README.md`).
@@ -153,6 +159,7 @@ classical; see the caveat in `lean/README.md`).
 | 27 ✓L | sufficiency without any act |
 | 28.THM3 ✓L | acyclic, pairwise compatible, no joint outcome |
 | 31.REV1 ✓L | open intervals and closed half-lines |
+| 32.CEX1 ✓L | nature rescues every plan though independence fails at a moment |
 
 ## 9. Unresolved philosophical questions (kept open by instruction)
 
@@ -173,5 +180,6 @@ classical; see the caveat in `lean/README.md`).
 - **two assumptions under strain**: persistence and plurality (P6), and coarse semantics (P5);
 - **one interpretation-dependent structure** (P4ˢ).
 
-Every machine-checked result depends only on P2–P4 and the agreement set. None yet uses the tree (P1),
-which is the largest unformalised part.
+Since 32, the discrete, finite-history tree (P1a) is machine-checked at the level of choices and
+strategies. Time-dependent notions (commitment, breach, restoration, attitudes on moments) and
+14.DEF1's order-theoretic trees are still unformalised (32 §5).

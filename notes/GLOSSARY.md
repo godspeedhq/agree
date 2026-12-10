@@ -329,6 +329,10 @@ needs none.
 parties distinct on the matter. Agr_J: genuine joint agreement. Agr_that: a common accepted
 proposition. Agr_test: equal reports. GE and GK: collective existence and consistency (28).
 
+**Nature (branching by)** [14, 32] — Branching at a moment that no agent's cells separate. When present, every plan can be possible without independence at every moment (32.CEX1).
+
+**Viable (tree)** [32] — Every selection of cells at a moment is realised through some successor whose subtree is again viable. Exactly the condition for every profile of strategies to be realised (32.THM1); equal to independence at every moment when there is no nature (32.THM2).
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

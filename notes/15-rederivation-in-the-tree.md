@@ -62,6 +62,9 @@ every strategy of both agents has one and the same kernel κ.
 *Proof.* (⇐) is immediate. (⇒) Fix s₁ ∈ R₁: every s₂ ∈ R₂ has ker s₂ = ker s₁. Fix any s₂: every
 s₁′ ∈ R₁ has ker s₁′ = ker s₂ = ker s₁. ∎
 
+> **[REV] 32.REV2.** Needs R₁ and R₂ non-empty (the proof fixes an element of each). Machine-checked
+> as `necessary_codetermination`, with the vacuous counterexample.
+
 **15.COR1 (bound together, yet free to oppose) [general].** Under the conditions of THM1, alternatives
 remain possible, but only alternatives that **relabel** outputs with the same kernel. By 01.THM6
 (meaning-blindness), these include switching between obedience and defiance. *Model:* R₂ contains both
