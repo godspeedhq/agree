@@ -130,6 +130,8 @@ import Agree
 #print axioms Agree.Senses.m4_m1
 #print axioms Agree.Senses.m3_m5
 #print axioms Agree.Senses.readings_combinations
+#print axioms Agree.Senses.m3b_m5
+#print axioms Agree.Senses.readings_combinations_butFor
 #print axioms Agree.Moment.ia_iff
 #print axioms Agree.Moment.nc_iff_factors
 #print axioms Agree.Moment.butFor_defined
@@ -155,3 +157,4 @@ import Agree
 #print axioms Agree.Witness.act_measurable
 #print axioms Agree.Witness.fit_W₀
 #print axioms Agree.Witness.gj_without_ck
+#print axioms Agree.Witness.j3_nonvacuous

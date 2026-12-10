@@ -19,9 +19,10 @@ So in both kinds of leadership, the leader is **made** by an asymmetry:
 - **direct leadership:** asymmetry in the rule (09.THM3);
 - **leadership by deference:** asymmetry in the relationships (this stage).
 
-*Example:* two friends who each, independently, follow the same trusted advisor have a symmetric
-pattern. Neither leads the other. If one friend follows the other, the pattern is lopsided, and the
-one followed leads.
+*Example* (corrected in 47.REV1): two friends each have a younger sibling who copies them. The
+pattern is symmetric (swap the friends and their siblings), so neither friend leads, even though
+each friend's will moves two people. If instead one friend also copies the other, the pattern is
+lopsided, and the one copied leads.
 
 ---
 
@@ -32,7 +33,8 @@ parties' wills are computed from those they defer to); f is a rule on profiles.
 
 **40.DEF1 (symmetric dependence).** A permutation σ of the free parties is a *symmetry of the
 dependence structure* if relabelling the free wills by σ relabels the generated profile by some
-permutation τ of all parties: gen(w ∘ σ) = gen(w) ∘ τ.
+permutation τ of all parties: gen(w ∘ σ) = gen(w) ∘ τ, with **one** τ for every w (as in Lean;
+47.REV1).
 
 **40.THM1 (`total_differenceMaker_symm`) [general].** If f is anonymous and σ is a symmetry of the
 dependence structure, then i is a total difference-maker ⇒ σ⁻¹(i) is one.

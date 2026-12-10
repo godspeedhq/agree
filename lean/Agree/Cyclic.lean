@@ -325,7 +325,7 @@ theorem oneWill_no_joint (C : Finset N) (hC : 3 ≤ C.card) :
 
 end Binary
 
-/-- 41.COR1: the case where 28's parity attempt failed. Four parties, the four groups of three, values
+/-- 41.THM1, instance: the case where 28's parity attempt failed. Four parties, the four groups of three, values
 mod 3, targets `(1, 0, 0, 0)`: locally consistent, no joint outcome. -/
 theorem k43_no_joint :
     ¬ ∃ t : Fin 4 → ZMod 3, ∀ v ∈ (Finset.univ : Finset (Fin 4)),

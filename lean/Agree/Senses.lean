@@ -160,5 +160,32 @@ theorem readings_combinations :
        (M5 (model₂ m e a o c) ↔ o = true)) := by
   decide
 
+/-- 30.DEF2's (M3) on its own terms (14.DEF8, but-for source): the actual history (all cells
+`false`) fits, and some party has an available alternative cell which, with the other's actual cell,
+admits an available failing history. Weaker than `Agentive`. -/
+def ButFor : Prop :=
+  (∃ c, c ≠ false ∧ M.avI c = true ∧ ∃ n, M.avN n = true ∧ ¬ Fits M n c false) ∨
+  (∃ d, d ≠ false ∧ M.avJ d = true ∧ ∃ n, M.avN n = true ∧ ¬ Fits M n false d)
+
+def M3b : Prop := Fits M false false false ∧ ButFor M
+
+instance : Decidable (M3b M) := by unfold M3b ButFor Fits; infer_instance
+
+/-- 47.THM1: the but-for reading also gives contingency. -/
+theorem m3b_m5 (h : M.avJ false = true ∧ M.avI false = true) : M3b M → M5 M := by
+  rintro ⟨-, ⟨c, -, hc, n, hn, hf⟩ | ⟨d, -, hd, n, hn, hf⟩⟩
+  · exact ⟨n, c, false, ⟨hn, hc, h.1⟩, hf⟩
+  · exact ⟨n, false, d, ⟨hn, h.2, hd⟩, hf⟩
+
+/-- 47.THM2: 45.THM2 holds with the but-for reading of (M3) in place of the agentive one. -/
+theorem readings_combinations_butFor :
+    ∀ m e a o c : Bool, (a = true → o = true) → (o = true → m = true) → (c = true → m = true) →
+      ((M1 (model₂ m e a o c) ↔ m = true) ∧
+       (M2 (model₂ m e a o c) ↔ e = true) ∧
+       (M3b (model₂ m e a o c) ↔ a = true) ∧
+       (M4 (model₂ m e a o c) ↔ c = true) ∧
+       (M5 (model₂ m e a o c) ↔ o = true)) := by
+  decide
+
 end Senses
 end Agree

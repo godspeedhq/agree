@@ -91,6 +91,7 @@ refer back precisely.
 - [44 — The senses of "disagreement was possible", rebuilt by level](44-senses-by-level.md)
 - [45 — The readings of "meaningful agreement", rebuilt](45-meaningful-rebuilt.md)
 - [46 — The messengers: agreement over an unreliable channel, proved](46-the-messengers.md)
+- [47 — Fifth audit (stages 39–45)](47-fifth-audit.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

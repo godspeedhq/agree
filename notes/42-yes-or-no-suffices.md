@@ -44,8 +44,10 @@ of parties with |C| ≥ 3 and values in {yes, no}. For v ∈ C, the group C ∖ 
 
 **42.THM2 (41.THM0 with binary wills) [theorem; gadgets ✓L, embedding argued].** For every cyclic H,
 a locally consistent family of **binary** wills over H with no joint outcome exists.
-*Proof:* 41's embedding, with 42.THM1 for a clique gap in place of the sum gadget (the three-case
-local consistency argument uses only (a)), and 41.THM2 over ℤ/2 for a chordless cycle. ∎
+*Proof (repaired in 47.THM3):* 41's embedding, with 42.THM1 for a clique gap in place of the sum
+gadget, and 41.THM2 over ℤ/2 for a chordless cycle. **But** for a clique gap, the hyperedges that
+carry no equation must not will "anything". They must will "at most one yes among my members in C".
+With "anything", local consistency fails for |C| ≥ 4 (47.CEX1). ∎
 
 ## 2. Remarks
 
@@ -60,8 +62,8 @@ generalises the odd cycle of disagreements to any clique gap.
 
 **42.ARG3 (what it means).** "Exactly one of us" is a common shape of real wills: who brings the cake,
 who speaks for the group, who takes the night shift. Overlapping groups that each settle "exactly one
-of us" can be pairwise consistent and jointly impossible. This happens as soon as the groups form a
-clique gap, which is the smallest case beyond the pair.
+of us" can be pairwise consistent and jointly impossible. This can happen whenever the groups form a
+clique gap, the other groups willing "at most one of us" (47.THM3).
 
 ## 3. Revisions
 

@@ -171,7 +171,7 @@ def InterdependentBG (G : ι → ι → Prop) (π : ∀ i, Ω → C i) (pl : ι 
     Prop :=
   ∀ i, X i = I i ∩ {ω | ∀ j, G i j → Believes (π i) (pl i) (X j) ω}
 
-/-- 39.THM1 (a ring is not enough under belief). Three parties in a ring: 0 conditions on 1, 1 on 2,
+/-- 39.THM5 (a ring is not enough under belief). Three parties in a ring: 0 conditions on 1, 1 on 2,
 2 on 0. Party 2 sees the state and is disposed only at `true`; parties 0 and 1 see nothing, party 1
 finds only `true` plausible, party 0 finds both plausible. Everyone believes its own disposition.
 At `true` all three intend, yet party 0 does not believe that party 2 intends. Under knowledge a

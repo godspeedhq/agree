@@ -39,8 +39,9 @@ The main findings, in plain terms:
    if one party's information is the coarsest (everyone knows at least as much as it does), whatever
    it knows is common knowledge. Two rows of 16's table claimed otherwise. Agreement without common
    knowledge of fit needs **non-nested** information: each party knows something the other does not.
-   *Example:* Ann knows it is not Sunday, Ben knows it is not Saturday. Both know "it is a weekday or
-   Saturday" is not threatened in some cases, yet neither knows what the other knows.
+   *Example* (corrected in 47.REV1): three situations, 0, 1 and 2. Ann cannot tell 0 from 1; Ben
+   cannot tell 1 from 2. In situation 0, both know "not 2". But Ann, for all she knows, is in
+   situation 1, where Ben cannot rule out 2. So Ann does not know that Ben knows "not 2".
 
 4. **"Alignment" was used at two levels.** It meant agreement of wills (some outcome all accept) and
    agreement in act (what was done fits). Stage 23's chain "agentive ⇒ practical ⇒ logical" and 30's
@@ -105,7 +106,7 @@ difference-making. 09.DEF3 (direct difference-making, the others fixed) stays as
 notion the machine-checked rule theorems use (09.THM3, 10.THM4, 17.THM1).
 
 **39.REV3 (of 10.THM3).** 10.THM3 ("authority with commands gives leadership") has the same gap.
-- On the honoured domain, Lⱼ ⊆ Lᵢ = {x} forces Lⱼ = {x}, so no two honoured profiles differ only in
+- On the honoured domain, Lⱼ ⊆ Lᵢ = {x} forces Lⱼ = {x} (for non-empty Lⱼ; 47.REV1), so no two honoured profiles differ only in
   Lᵢ. The proof's "changing Lᵢ changes x" silently changes Lⱼ.
 - 10.THM3 holds for **total** difference-making, with honoured authority read as dependence.
 - 10.CEX1's "authority ⇒ leadership ✔ with commands" is read the same way. Its "command-only" witness
@@ -246,9 +247,10 @@ state all three intend, yet party 0 does not believe that party 2 intends.
 - Under belief, X₀ ⊆ B₀X₁ ⊆ B₀B₁X₂. That says 0 believes that 1 believes that 2 intends. It does not
   say 0 believes that 2 intends. ✓L
 
-**39.REV10 (of 36.OPEN1).** Answered negatively. Under belief, common belief of the joint intention
-needs each party to condition on every other (the complete graph: 35.THM1). One edge per party
-suffices only under knowledge.
+**39.REV10 (of 36.OPEN1).** Answered negatively. Under belief, a ring need not give even mutual
+belief, while conditioning on every other party (the complete graph) gives common belief (35.THM1).
+*(Corrected in 47.REV1: an earlier wording said the complete graph is **needed**. That is not shown
+for every non-complete graph.)*
 
 ## 8. Lessons for method
 

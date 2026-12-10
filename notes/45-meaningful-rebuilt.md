@@ -37,7 +37,8 @@ Definitions on the stage 44 model (44.DEF1):
 - **M4:** some outcome at the top of a party's evaluation is outside its will.
 - **M5:** practical contingency.
 
-**45.THM1 [general; machine-checked].**
+**45.THM1 [model class: one moment, wills fixed at m, act level; machine-checked].** *(47.REV1: if
+wills may change after m, M5 ⇒ M1 fails: A_M = X_M now, A = ∅ later.)*
 - `m5_m1`: M5 ⇒ M1. A failing history has an outcome outside A.
 - `m4_m1`: M4 ⇒ M1 (39.THM4).
 - `m3_m5`: M3 ⇒ M5, when some history is available (39.THM4, 44.THM1(b)). ✓L
@@ -69,7 +70,8 @@ uncertainty about wills. So "meaningful" divides into two families:
 - **meaningful as news** (M2).
 
 Disagreement must be possible, at the act level, for M3 and M5; at the will level, for the observer,
-for M2; and not at all for M1 and M4 (44, 30.THM3).
+for M2; for M4, only preference must be able to differ from will (no possible disagreement of
+wills or acts); and not at all for M1 (44, 30.THM3). *(Wording corrected in 47.REV1.)*
 
 ## 3. Open questions
 

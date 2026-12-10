@@ -53,7 +53,9 @@ At state 0, with both willing:
 - **J1** fit holds;
 - **J4** each knows fit;
 - **J3′** for each party, had its will been unwilling (the other's fixed), the other's act would have
-  differed;
+  differed (cross-responsiveness). *J3 itself was vacuous in the first version: every alternative
+  will emptied the agreement set. It is tested non-vacuously since 47 (three wills: "both",
+  "neither", "either way, together").*
 - **P-Pref** the wills are the same;
 - **CK** fit is **not** common knowledge. The fit event is {0, 1} (`fit_W₀`), and 39.CEX1 applies. ✓L
 
@@ -85,8 +87,9 @@ And newly: **GJ ∧ Know ⇒ CK of fit** (39.COR1 with J4). It is a positive lin
 **43.ARG1 (what changed).** 16's dimensions are **not** independent. With equal information,
 genuine joint agreement brings common knowledge with it. Agreement without common knowledge is
 possible only where each party knows something the other does not. This is the Halpern–Moses
-setting, now shown to be the **only** one: some party must lack information that another has, in
-both directions.
+setting, now shown to be the **only** one under J4 as written. *(47.REV1: what is shown is that no
+party may have the coarsest information. For two parties that means "in both directions". Under
+27.REV1's weaker J4 the restriction may not apply, 39.ARG2.)*
 
 ## 3. Revisions
 
