@@ -107,6 +107,7 @@ refer back precisely.
 - [60 — Trust, reliance, obligation and breach](60-trust-reliance-breach.md)
 - [61 — The cyclic-pattern embedding, built](61-cyclic-embedding-built.md)
 - [62 — Limit moments](62-limit-moments.md)
+- [63 — Trust from a history of interactions](63-trust-from-history.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

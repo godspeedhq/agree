@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 ✓L (61) | LK ⇒ joint outcome for every family ⇔ acyclic; embedding ✓L, yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported |
+| 63.THM1–3 ✓L | restoring expectation after a breach needs a fallible kind; near-perfect standards make one breach decisive; a fallible standard lets a record outweigh it | P3 (plausibility), 60 |
 | 60.THM1–9 ✓L | trust in a free agent is not knowledge; expectation tracks information; obligation can change unknown; status knowable iff measurable; consequences of breach come apart | P2, P3 (belief), P4a; T_S |
 | 58.THM1–5 ✓L | commitment over time: non-narrowing keeps agreement; its end is a narrowing; endurance without an anchor | 05.DEF5, 13.REV3 |
 | 58.THM6–8 ✓L | in the tree: faithfulness composes; all commitments jointly keepable ⇔ every profile realised; robustly ⇔ IA everywhere | 14.DEF9, P1a, P2 |
@@ -144,7 +145,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 250 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 255 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -165,6 +166,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
 | Normative | 60.THM1–9 |
+| Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |
 | Commitment | 05.THM2, 05.REM1, 06.CEX3, 07.THM3, 13.THM3(b); 58.THM1–8, 58.CEX3; 59.THM1–2 |

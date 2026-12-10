@@ -203,7 +203,7 @@ T_N's entitlements without commitment. That is the existing fork, not a new one.
 
 ## 5. Open
 
-- **60.OPEN1 (trust from history).** Build belief revision over time: a plausibility order over i's
+- **60.OPEN1 (trust from history).** *([REV] answered in part in 63.)* Build belief revision over time: a plausibility order over i's
   dispositions, revised by observed performance. When does a record of keeping justify expectation?
   When does one breach outweigh a long record?
 - **60.OPEN2 (reciprocity).** Conditional covenants ("I am bound if you are faithful") make

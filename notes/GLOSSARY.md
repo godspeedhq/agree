@@ -333,6 +333,10 @@ restricting oneself so that another can safely rely. The log used one word for b
 Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
 perform. All four come apart, except that justified implies entitled.
 
+**Learning vs reconceiving** [63] — Learning: updating which explanation of someone's behaviour is most
+plausible, from a fixed list. Reconceiving: changing the list itself. Restoring trust in someone you
+thought perfect, after a breach, needs reconceiving.
+
 **Limit split** [62] — Two histories that go on together through infinitely many steps and then part
 with no last moment in common. No one's choice can separate them, so the split is like chance.
 

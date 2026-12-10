@@ -27,3 +27,4 @@ import Agree.Commitment
 import Agree.Normative
 import Agree.Embedding
 import Agree.Limits
+import Agree.Trust

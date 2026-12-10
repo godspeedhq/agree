@@ -245,6 +245,11 @@ import Agree
 #print axioms Agree.DTree.iaAll_of_allRobust
 #print axioms Agree.DTree.allRobust_iff_iaAll
 #print axioms Agree.DTree.natureRescue_not_robust
+#print axioms Agree.Trust.restore_needs_fallible_kind
+#print axioms Agree.Trust.no_restoration_without_fallible
+#print axioms Agree.Trust.model_restoration
+#print axioms Agree.Trust.breach_decisive_as_perfect
+#print axioms Agree.Trust.record_outweighs_breach
 #print axioms Agree.Witness.act_measurable
 #print axioms Agree.Witness.fit_W₀
 #print axioms Agree.Witness.gj_without_ck
