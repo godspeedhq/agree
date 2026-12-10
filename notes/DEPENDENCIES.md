@@ -53,7 +53,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | act-determination (selection), facilitation, coordination device | P2, P4a | 26.DEF1 |
 | authority (scoped, conditional, temporary) | P4a (commitment), P1b | 10.DEF1, 26.REV2 |
 | responsibility (directed) | P4a, P2 (dstit) | 26.DEF1 |
-| execution, but-for source | P1a, P2 | 14.DEF7–8 |
+| execution, but-for source | P1a, P2 | 14.DEF7–8; selection (37.DEF1) and facilitation are special cases (37.THM1) |
 | commitment, covenant, breach, restoration | P4a, P1b | 05–07, 13, 14.DEF9 |
 | knows, believes, can establish, can attest, distributed knowledge | P3 (and plausibility for belief) | 27.DEF1 |
 | sufficient knowledge | P3, P2 | 27.DEF2 |
@@ -77,6 +77,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 14.THM2 ✓L | IA everywhere ⇒ every profile realisable | P1a, P2, A12 |
 | 14.THM4–6 ✓L | but-for source under IA; no guarantee against a preventer; group agency | P1a, P2 |
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
+| 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 36.THM1 ✓L | conditioning graphs: strongly connected ⇒ coincidence and common knowledge | P3, P4a |
 | 33.THM3–4 ✓L | interdependent knowledge-conditioned intentions coincide, generate common knowledge, and include the empty solution | P3, P4a |
 | 35.THM1–3 ✓L | belief conditioning: common belief wherever all intend (given self-belief); coincidence fails | P3 (belief, KD45), P4a |
@@ -120,7 +121,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 108 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 112 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -134,6 +135,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
 | Freedoms | 21.THM1 in full (34.THM1) |
+| Outcome | 37.THM1–2 |
 | Belief | 33.THM1 for monotone operators (35.THM0), 35.THM1–3 |
 | Common | 33.THM1–5, boundary at n = 0; 36.THM1 |
 | Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1 |

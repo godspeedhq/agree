@@ -11,3 +11,4 @@ import Agree.Tree
 import Agree.Common
 import Agree.Freedoms
 import Agree.Belief
+import Agree.Outcome

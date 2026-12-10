@@ -110,7 +110,7 @@ Each remains as stated, with its status visible.
 independence needs, for every ordered pair (A, B), a model with A and not B (k(k − 1) separations), and
 for every pair a model with both.
 - **26.THM1** (eight roles) gives, for each role, a model where it alone is present. That supplies all
-  56 one-way separations. Co-occurrence of each pair was not shown, but follows by combining the two
+  56 one-way separations. *(Withdrawn in 37.REV4: selection and execution coincide as defined.)* Co-occurrence of each pair was not shown, but follows by combining the two
   models side by side on separate matters.
 - **21.THM1** (five freedoms) gives **7** rows against the **20** one-way separations required (less
   the definitional F-open ⇒ F-will-alone). So **most separations were asserted, not shown**. The claim

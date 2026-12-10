@@ -94,6 +94,9 @@ evaluations (25). Fix a matter M with outcome space X, a moment m, and parties N
 ## 2. Independence
 
 *(26.THM1: the one-way separations are all shown; that pairs co-occur needs the side-by-side combination; 31.REV3.)*
+*(**[REV] 37.REV1–2.** Not all shown: selection as defined is the same condition as execution, so the
+selection row is impossible. Selection repaired as choice among agreed outcomes (37.DEF1), which
+implies execution (37.THM1). The coordination row holds only for unchosen signals.)*
 
 **26.THM1 (the eight roles are pairwise independent) [model; one model per row].**
 

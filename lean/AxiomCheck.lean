@@ -63,6 +63,10 @@ import Agree
 #print axioms Agree.redundant_report
 #print axioms Agree.testimony_needs_trust
 #print axioms Agree.unanimous_but_false
+#print axioms Agree.Outcome.sel_exec
+#print axioms Agree.Outcome.fac_exec
+#print axioms Agree.Outcome.five_combinations
+#print axioms Agree.Outcome.exec_iff_of_fits
 #print axioms Agree.padoa
 #print axioms Agree.not_definable_of_pair
 #print axioms Agree.threshold_upward

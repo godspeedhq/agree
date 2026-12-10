@@ -335,6 +335,8 @@ proposition. Agr_test: equal reports. GE and GK: collective existence and consis
 
 **Conditioning graph** [36] — Who conditions their intention on knowing whose. If everyone can reach everyone along it (strongly connected), intentions are all-or-none and common knowledge (36.THM1).
 
+**Selection (repaired)** [37] — Choosing among agreed outcomes: an alternative choice would give a different outcome that also fits. Implies execution (37.THM1).
+
 **Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
 
 **Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.
