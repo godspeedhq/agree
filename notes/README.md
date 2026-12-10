@@ -78,6 +78,7 @@ refer back precisely.
 - [31 — Adversarial audit](31-adversarial-audit.md)
 - [32 — The branching tree in Lean](32-the-tree-in-lean.md)
 - [33 — Common knowledge: where it comes from](33-common-knowledge.md)
+- [34 — The five freedoms: independence shown in full](34-five-freedoms-independence.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

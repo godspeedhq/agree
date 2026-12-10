@@ -84,6 +84,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 17.THM1 ✓L (strengthened, 24.REV2) | no neutral resolute rule, any number of parties | P4a |
 | 17.THM3 | the dissent dilemma | P4a, P4ˢ |
 | 20.THM1 ✓L | threshold wills cannot express restraint | P4a, P4b |
+| 21.THM1 ✓L (34.THM1) | the five freedoms: all 24 combinations permitted by F-open ⇒ F-will-alone occur on one matter | P1a, P2, P4a, P4b, P4ˢ; ownership |
 | 22.THM1 | each one-will choice idle without its trigger | A10; *proof by inspection* (24.REV7) |
 | 23.THM6 | three grounds of necessary agreement | P1a, P2, P4a; G2 with the 24.REV8 boundary |
 | 26.THM5 ✓L | discretion confined to residual indeterminacy | P4a |
@@ -117,7 +118,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 97 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 99 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -130,6 +131,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Gluing | 28.THM1–5, 11.COR1 |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
+| Freedoms | 21.THM1 in full (34.THM1) |
 | Common | 33.THM1–5, boundary at n = 0 |
 | Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1 |
 

@@ -40,6 +40,8 @@ In the tree (14), with the two attitude roles (20) and shared wills where presen
   different will (able and not bound).
 
 *(21.THM1 overclaims: only 7 of the 19 needed separations are exhibited; downgraded in 31.REV3.)*
+*(Recount: 11 of 19 (34.REV1). All 24 permitted combinations now shown on one matter, machine-checked
+(34.THM1); upgraded in 34.REV2.)*
 
 **21.THM1 (independence) [general].** The five are pairwise independent, apart from the definitional
 dependence F-open ⇒ F-will-alone.

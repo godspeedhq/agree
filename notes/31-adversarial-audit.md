@@ -115,6 +115,7 @@ for every pair a model with both.
 - **21.THM1** (five freedoms) gives **7** rows against the **20** one-way separations required (less
   the definitional F-open ⇒ F-will-alone). So **most separations were asserted, not shown**. The claim
   is downgraded to [partially shown: 7 of 19 separations exhibited]. The rest are 31.OPEN4.
+  *(Miscounted: the rows supply 11 (34.REV1). All are now shown, 34.THM1.)*
 - **30.THM3**'s independence of the five readings of "meaningful" is likewise sketched, not exhibited
   pair by pair. It is marked as such.
 - Whether every pair co-occurs **on the same matter** is a further question, not answered.
@@ -197,9 +198,9 @@ bring Arrow in full.
 
 - *(Answered in 33.ARG1.)* **31.OPEN1** The common-knowledge tension (ARG2): does the concept of joint agreement require
   common knowledge for reasons other than coordination?
-- **31.OPEN2** For which pairs of roles (26) and freedoms (21) can both occur on the **same** matter?
+- *(Answered for freedoms in 34.COR1; open for roles.)* **31.OPEN2** For which pairs of roles (26) and freedoms (21) can both occur on the **same** matter?
 - **31.OPEN3** Check the "possibly known" rows of §6 against the literature.
-- **31.OPEN4** Supply or refute the 12 missing separations of 21.THM1.
+- *(Answered in 34.THM1.)* **31.OPEN4** Supply or refute the 12 missing separations of 21.THM1.
 
 > **[REV] 32.REV3–4.** 15.THM2 joins the restated-theorems table (a restatement of surjectivity under
 > IA). The axiom report used by this audit missed nested namespaces; fixed in 32.

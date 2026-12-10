@@ -22,6 +22,8 @@ import Agree
 #print axioms Agree.Common.interdependent_gives_ck
 #print axioms Agree.Common.interdependent_extremes
 #print axioms Agree.Common.oneway_without_mutual_knowledge
+#print axioms Agree.Freedoms.fOpen_willAlone
+#print axioms Agree.Freedoms.all_combinations
 #print axioms Agree.extends_of_consistent
 #print axioms Agree.triangle_full_projections
 #print axioms Agree.triangle_no_joint
