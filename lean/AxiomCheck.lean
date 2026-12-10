@@ -94,6 +94,8 @@ import Agree
 #print axioms Agree.Messenger.no_interdependent
 #print axioms Agree.Messenger.no_attack
 #print axioms Agree.Messenger.two_levels
+#print axioms Agree.Messenger.E_atLeast
+#print axioms Agree.Messenger.eit_exact
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations

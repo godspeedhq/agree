@@ -60,6 +60,12 @@ Some 0 is indistinguishable for Ben from *none*. Induction then reaches *none*. 
 knowledge is reachable with enough messages. Only the level 1 instance is machine-checked; the
 general n is the evident pattern, not proved. ✓L (instance)
 
+**46.THM3 (`E_atLeast`, `eit_exact`) [model; machine-checked; added after the first commit].**
+Level k of mutual knowledge of p ("everyone knows that everyone knows … p", k + 1 times) holds
+exactly when at least k + 1 messages arrived. Each message adds exactly one level, and every finite
+level is reachable. Their intersection (common knowledge) is empty (THM1(a)). This answers the first
+half of 46.OPEN1. ✓L
+
 ## 2. Remarks
 
 **46.ARG1 (relation to Halpern & Moses).** This is the standard chain argument, in a simplified
@@ -84,5 +90,5 @@ conditioned on Ben.
 
 ## 4. Open questions
 
-- **46.OPEN1** Prove the general level-n statement of THM2, and extend the model to runs with time
+- *(First half answered in 46.THM3.)* **46.OPEN1** Prove the general level-n statement of THM2, and extend the model to runs with time
   (when each party knows what), so that "eventually" and "simultaneously" can be stated.

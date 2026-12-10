@@ -87,5 +87,50 @@ theorem two_levels : some 2 ∈ Eit (C := fun _ => Option ℕ) obs {ω | ω ≠ 
   cases i <;> cases j <;> rcases ω' with _ | m <;> rcases ω'' with _ | k <;>
     simp_all [obs] <;> omega
 
+/-- The event "at least `m` messages arrived". -/
+def atLeast (m : ℕ) : Set (Option ℕ) := {ω | ∃ n, ω = some n ∧ m ≤ n}
+
+/-- 46.LEM2 (one more level per message): everyone knows "at least `m` arrived" exactly when at least
+`m + 1` arrived. -/
+theorem E_atLeast (m : ℕ) : E (C := fun _ => Option ℕ) obs (atLeast m) = atLeast (m + 1) := by
+  ext ω
+  constructor
+  · intro h
+    rcases ω with _ | n
+    · obtain ⟨n, hn, -⟩ := h false none rfl
+      exact absurd hn (by simp)
+    · by_contra hlt
+      have hle : n ≤ m := by
+        by_contra hc
+        exact hlt ⟨n, rfl, by omega⟩
+      rcases Nat.eq_zero_or_pos n with rfl | hpos
+      · obtain ⟨k, hk, -⟩ := h false none (by simp [obs])
+        exact absurd hk (by simp)
+      · rcases Nat.even_or_odd n with ⟨j, hj⟩ | ⟨j, hj⟩
+        · obtain ⟨k, hk, hmk⟩ := h false (some (n - 1)) (by simp only [obs]; congr 1; omega)
+          simp only [Option.some.injEq] at hk
+          omega
+        · obtain ⟨k, hk, hmk⟩ := h true (some (n - 1)) (by simp only [obs]; congr 1; omega)
+          simp only [Option.some.injEq] at hk
+          omega
+  · rintro ⟨n, rfl, hn⟩ i ω' e
+    rcases ω' with _ | k
+    · cases i <;> simp [obs] at e
+      omega
+    · refine ⟨k, rfl, ?_⟩
+      cases i <;> simp only [obs, Option.some.injEq] at e <;> omega
+
+/-- 46.THM3 (46.OPEN1, the general level): level `k` of mutual knowledge that the fact holds is
+reached exactly when at least `k + 1` messages arrived. Every finite level is reachable; their
+intersection, common knowledge, is empty (46.THM1(a)). -/
+theorem eit_exact (k : ℕ) :
+    Eit (C := fun _ => Option ℕ) obs {ω | ω ≠ none} k = atLeast (k + 1) := by
+  have h0 : ({ω | ω ≠ none} : Set (Option ℕ)) = atLeast 0 := by
+    ext ω
+    rcases ω with _ | n <;> simp [atLeast]
+  induction k with
+  | zero => simp only [Eit]; rw [h0, E_atLeast]
+  | succ k ih => simp only [Eit]; rw [ih, E_atLeast]
+
 end Messenger
 end Agree

@@ -134,7 +134,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 161 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 163 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -147,7 +147,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Gluing | 28.THM1–5, 11.COR1 |
 | Witness | 43.THM1 (J3 non-vacuous since 47) |
 | Senses | 44.THM1–2, 45.THM1–2, 47 (but-for M3) |
-| Messenger | 46.LEM1, 46.THM1–2 |
+| Messenger | 46.LEM1–2, 46.THM1–3 |
 | Direction | 48.THM1–2 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
