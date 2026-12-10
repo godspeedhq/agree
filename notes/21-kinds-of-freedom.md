@@ -39,6 +39,8 @@ In the tree (14), with the two attitude roles (20) and shared wills where presen
 - **F-open:** F-will-alone and Nextᵢ(m) = the open part after commitments (14.DEF9) contains a
   different will (able and not bound).
 
+*(21.THM1 overclaims: only 7 of the 19 needed separations are exhibited; downgraded in 31.REV3.)*
+
 **21.THM1 (independence) [general].** The five are pairwise independent, apart from the definitional
 dependence F-open ⇒ F-will-alone.
 

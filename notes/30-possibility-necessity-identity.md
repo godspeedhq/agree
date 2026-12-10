@@ -137,7 +137,8 @@ under it. (a)–(c) list the ways it can fail. ∎
 - (M5) needs **alternative outcome**, by definition.
 
 Moreover, the readings are pairwise independent: for each pair, a model satisfies one and not the
-other, using the rows of THM2.
+other, using the rows of THM2. *(This independence claim is sketched, not exhibited pair by pair; same
+caveat as 31.REV3.)*
 
 *Proof.* (M1)–(M5) follow from the cited definitions. Independence: the models of THM2, with M1 secured
 by any proper A_M. ∎

@@ -6,3 +6,4 @@ import Agree.Roles
 import Agree.Knowledge
 import Agree.Gluing
 import Agree.Restraint
+import Agree.Boundaries

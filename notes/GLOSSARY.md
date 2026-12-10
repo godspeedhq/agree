@@ -325,6 +325,10 @@ evidence (to an observer); as an achievement (the parties made it so); as costly
 preference); as a contingent fact. Each needs a different kind of possible disagreement, and the first
 needs none.
 
+**Named senses of agreement** [31] — Agr₀₉: wills share an outcome. Agr₂₃: the same, between
+parties distinct on the matter. Agr_J: genuine joint agreement. Agr_that: a common accepted
+proposition. Agr_test: equal reports. GE and GK: collective existence and consistency (28).
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

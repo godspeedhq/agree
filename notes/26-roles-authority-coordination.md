@@ -93,6 +93,8 @@ evaluations (25). Fix a matter M with outcome space X, a moment m, and parties N
 
 ## 2. Independence
 
+*(26.THM1: the one-way separations are all shown; that pairs co-occur needs the side-by-side combination; 31.REV3.)*
+
 **26.THM1 (the eight roles are pairwise independent) [model; one model per row].**
 
 | Role present, all others absent | Model |

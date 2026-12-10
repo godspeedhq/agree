@@ -145,6 +145,8 @@ anchor problem is a problem about **content**, and content can come from everyon
 admits (as in 04.DEF3, but now for *every* party). Where needed, each also has an evaluation uᵢ. This
 keeps the bare-set view of a will (08 H10) and the F-W/F-E fork open (08 §11).
 
+*(09.DEF1 is vacuous for zero parties and trivial for one; the senses of "agreement" are named in 31.REV2.)*
+
 **09.DEF1 (will profile; agreement set).** The *profile* is the list P = (Lᵢ)ᵢ∈N. The *agreement set* is
 A(P) = ⋂ᵢ Lᵢ: the outcomes every party admits.
 

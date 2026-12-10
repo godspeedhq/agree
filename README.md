@@ -39,7 +39,7 @@ Holy Spirit. The mathematics must stand on its own:
 
 ## Status
 
-The research log has reached stage 24.
+The research log has reached stage 31.
 - Stage 08 audited the foundations.
 - Stages 09–17 rebuilt agreement as a joint relation among any number of parties, in a tree of
   possible histories, with leadership and authority as derived special cases. They also examined what
@@ -53,3 +53,11 @@ The research log has reached stage 24.
   coexistence, by their properties.
 - Stage 24 is a third audit, together with a first Lean 4 prototype ([lean/](lean/README.md)). The
   prototype machine-checks a small set of results and corrected three of them.
+- Stages 25–31 strengthen the foundations rather than extend them. They cover: which primitives are
+  irreducible (25); leadership, authority and the other roles (26); knowledge, evidence and testimony
+  (27); local versus collective agreement, with the database theorem's real assumptions (28);
+  preference, capability, admissibility and obligation (29); five kinds of possibility, and necessary
+  alignment versus identity (30); and an adversarial audit (31).
+- A [dependency map](notes/DEPENDENCIES.md) records what rests on what. Lean is now used continuously:
+  61 machine-checked theorems, each listed with its plain-language meaning in
+  [lean/README.md](lean/README.md).

@@ -1,5 +1,10 @@
 import Agree
 open Agree
+#print axioms agreementSet_no_parties
+#print axioms agreementSet_one_party
+#print axioms closed_intervals_meet
+#print axioms open_intervals_fail
+#print axioms closed_halflines_fail
 #print axioms extends_of_consistent
 #print axioms triangle_full_projections
 #print axioms triangle_no_joint

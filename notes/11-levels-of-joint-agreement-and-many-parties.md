@@ -197,6 +197,8 @@ does not.
 there are finitely many of them, then the whole agrees if every d + 1 of them agree. The number d + 1
 cannot be lowered in general.
 
+*(11.THM6 needs finitely many intervals, or bounded closed ones; machine-checked both sides; 31.REV1.)*
+
 **11.THM6 (one dimension, elementary proof) [general].** If each will is an interval [aᵢ, bᵢ] on a
 line and every pair agrees, all agree.
 *Proof:* pairwise agreement gives aᵢ ≤ bⱼ for all i, j, so max aᵢ ≤ min bⱼ, and that point lies in

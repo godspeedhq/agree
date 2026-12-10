@@ -75,6 +75,8 @@ refer back precisely.
 - [28 — Local and collective agreement](28-local-and-collective.md)
 - [29 — Preference, capability, admissibility, obligation, choice](29-preference-capability-admissibility-obligation.md)
 - [30 — Five kinds of possibility; necessary alignment and identity](30-possibility-necessity-identity.md)
+- [31 — Adversarial audit](31-adversarial-audit.md)
+- [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

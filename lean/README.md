@@ -84,6 +84,8 @@ The plain-language reading of each result is in the right-hand column.
 | `commitment_not_definable` | 29.THM3 | Whether an agent is committed cannot be worked out from its preferences, its capabilities and the others' wills. |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `necessary_coincidence_not_identity` | 30.THM1(b) | Two parties whose wills coincide in every possible situation, but whose preferences differ somewhere, are necessarily in agreement and still not the same. |
+| `agreementSet_no_parties`, `agreementSet_one_party` | 31.THM1 | With no parties, "everything is agreed"; with one, agreement is just its own will. The 09 sense is vacuous here. |
+| `closed_intervals_meet`, `open_intervals_fail`, `closed_halflines_fail` | 11.THM6, 31.REV1 | Finitely many closed intervals that overlap two at a time all overlap. Infinitely many open ones, or closed unbounded ones, need not. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation
@@ -105,10 +107,9 @@ Each is recorded as a revision in notes/24.
 
 ## Not formalised yet
 
-Stage 18 §5 also listed:
-- the branching structure and independence of agents (14.THM1);
-- Helly (11.THM5–6). Mathlib v4.36.0 has `Convex.helly_theorem` in `Mathlib/Analysis/Convex/Radon.lean` (checked); not yet connected;
-- BFMY acyclicity for general join trees (28.COR1; the two-relation step is done);
-- the evaluation results of stage 20.
-
-These are the next candidates.
+- **The branching structure (P1)**, the largest gap: the tree, choice partitions, NC, IA and dstit
+  (14). No result that depends on time or branching is machine-checked yet.
+- Join trees and the general acyclic case (28.COR1; 28.OPEN1). Mathlib has no hypergraph acyclicity,
+  so a definition would have to be added and documented.
+- Connecting 11.THM5 to Mathlib's `Convex.helly_theorem` (`Mathlib/Analysis/Convex/Radon.lean`).
+- The graph-cycle case of 28.CONJ1.

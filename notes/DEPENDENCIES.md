@@ -1,0 +1,177 @@
+# Dependency map
+
+*Maintained alongside the stages. Last updated: stage 31 (2026-12-10). This map records the current
+state. It does not declare a stable core.*
+
+This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
+established mathematics, what is machine-checked, and what remains conjectural or open. It also shows
+which results rest on which foundations.
+
+---
+
+## 1. Primitive structures
+
+All the attitudes are carried on **one material**: sets of histories or outcomes, and chains of such
+sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
+
+| ID | Structure | Why needed (separating pair) | Status |
+|---|---|---|---|
+| P1a | **branching**: a tree of moments and histories (14.DEF1) | modal distinctions, freedom in act, necessity of agreement (25.THM1) | basic |
+| P1b | **time**: the order of moments | commitment, breach, restoration, persistence | basic |
+| P2 | **choice**: each agent's partition of histories at a moment (NC), with **act types** (or, equivalently, labelled actions, 25.THM4) | agency, execution, responsibility, difference-making by acts | basic |
+| P3 | **information** πᵢ (indistinguishability ~ᵢ) | knowledge, testimony, epistemic possibility, J4 | basic |
+| P4a | **will**: the admissibility role. First-order, and reflexive (commitment) | admissibility, restraint (20, 29.THM3) | basic |
+| P4b | **evaluation**: the preference role (a chain of sets) | preference, cost of restraint | basic |
+| P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
+| P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6) |
+| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1); open (25.OPEN1) |
+| P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1) |
+
+## 2. Primitive assumptions and standing conditions
+
+| ID | Assumption | Where used | Can it be weakened? |
+|---|---|---|---|
+| A1 | parties given as a plurality, identified by index (01.ASM1, 31.ASM1) | everywhere | open (P6) |
+| A2 | NC: no choice between undivided histories (14) | the tree | standard in stit |
+| A3 | IA as a **condition**, not an assumption (14.REV1) | 15.THM2, 23.THM6 | — |
+| A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
+| A5 | **party-neutral outcomes**, where identity gives alignment | 23.THM1 | no: fails otherwise (24.REV3) |
+| A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available. S5's introspection not argued for |
+| A7 | wills are **sets** (no degrees) | 09 onward | open; bags change 28 |
+| A8 | **finitely many relations**, where gluing is used | 28.COR1 | open (28.OPEN2) |
+| A9 | the T_S / T_N fork | 08, 29 | kept open |
+| A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
+| A11 | "ought implies can" | — | **not adopted** (29.ARG1) |
+
+## 3. Derived definitions (no new primitive)
+
+| Notion | Built from | Defined in |
+|---|---|---|
+| agreement senses Agr₀₉, Agr₂₃, Agr_J, Agr_that, Agr_test, GE, GK | P4a; with P3 and P2 for Agr_J; P5 for Agr_that; P3 for Agr_test | 09, 23, 16, 27, 28; named in 31.REV2 |
+| difference-maker; will-determination (leader) | P4a, rules over profiles, A4 | 09.DEF3, 26.REV1 |
+| act-determination (selection), facilitation, coordination device | P2, P4a | 26.DEF1 |
+| authority (scoped, conditional, temporary) | P4a (commitment), P1b | 10.DEF1, 26.REV2 |
+| responsibility (directed) | P4a, P2 (dstit) | 26.DEF1 |
+| execution, but-for source | P1a, P2 | 14.DEF7–8 |
+| commitment, covenant, breach, restoration | P4a, P1b | 05–07, 13, 14.DEF9 |
+| knows, believes, can establish, can attest, distributed knowledge | P3 (and plausibility for belief) | 27.DEF1 |
+| sufficient knowledge | P3, P2 | 27.DEF2 |
+| capability, permission, obligation (T_S) | P2; P4a (commitments) | 29.DEF1 |
+| derived will (relational restraint) | P4a (reflexive), P4b, P2 | 29.DEF2 |
+| five freedoms | P1a, P2, P4a, P4b, P4ˢ | 21.DEF1 |
+| distinctness, identity, unity, coexistence on a matter | automorphisms of P2–P4 | 23, 24.REV3, 30.THM1 |
+| five senses of possibility; five readings of "meaningful" | P1a, P2, P3, P4b | 30.DEF1–2 |
+
+## 4. Established results of the investigation (informal proofs)
+
+These are the main results, with the foundations they rest on. "✓L" means machine-checked (§6).
+
+| Result | Content | Rests on |
+|---|---|---|
+| 01.THM2 ✓L | each carries the whole ⇔ co-determination | kernels only |
+| 09.THM3 ✓L | anonymity excludes a leader | P4a, rules |
+| 10.THM4(a) ✓L | a leader cannot delegate under fitting rules | P4a, A4 |
+| 12.THM4 | non-rectangular joint wills are irreducible to role wills | P4a, P4ˢ |
+| 14.THM1 | IA ⇔ product at a moment | P1a, P2 |
+| 15.THM2 | under IA, necessary agreement in act = non-interference | P1a, P2, A3 |
+| 17.THM1 ✓L (strengthened, 24.REV2) | no neutral resolute rule, any number of parties | P4a |
+| 17.THM3 | the dissent dilemma | P4a, P4ˢ |
+| 20.THM1 ✓L | threshold wills cannot express restraint | P4a, P4b |
+| 22.THM1 | each one-will choice idle without its trigger | A10; *proof by inspection* (24.REV7) |
+| 23.THM6 | three grounds of necessary agreement | P1a, P2, P4a; G2 with the 24.REV8 boundary |
+| 26.THM5 ✓L | discretion confined to residual indeterminacy | P4a |
+| 26.THM6 | exits from the tie-breaking impossibility | P4a; Arrow, Fishburn (imported) |
+| 27.THM1 ✓L | sufficiency characterised | P3, P2 |
+| 27.THM2 ✓L | no least sufficient information | P3, P2 |
+| 27.THM6 ✓L | testimony needs knowledge of the witness | P3 |
+| 28.THM1 ✓L | the two-relation gluing step, no finiteness | P4ˢ (or any relations) |
+| 28.THM5 ✓L | uncoordinated realisation safe ⇔ product | P4a, P2 |
+| 29.THM2–3 ✓L | relational restraint; commitment not definable | P4a (reflexive), P4b |
+| 30.THM1 (part ✓L) | grounds of distinctness under necessary alignment | automorphisms; A1 |
+| 30.THM3 | each reading of "meaningful" needs one kind of possible disagreement | P1a, P2, P3, P4b; independence part sketched |
+
+## 5. Imported theorems (established mathematics, cited)
+
+| Theorem | Source status | Used in |
+|---|---|---|
+| Helly (finite convex families in ℝᵈ) | REF✓; also in Mathlib (`Convex.helly_theorem`) | 11.THM5 |
+| BFMY: acyclic ⇔ pairwise consistency gives global consistency | REF✓ via secondary (28.REF1) | 18, 28 |
+| Halpern & Moses: coordinated attack | original read | 16.THM3 |
+| Rubinstein: the email game | REF✓ | 16 |
+| Moulin: anonymity, neutrality, resoluteness | via Ozkes & Sanver; the forms are unreconciled | 10, 17 |
+| Arrow; Fishburn (infinite voters); Kirman & Sondermann | Arrow REF?; the others via secondary (28.REF2) | 26.THM6, 28.REV5 |
+| Condorcet jury theorem | via SEP (Dietrich & Spiekermann) | 27.ARG2 |
+| DeGroot consensus | REF✓ | 09.THM6 |
+| Aumann: agreeing to disagree | REF✓ | 09 |
+| Aumann 1974: correlation devices | original read | 26, 28 |
+| Padoa / Beth | via SEP (28.REF2). Only Padoa's soundness is used (machine-checked) | 25 |
+| Blackwell: comparison of experiments | citations ✓; content secondary | 27 |
+| Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
+| Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
+
+## 6. Machine-checked results (lean/, 61 theorems; no sorry; standard axioms only)
+
+| File | Informal results |
+|---|---|
+| Kernel | 01.THM1 (needs a non-empty output type), 01.THM2, 01.THM6, 01.CEX2 |
+| Profiles | 09.THM3, finite sole-difference-maker step, infinite counterexample (24.REV1), 10.THM2, 10.THM4(a), 17.THM1 (strengthened), 10.THM8, 10.THM9 |
+| Identity | 23.THM1 corrected, its counterexample, 30.THM1(b) |
+| Primitives | Padoa's method, 20.THM1, 20.THM4, will and evaluation mutually non-definable |
+| Roles | 26.THM2(b), 26.THM4, 26.THM5 |
+| Knowledge | factivity, 27.THM1 (with the boundary), 27.THM2, 27.THM3–7 |
+| Gluing | 28.THM1–5, 11.COR1 |
+| Restraint | 29.THM2–3 |
+| Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
+
+Run `python -I scripts/axiom_report.py` in `lean/` for the per-theorem axiom list (constructive or
+classical; see the caveat in `lean/README.md`).
+
+## 7. Conjectures
+
+| ID | Statement (short) | Status |
+|---|---|---|
+| 00.CONJ1 | agreement is consistency across entities | open. 31.THM1 shows the one-party case is trivial in the 09 sense |
+| 01.CONJ1 | the core of differentiated unity is co-determination, robust compatibility and non-bare distinction | partly addressed by 23 (unity is independent of agreement) and 30.THM1 (grounds of distinctness) |
+| 02.CONJ1 | β and γ are told apart by varying possibilities | upheld (12.REV1) |
+| 04.CONJ1 | determinate agreement under full deference needs a shared standard or an asymmetry | **refined** by 26.THM6: there are four exits, including lottery and deferral, so the dichotomy is incomplete |
+| 07.CONJ1 | forgiveness is covenant concerning the past | **deferred** by instruction |
+| 18.CONJ1 | the joint-content choice is one fork | refined into JC, JO and DW (19.THM4) and triggers (22.THM1) |
+| 28.CONJ1 | every cyclic pattern admits LK without GE | proved for graph cycles; open in general |
+
+## 8. Counterexamples (principal)
+
+| ID | Shows |
+|---|---|
+| 00.CEX1 / 11.COR1 ✓L | pairwise agreement without collective agreement (the hollow simplex) |
+| 01.CEX2 ✓L | co-determined but opposed: unity without agreement |
+| 16.CEX1 | picnickers: J1–J5 are not sufficient for joint agreement |
+| 16.CEX2 | manipulation |
+| 17.CEX1 / 28.THM2 ✓L | the frustrated triangle |
+| 24.REV1 ✓L | infinite parties with no difference-maker |
+| 24.REV3 ✓L | symmetric but disjoint wills |
+| 27.THM2 ✓L | no least sufficient knowledge |
+| 27 ✓L | sufficiency without any act |
+| 28.THM3 ✓L | acyclic, pairwise compatible, no joint outcome |
+| 31.REV1 ✓L | open intervals and closed half-lines |
+
+## 9. Unresolved philosophical questions (kept open by instruction)
+
+- The three "one will" choices JC, JO and DW (19, 22). There are six interpretations; their
+  equivalence conditions and differences are stated.
+- Whether unity should require alignment (23.OPEN1).
+- Whether distinctness through relations alone is real distinctness (10.PHIL2, 30.OPEN2).
+- Which reading of "meaningful agreement" is intended (30.PHIL1). Each has its own answer.
+- T_S vs T_N (08.OPEN6, 29.OPEN1).
+- The common-knowledge tension with the philosophical literature (31.OPEN1).
+- Forgiveness and the moral side of restoration: **deferred**.
+
+## 10. Is there a small, stable core?
+
+**Not declared.** The evidence currently supports the following:
+- at least **five irreducible roles** (P1a/b, P2, P3, P4a, P4b), each backed by separating pairs;
+- **one material** shared by all the attitudes;
+- **two assumptions under strain**: persistence and plurality (P6), and coarse semantics (P5);
+- **one interpretation-dependent structure** (P4ˢ).
+
+Every machine-checked result depends only on P2–P4 and the agreement set. None yet uses the tree (P1),
+which is the largest unformalised part.
