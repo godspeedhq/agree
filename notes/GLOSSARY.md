@@ -294,6 +294,16 @@ will-determining.
 **Standing vs role** [26] — Equal standing: the arrangement treats all parties alike before roles are
 assigned. Roles can still differ in every actual state.
 
+**Sufficient knowledge** [27] — Enough to act acceptably in every situation one cannot rule out.
+There may be several incomparable ways of knowing enough, and no least one.
+
+**Witness vs determiner** [27] — A witness's report depends on the fact. A determiner's act brings the
+fact about. Testimony gives a hearer knowledge only together with the hearer's knowledge of how the
+report was produced.
+
+**Distributed knowledge** [27] — What a group would know by pooling everything its members know. It can
+exceed what any member knows.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

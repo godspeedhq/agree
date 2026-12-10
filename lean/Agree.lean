@@ -3,3 +3,4 @@ import Agree.Profiles
 import Agree.Identity
 import Agree.Primitives
 import Agree.Roles
+import Agree.Knowledge

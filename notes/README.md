@@ -71,6 +71,7 @@ refer back precisely.
 - [24 — Third audit, and what the Lean prototype found](24-third-audit-and-lean.md)
 - [25 — Are the primitives irreducible?](25-irreducible-primitives.md)
 - [26 — Leadership, authority and coordination, re-examined](26-roles-authority-coordination.md)
+- [27 — Knowledge, evidence and testimony](27-knowledge-evidence-testimony.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

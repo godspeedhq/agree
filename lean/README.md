@@ -67,6 +67,14 @@ The plain-language reading of each result is in the right-hand column.
 | `agreementSet_anonymous`, `agreementSet_neutral` | 26.THM2 | "Return everything all parties accept" treats parties and outcomes even-handedly. Only the demand for a single outcome forces any asymmetry. |
 | `fitting_forced_on_singleton`, `no_discretion_on_singletons` | 26.THM5 | When the parties leave exactly one acceptable outcome, every fair-minded rule picks it. Any discretion exists only over what they left open. |
 | `assignments_swap_closed`, `no_assignment_swap_fixed` | 26.THM4 | Two parties can have equal standing (either could have had either role) while every actual arrangement gives them different roles. The first lemma is close to trivial; the second carries the content. |
+| `knows_true`, `not_knows_both` | 27 | What is known is true. So two parties cannot know contradictory things, and contradictory testimony means someone does not know. |
+| `sufficient_iff` (+ `sufficient_iff_needs_act`) | 27.THM1 | Knowledge is enough for a choice exactly when, in each situation, some act is acceptable in everything one cannot rule out. **Formalisation found** that this needs at least one act to exist. |
+| `sufficient_of_finer` | 27.THM1 | Knowing more never makes acting acceptably harder. |
+| `sufficient_is2`, `sufficient_is0`, `insufficient_nothing` | 27.THM2 | Two different partial pictures can each be enough while what they share is not: there is no single "least one must know". |
+| `distributed_exceeds` | 27.THM4 | A group pooling its knowledge can know what no member knows. |
+| `redundant_report` | 27.THM5 | A report that merely repeats another adds no knowledge. |
+| `testimony_needs_trust` | 27.THM6 | A true report from a witness who might be lying gives the hearer no knowledge. Knowing the witness is honest does. |
+| `unanimous_but_false` | 27.THM7 | Witnesses repeating one mistaken source agree and are wrong. *Almost trivial; included as a model.* |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

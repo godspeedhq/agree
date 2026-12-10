@@ -148,6 +148,8 @@ split into narrow and wide. Sufficiency is still **not** claimed (16.OPEN1).
 
 ## 2. Is common knowledge required? (09.OPEN1, J4)
 
+*(J4 read as sufficient, not complete, knowledge: 27.REV1.)*
+
 **16.THM3 (Halpern–Moses) [REF✓].** Halpern & Moses, "Knowledge and common knowledge in a distributed
 environment", *JACM* 37(3) (1990) 549–587. In the coordinated-attack problem, any correct protocol has
 the property that whenever the generals attack, it is common knowledge that they attack. When
