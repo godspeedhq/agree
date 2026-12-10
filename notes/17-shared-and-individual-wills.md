@@ -191,6 +191,7 @@ does not have: **overlapping wholes must glue**.
 - *(17.OPEN2 answered in 18.THM1: iff the overlap pattern is acyclic.)*
 - **17.OPEN2** Is there a characterisation of families of shared wills that always glue (for example,
   when the overlap pattern has no cycles), analogous to Helly for individual wills (11.THM5)?
+- *(17.OPEN3 answered in 21.REV1.)*
 - **17.OPEN3** In 17.ARG1, does the impossibility of dissent conflict with J6⁺ (16.THM2) or with the
   "freedom to do otherwise" of 15.ARG2(i)? Freedom in act is kept; freedom in will is not. Is freedom in
   will a separate dimension that the theory must represent?

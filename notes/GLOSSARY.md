@@ -246,6 +246,13 @@ options ranked high enough".
 and does. A ranking is a nested list of acceptable sets, so both roles are built from the same
 material.
 
+**Five freedoms** [21] — Freedom in act (could do otherwise); in preference (could prefer otherwise);
+in will, alone (could change one's will by oneself); in will, together (the group could change its
+will); open (able to change and not bound against it). They are independent of one another.
+
+**Executive faithfulness** [21] — Acting within one's own will. It is not supplied by the structure: it
+is assumed, committed to, or left open, in which case acting against one's own will can be represented.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

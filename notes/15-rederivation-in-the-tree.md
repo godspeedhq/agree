@@ -158,6 +158,7 @@ restated (13). What fails are **interpretations** that assumed determinism (H1):
 
 ## 7. Open questions
 
+- *(15.OPEN1 answered in 21.REV2.)*
 - **15.OPEN1** In ARG2's third way out, a necessary shared will with contingent acts: is there a
   principled reason acts should follow the will, other than commitment? If not, does it collapse into
   the second way out at the level of acts?
