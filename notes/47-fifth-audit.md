@@ -114,4 +114,4 @@ shown to fire at least once** (as `j3_nonvacuous` now does).
 
 ## 4. Open questions
 
-- **47.OPEN1** Formalise 41's embedding (41.OPEN2), now including 47.THM3's "at most one" wills.
+- **47.OPEN1** *([REV] done in 61, ✓L)* Formalise 41's embedding (41.OPEN2), now including 47.THM3's "at most one" wills.

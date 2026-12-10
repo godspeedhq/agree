@@ -25,3 +25,5 @@ import Agree.Source
 import Agree.Levels
 import Agree.Commitment
 import Agree.Normative
+import Agree.Embedding
+import Agree.Limits

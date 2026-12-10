@@ -333,6 +333,9 @@ restricting oneself so that another can safely rely. The log used one word for b
 Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
 perform. All four come apart, except that justified implies entitled.
 
+**Limit split** [62] — Two histories that go on together through infinitely many steps and then part
+with no last moment in common. No one's choice can separate them, so the split is like chance.
+
 **Derived will; relational restraint** [29] — The best one can do, by one's own preferences, among
 what one's commitments to others allow. Restraint then comes from the relationship. The capacity to be
 bound by a commitment cannot itself be derived.

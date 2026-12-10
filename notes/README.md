@@ -105,6 +105,8 @@ refer back precisely.
 - [58 — Commitment over time, built](58-commitment-over-time.md)
 - [59 — Scripture revisited in the light of the results](59-scripture-revisited.md)
 - [60 — Trust, reliance, obligation and breach](60-trust-reliance-breach.md)
+- [61 — The cyclic-pattern embedding, built](61-cyclic-embedding-built.md)
+- [62 — Limit moments](62-limit-moments.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -151,7 +151,7 @@ with the second and third, not the first.
   when** the pattern of overlaps is tree-like. The sources:
   - 28.COR1: a finite proof sketch;
   - 41.THM0: the embedding is argued, and the characterisation of tree-like patterns is imported
-    from BFMY. Only the gadgets are ✓L.
+    from BFMY. Only the gadgets are ✓L. *([REV] 61: the embedding is now ✓L too.)*
 - Otherwise some wills pass every local check and admit nothing at all, even with yes/no choices
   (42, 47).
 - Endless chains of groups still glue (50 ✓L).
