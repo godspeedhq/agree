@@ -246,6 +246,8 @@ probability over scenarios). Each agent has:
 - an evaluation uᵢ : Ω × X → ℝ;
 - a policy xᵢ : Ω → X, which may depend only on what i can tell apart.
 
+*(P-Act replaced by P-JAct in 13.REV1; 06.ARG2 restated in 13.REV2.)*
+
 **06.DEF7 (four perfections).** *(P-Act renamed "compliance" in 08.REV2; genuine agreement in act needs G1–G5.)*
 - **P-Act**: x_A = x_B, i.e. the same act in every scenario.
 - **P-Know**: Π_A = Π_B, i.e. equal knowledge (co-determination, 01.DEF6).

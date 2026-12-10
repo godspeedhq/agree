@@ -48,6 +48,8 @@ the most important results depend. §6 examines dropping it.*
 **07.ASM2 (ownership).** Each agent's component changes only through that agent's own moves. Those
 moves may respond to evidence, according to the agent's policy.
 
+*(Refined in 13.REV3: breach needs a broken commitment, otherwise divergence. Results re-examined in 13 §2.)*
+
 **07.DEF2 (breach).** A *breach* at t is the failure at t of a layer that held at t−1, where some
 participant is among the sources of the failure (04.DEF1). A failure with no participant as source
 (misinformation from outside, accident) is a *failure*, not a breach.

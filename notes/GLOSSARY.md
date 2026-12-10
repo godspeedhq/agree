@@ -170,6 +170,14 @@ the other, or because both come from a common source. Interventions tell these a
 **Change rule** [12] — Who can alter a will. An overlap of individual wills can be destroyed by anyone.
 A shared will with a joint change rule can be changed only together.
 
+**Divergence vs breach** [13] — When an agreement ends because someone changes their will: if they
+had promised not to, it is a breach; if not, it is a divergence. *Example:* a friend who goes off Thai
+food has diverged. A friend who promised to come and then doesn't has breached.
+
+**P-JAct (perfect joint agreement in act)** [13] — In every situation the joint outcome fits everyone's
+will, and the conditions for genuine joint agreement hold. The parties' acts may differ: one sends,
+the other goes.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
