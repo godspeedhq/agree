@@ -2,3 +2,4 @@ import Agree.Kernel
 import Agree.Profiles
 import Agree.Identity
 import Agree.Primitives
+import Agree.Roles

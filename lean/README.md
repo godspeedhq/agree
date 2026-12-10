@@ -64,6 +64,9 @@ The plain-language reading of each result is in the right-hand column.
 | `threshold_upward`, `restraint_not_threshold` | 20.THM1 | A will made by "accept whatever is good enough" can never refuse something better than what it accepts. So costly restraint needs a will that is not built from the ranking. |
 | `le_iff_thresholds` | 20.THM4 | A ranking is fully recovered from its nested "good enough" sets: one material, sets of outcomes. |
 | `will_not_from_evaluation`, `evaluation_not_from_will` | 25.THM1 | Neither the will nor the evaluation can be computed from the other. |
+| `agreementSet_anonymous`, `agreementSet_neutral` | 26.THM2 | "Return everything all parties accept" treats parties and outcomes even-handedly. Only the demand for a single outcome forces any asymmetry. |
+| `fitting_forced_on_singleton`, `no_discretion_on_singletons` | 26.THM5 | When the parties leave exactly one acceptable outcome, every fair-minded rule picks it. Any discretion exists only over what they left open. |
+| `assignments_swap_closed`, `no_assignment_swap_fixed` | 26.THM4 | Two parties can have equal standing (either could have had either role) while every actual arrangement gives them different roles. The first lemma is close to trivial; the second carries the content. |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

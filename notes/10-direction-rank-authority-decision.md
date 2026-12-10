@@ -55,6 +55,8 @@ threads.
 
 Parties N, matters M. On each matter m, each party i has a will Lᵢ ⊆ X (09.ASM1).
 
+*(10.DEF1 indexed by matter, interval and condition; 26.REV2.)*
+
 **10.DEF1.**
 - **Direction:** a relation R on N that is not symmetric: some i R j without j R i.
 - **Rank:** a preorder ≽ on N (perhaps per matter, ≽_m). It is *non-trivial* if some i ≻ j (i ≽ j and

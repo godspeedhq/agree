@@ -285,6 +285,15 @@ notion. One such pair proves that the notion cannot be defined from those ingred
 (the material). They are told apart by the laws each obeys: factivity, refinement, nestedness, and
 which side is at fault when attitude and world diverge (the role).
 
+**Will-determination vs act-determination; facilitation** [26] — Will-determination: the outcome
+follows a party's wishes (stage-09 leader). Act-determination: the outcome follows a party's act
+(selection). Facilitation: a party's act makes the difference to whether the outcome is acceptable to
+all, not to which acceptable outcome occurs. A referee drawing lots act-determines without
+will-determining.
+
+**Standing vs role** [26] — Equal standing: the arrangement treats all parties alike before roles are
+assigned. Roles can still differ in every actual state.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

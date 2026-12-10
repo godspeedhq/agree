@@ -172,6 +172,8 @@ removing hidden assumption H7 (two agents) for this layer.
 
 ## 4. Three problems that were run together
 
+*(09.DEF4 refined: a leader in this sense is a will-determiner, distinct from act-determination and facilitation; 26.REV1.)*
+
 **09.DEF4.** Given a profile P:
 - **Agreement:** is A(P) ≠ ∅? (a fact about wills)
 - **Selection:** a rule f choosing one outcome f(P) ∈ A(P) when A(P) has several. (a fact about the
