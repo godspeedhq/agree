@@ -11,10 +11,12 @@ Mathlib:        v4.36.0                    (lakefile.toml, pinned in lake-manife
 
 lake exe cache get   # prebuilt Mathlib
 lake build
-lake env lean AxiomCheck.lean   # prints the axioms each theorem depends on
+python -I scripts/axiom_report.py   # regenerates AxiomCheck.lean; reports axioms per theorem
 ```
 
 ## Status
+
+- Run `python -I scripts/axiom_report.py` after every change. It lists each theorem as *constructive* (no `Classical.choice` in the proof term) or *classical*. **Caveat:** "classical" means the proof term as written uses choice, often only because automation such as `simp` pulls it in. Whether the *result* needs choice is a separate question, recorded in the notes where it matters (e.g. `factorisation` genuinely needs it to pick preimages).
 
 - No `sorry`, no `admit`, no `axiom` declarations.
 - Every theorem depends only on Lean's three standard axioms, as `AxiomCheck.lean` shows:
@@ -58,6 +60,10 @@ The plain-language reading of each result is in the right-hand column.
 | `no_neutral_resolute` | 17.THM1, **strengthened** | No rule that always picks exactly one outcome can treat outcomes even-handedly, given at least two outcomes. Anonymity and fitting are **not needed**. This holds for any number of parties, **including none**. |
 | `no_anonymous_neutral_on_disagreement` | 10.THM8 | Two parties wanting opposite things: no rule can be even-handed about both the parties and the outcomes. Here anonymity **is** needed. |
 | `neutral_of_subsingleton` | 10.THM9 boundary | With only one outcome, there is nothing to break. |
+| `padoa`, `not_definable_of_pair` | 25 method | If a notion could be defined from some ingredients, two situations alike in those ingredients would be alike in the notion. One separating pair refutes definability. |
+| `threshold_upward`, `restraint_not_threshold` | 20.THM1 | A will made by "accept whatever is good enough" can never refuse something better than what it accepts. So costly restraint needs a will that is not built from the ranking. |
+| `le_iff_thresholds` | 20.THM4 | A ranking is fully recovered from its nested "good enough" sets: one material, sets of outcomes. |
+| `will_not_from_evaluation`, `evaluation_not_from_will` | 25.THM1 | Neither the will nor the evaluation can be computed from the other. |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

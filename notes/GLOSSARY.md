@@ -278,6 +278,13 @@ get the cake"). Symmetric parties with self-indexed content need not agree.
 **Machine-checked** [24] — Proved in the Lean 4 prototype (`lean/`) with no `sorry` and only Lean's
 standard axioms. This status is separate from the claim tags, and does not replace them.
 
+**Padoa pair (separating pair)** [25] — Two models that agree on some ingredients and differ on a
+notion. One such pair proves that the notion cannot be defined from those ingredients.
+
+**Material vs role** [25] — Knowledge, belief, will and evaluation are all built from sets of histories
+(the material). They are told apart by the laws each obeys: factivity, refinement, nestedness, and
+which side is at fault when attitude and world diverge (the role).
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

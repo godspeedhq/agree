@@ -63,6 +63,7 @@ matter** decided whether pairs suffice; here the **shape of the overlaps** decid
 | P2 | **Agents with choice partitions** (NC), and **act types** | basic (14.DEF2, DEF4); act types added by 14.REV3 |
 | (P2′) | **Independence of agents** (IA) | a *condition*, holding or failing moment by moment; not an ingredient (14.REV1) |
 | P3 | **Indistinguishability** ~ᵢ (knowledge); belief sets if needed | basic |
+| | *(P4 superseded: both roles are needed, on one material; 25.REV2)* | |
 | P4 | **Individual attitudes**: will Lᵢ (F-W) or evaluation uᵢ (F-E), labelled on moments | basic (one of the two) |
 | P4ˢ | **Shared wills** W_S for groups S, with participation maps and change rules | basic **only in F-S or the mixed model**; absent in F-I (12, 17) |
 | P5 | **Semantics** of statements | basic; needed for agreement-*that* |

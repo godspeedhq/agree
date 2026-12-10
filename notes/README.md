@@ -69,6 +69,7 @@ refer back precisely.
 - [22 — "One will": the three choices, each followed independently](22-one-will-three-choices.md)
 - [23 — Agreement, unity, identity, coexistence](23-agreement-unity-identity-coexistence.md)
 - [24 — Third audit, and what the Lean prototype found](24-third-audit-and-lean.md)
+- [25 — Are the primitives irreducible?](25-irreducible-primitives.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither
