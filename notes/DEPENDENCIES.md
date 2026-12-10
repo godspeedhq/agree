@@ -25,7 +25,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
 | P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6) |
 | P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1); open (25.OPEN1) |
-| P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from the rest if present (67.THM2); existence not addressed |
+| P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from acts and promises (by construction, 67.THM2, 74.REV2); a reductive T_N could define it; existence not addressed |
 
 ## 2. Primitive assumptions and standing conditions
 
@@ -82,7 +82,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
 | 72.THM1–3 ✓L | joint satisfiability of obligations = agreement of the same sets; self-regarding never conflict collectively; relational can (triangle) | 09, 28, 41, 61, 67 |
 | 71.THM1–6 ✓L | maximal chains; every profile realised ⇔ IA everywhere ∧ no busy chooser (under NC, global NoNature); 62.THM3 strengthened via Zorn | 62, 14.DEF1–5 |
-| 70.THM1–9 ✓L | threshold covenant networks: forced = in no collapsible group, maximal = union of sustaining groups (k-core); reputation deters iff g ≤ δr/(1−δ), not in the last round, not unobserved | 66, 63, 60 |
+| 70.THM1–9 ✓L | threshold covenant networks: forced = in no collapsible group, maximal = union of sustaining groups (k-core); reputation with a mechanical, grim j deters iff g ≤ δr/(1−δ), not in the last round, not unobserved. Networks assume act-as-bound; THM7 identity only, link to 63 argued | 66, 63, 60 |
 | 69.THM1–8 ✓L | knowing what e is like = knowing all about e = knowing e's dispositions; not knowing who; provenance not definable from information; over ℤ with finite deterministic dynamics nothing is established, selection still needed | 27, 33.THM3–4, 08.THM1 |
 | 67.THM1–6 ✓L | T_S as the special case of a T_N model; independent obligations not definable; dilemma vs priority; they settle covenant networks; a determinate shared standard forces agreement | optional extension; bridge principles marked per result |
 | 66.THM1–2 ✓L | any network of conditional covenants: determinate iff no self-supporting group; the forced performers are the least fixed point | 65, 08.THM1 |

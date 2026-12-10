@@ -117,6 +117,8 @@ refer back precisely.
 - [70 — Threshold networks of covenants, and reputation](70-thresholds-and-reputation.md)
 - [71 — Maximal chains in Lean, and busy choosers characterised](71-busy-choosers-characterised.md)
 - [72 — When many obligations can all be met](72-families-of-obligations.md)
+- [73 — Indwelling, love, grounds, and learning a disposition](73-indwelling-love-grounds-learning.md)
+- [74 — Eighth audit (stages 63–72)](74-eighth-audit.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -8,6 +8,7 @@ import Agree.Profiles
 import Agree.Commitment
 import Agree.Normative
 import Agree.Obligation
+import Agree.Threshold
 
 namespace Agree.Bridges
 
@@ -42,5 +43,22 @@ theorem ts_network {V : Type*} (pred : V → Set V) (uncondCommit : V → Prop) 
     (∀ X, Normative.NetConsistent pred (fun v => uncondCommit v ∨ False) X → X = Set.univ) ↔
       (∀ X, Normative.NetConsistent pred uncondCommit X → X = Set.univ) := by
   simp only [or_false]
+
+/-- 70 vs 66 (74.REV): the conjunctive threshold step is 66's `bindStep` on the same (finite)
+dependency sets. -/
+theorem threshold_conj_eq_bindStep {V : Type*} (pred : V → Finset V) (uncond : V → Prop)
+    (X : Set V) :
+    Threshold.thStep pred (fun v => (pred v).card) uncond X =
+      Normative.bindStep (fun v => (pred v : Set V)) uncond X := by
+  rw [Threshold.conj_step]; rfl
+
+/-- 70 vs 66 (74.REV): in the conjunctive case, a collapsible group is exactly 66's
+self-supporting group. -/
+theorem threshold_conj_collapsible_eq {V : Type*} (pred : V → Finset V) (uncond : V → Prop)
+    (S : Set V) :
+    Threshold.Collapsible pred (fun v => (pred v).card) uncond S ↔
+      Normative.SelfSupporting (fun v => (pred v : Set V)) uncond S := by
+  rw [Threshold.conj_collapsible]
+  simp [Normative.SelfSupporting]
 
 end Agree.Bridges

@@ -75,7 +75,8 @@ After k performances and one breach, the odds of reliable against unreliable are
 (a/b)^k · (1 − a)/(1 − b).
 
 **63.THM2 (`breach_decisive_as_perfect`) [general].** For any fixed k, as a → 1 from below, this
-factor tends to 0. ✓L
+factor tends to 0. ✓L *[REV 74.REV15: read with 0 < b < 1; the Lean has no hypothesis on b, and
+at b = 1 division by zero makes the factor 0, so the statement is degenerate there.]*
 
 **63.THM3 (`record_outweighs_breach`) [general].** If b < a < 1 and 0 < b, the factor grows without
 bound in k. ✓L
@@ -91,6 +92,8 @@ decisive. THM3 is the qualitative CEX1: a fallible reliable kind lets a record o
   fail.
 
 Restoring expectation after a breach of a party modelled as perfect requires reconceiving (COR1).
+*[REV 74.REV16: precisely, when **every** kind j entertains that predicts performance is perfect. If
+j believed "perfect" but also entertained "fallible" (lower ranked), learning suffices: CEX1.]*
 The framework has learning (P3 with plausibility). It does not have reconceiving: the space of
 possibilities is fixed in every model (P1a). That is a limit of the framework, recorded, not
 repaired (63.OPEN1).

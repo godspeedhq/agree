@@ -40,7 +40,8 @@ is all-perform or none-perform, and both are consistent. ✓L
 when bound, then every party after j does not perform. ✓L
 
 **65.THM3 (`ring_unconditional`) [general].** With party 0 unconditional, the unique consistent state
-is all-perform. ✓L (Helper: `ring_const`.)
+is all-perform. ✓L (Helper: `ring_const`.) *[REV 74.REV15: Lean proves every consistent state is
+all-perform; that all-perform is consistent is immediate but not stated.]*
 
 **65.ARG1 (relation to earlier results).**
 - THM1 is the obligation-level counterpart of 33.THM3–4 and 36.THM1: a strongly connected pattern of

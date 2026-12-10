@@ -24,7 +24,8 @@ Each party still acts exactly as bound.
 4. **"If any keeps" vs "if all keep".**
    - With "if any", you are forced to keep if **one** chain of dependence leads to an unconditional
      member (70.THM5).
-   - With "if all", **every** chain must.
+   - With "if all", **every** chain must. *[REV 74.REV11: argued, and only for parties with non-empty
+     conditions; a conditional party with no dependencies is forced vacuously.]*
 5. **The two classical processes are the two ends of one map.**
    - Least consistent state: start from the unconditional members and add whoever is now bound. This
      is the cascade of threshold models (bootstrap percolation).
@@ -38,7 +39,8 @@ breaching, and party j stops relying on i after a breach.
   continued reliance: **g ≤ δ·r/(1−δ)** (70.THM6).
 - **A tension with stage 63.** The more brittle j's trust (one breach ends it), the stronger the
   deterrent. Trust that forgives quickly (63's tolerant kind) is more resilient but deters less
-  (70.THM7).
+  (70.THM7). *[REV 74.REV10: the link to 63 is argued. Reputation.lean does not formalise j's rule;
+  the grim payoff is stipulated (mechanical j), and THM7's Lean is an identity plus monotonicity.]*
 - Reputation cannot hold the **last** round (70.THM8), and it cannot enforce what j cannot observe
   (70.THM9).
 - **Trustworthy without entitlement:** a shop that keeps quality for repeat custom, with no promise,
@@ -109,7 +111,7 @@ argued only, with no counterexample built.
 **70.ARG1 (literature).**
 - For mutual dependence, uniform k and no unconditional parties, a sustaining group is a vertex set
   in which everyone has ≥ k neighbours inside it. So the greatest fixed point is the union of
-  k-cores. Wikipedia "Degeneracy (graph theory)" defines the k-core (REF✓, via the agent; secondary).
+  k-cores. Wikipedia "Degeneracy (graph theory)" defines the k-core (REF✓ agent-read, secondary; 74.REV12).
 - Wikipedia "Bootstrap percolation" describes the pruning (k-core) form (REF✓, secondary).
 - Wikipedia "Threshold model" gives thresholds as "the number or proportion of others who must make
   one decision before a given actor does so" (REF✓, secondary).
@@ -181,12 +183,17 @@ the "perfect" kind and makes the record less informative. This is not modelled.
   - so **no fixed radius of local inspection determines determinacy** (argued from 65, with no new
     Lean counterexample);
   - **two parties** give only all-or-nothing (65). Intermediate consistent states first appear at
-    **three** (`two_of_two`'s {0}).
+    **three** (`two_of_two`'s {0}). *[REV 74.REV7: false as stated. With 0 unconditional and 1
+    depending on itself, {0} and {0,1} are both consistent. The claim needs "no self-dependence and
+    k_v ≤ |pred v|" and is then argued, not ✓L.]*
 - **Reputation:**
   - if breaches are seen only by the injured party, pairwise conditions decide everything;
   - if they are seen by all n reliers, the condition becomes g ≤ δ·n·r/(1−δ) (`public_scales`, an
     instance of THM6). So **collective deterrence exceeds every pairwise condition: the local does
-    not determine the collective** when observation is shared.
+    not determine the collective** when observation is shared. *[REV 74.REV8: overstated. This is
+    THM6 with r replaced by n·r: public observation **multiplies** the deterrent, computed from the
+    pairwise data and n. It is not the hypergraph phenomenon of 28/41/61, and the "common pattern"
+    below is [PHIL].]*
 - **The common pattern:** in both topics, local data are certificates, and the collective property
   depends on how they connect. This is the hypergraph lesson of 28, 41 and 61 in the normative
   layer.

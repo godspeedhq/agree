@@ -1,18 +1,21 @@
 """Layer check for the AGREE Lean development (stage 68).
 
 Each module is assigned a layer. A module may import only modules of the same or a lower layer.
+This checks imports only. It cannot detect a module that re-introduces a primitive without
+importing anything (74.REV1): layer assignment is a judgement recorded in notes/68 and notes/74.
 Run from lean/:  python -I scripts/layer_check.py
 """
 import pathlib, re, sys
 
 LAYERS = {
     0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives"]),
-    1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries", "Restraint",
-                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Persons", "Unformed", "Chains"]),
-    2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies"]),
+    1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries",
+                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains"]),
+    2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies",
+                              "Restraint", "Persons", "Indwelling"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
-                              "Source", "Witness", "Freedoms"]),
-    4: ("integration", ["Bridges"]),
+                              "Source", "Witness", "Freedoms", "Unformed"]),
+    4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges"]),
 }
 
 def main() -> int:

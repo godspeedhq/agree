@@ -43,7 +43,11 @@ duplicates that matter to the normative layer. Other duplicates remain unconnect
     agreement, the cyclic gadgets and embedding, infinite chains, limit splits;
   - Lean: `Common`, `Belief`, `Roles`, `Identity`, `Deference`, `Boundaries`, `Restraint`, `Outcome`,
     `Cyclic`, `Embedding`, `Infinite`, `Limits`.
+  - *[REV 74.REV1] `Restraint` adds commitment, a primitive shown not definable there; it moves to layer 2.
+    `Chains` (71) is a re-formalisation of P1/P2, not yet bridged to `Tree` (71.OPEN2), kept in layer 1
+    on that understanding. See 74 for the current assignment.*
 - **Layer 2, optional extensions** (extra structure or bridge principles, each conservative):
+  *[REV 74.REV9] "each conservative" holds only for extensions without bridge principles (ARG1 below).*
   - commitment over time (58); trust, reliance and breach (60, 63); covenant networks (65–66); T_S/T_N
     obligations (67);
   - P4ˢ (shared wills) belongs here too: it is interpretation-dependent (19, 22);
@@ -59,7 +63,9 @@ duplicates that matter to the normative layer. Other duplicates remain unconnect
 
 **68.DEF2 (the composition rule).** A module may import only modules of the same or a lower layer.
 
-**68.THM1 (`layer_check.py`) [checked by script].** *([REV] 37 modules after 71: Persons, Unformed, Chains in layer 1; Threshold, Reputation in layer 2.)* All 32 Lean modules are assigned a layer, and no
+**68.THM1 (`layer_check.py`) [checked by script].** *[REV 74.REV1] The check is import-only: a module that
+re-introduces a primitive without importing anything passes trivially. The script's layer 4
+("integration") is not the notes' layer 4 (philosophy).* *([REV] 37 modules after 71: Persons, Unformed, Chains in layer 1; Threshold, Reputation in layer 2.)* All 32 Lean modules are assigned a layer, and no
 module imports from a higher layer.
 
 **68.THM2 (`Bridges.lean`) [✓L].**

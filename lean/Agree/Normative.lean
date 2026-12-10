@@ -219,7 +219,7 @@ theorem ring_const {n : ℕ} {u : Bool} {p : ℕ → Bool} (h : RingConsistent n
   | zero => rfl
   | succ k ih => rw [h.1 k hi, ih (by omega)]
 
-/-- 64.THM1 (all or nothing). In a ring of purely conditional covenants, the consistent states are
+/-- 65.THM1 (all or nothing). In a ring of purely conditional covenants, the consistent states are
 exactly "everyone performs" and "no one performs"; both are consistent. -/
 theorem ring_all_or_nothing (n : ℕ) :
     (∀ p, RingConsistent n false p → (∀ i, i < n → p i = true) ∨ (∀ i, i < n → p i = false)) ∧
@@ -229,7 +229,7 @@ theorem ring_all_or_nothing (n : ℕ) :
   · exact Or.inr fun i hi => (ring_const h i hi).trans h0
   · exact Or.inl fun i hi => (ring_const h i hi).trans h0
 
-/-- 64.THM2 (unravelling). If party `j` fails to perform and everyone after it acts only as bound,
+/-- 65.THM2 (unravelling). If party `j` fails to perform and everyone after it acts only as bound,
 then every later party in the ring is released and does not perform. -/
 theorem breach_unravels {n : ℕ} {p : ℕ → Bool} (hstep : ∀ i, i + 1 < n → p (i + 1) = p i)
     {j : ℕ} (hj : p j = false) : ∀ i, j ≤ i → i < n → p i = false := by
@@ -243,7 +243,7 @@ theorem breach_unravels {n : ℕ} {p : ℕ → Bool} (hstep : ∀ i, i + 1 < n �
         subst this; exact hj
       · rw [hstep k hi, ih hk (by omega)]
 
-/-- 64.THM3 (one unconditional member fixes the ring). If party `0` is bound regardless, the only
+/-- 65.THM3 (one unconditional member fixes the ring). If party `0` is bound regardless, the only
 consistent state is "everyone performs". -/
 theorem ring_unconditional (n : ℕ) (p : ℕ → Bool) (h : RingConsistent n true p) :
     ∀ i, i < n → p i = true := by

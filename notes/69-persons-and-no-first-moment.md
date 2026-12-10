@@ -4,6 +4,9 @@
 is knowing a person reducible to knowing propositions? Must a relationship be founded by an event?
 Work by an independent research agent; I scrutinised and reconciled it before admitting it. Lean:
 `Persons.lean`, `Unformed.lean` (layer 1, derived: no new primitive).*
+*[REV 74.REV1: `Persons` adds a provenance field and proves it not definable, so it is an optional
+extension (layer 2). "27's witness structure" is the notion of 27.DEF4; the Lean module `Witness`
+is not imported. `Unformed` (ℤ-time deterministic dynamics, not P1a) is a specialised model (layer 3).]*
 
 ## Plain-language summary
 
@@ -96,12 +99,13 @@ coincide, what separates "met a" from "met b" is identity by index alone (H8).
   - knowledge of a person is (i) mutual and exclusive between Father and Son, and (ii) extended to
     others **by the known person's willed act of revealing**;
   - (ii) has the shape of 69.DEF2: provenance through a chosen act, not a larger stock of facts;
-  - (i) has the shape of 69.THM2: knowledge others lack needs something others' information does not
+  - (i) is consistent with 69.THM2 *[REV 74.REV14: weakened from "has the shape of"; the link is near
+    tautological]*: knowledge others lack needs something others' information does not
     settle.
 - **What does not fit:** the text does not say the knowledge is of a varying profile. The model's
   requirement that exclusive knowledge be of something contingent (THM2) may not carry over to a
   necessary being. This is recorded as a discrepancy, not resolved.
-- John 17:3: "that they might know (γινώσκωσι, TR and Nestle) thee… and Jesus Christ, whom thou hast
+- John 17:3: "that they might know (TR 1894 γινώσκωσί, Nestle 1904 γινώσκωσιν; 74.REV14) thee… and Jesus Christ, whom thou hast
   sent". Knowing is joined to a sending (an act). Correspondence noted, not forced.
 
 **69.LIM1 (limits of abstraction).**

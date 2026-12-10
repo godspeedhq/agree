@@ -230,5 +230,5 @@ T_N's entitlements without commitment. That is the existing fork, not a new one.
   obligations depend on the other's acts. THM3 then makes them unknowable without observation. Can a
   pair of conditional covenants be designed so that each party always knows its status (THM9)? Does
   this require mutual observation of performance?
-- **60.OPEN3 (T_N).** What minimal structure would entitlement without promise need, and does it
+- **60.OPEN3 (T_N).** *([REV] taken up in 67.)* What minimal structure would entitlement without promise need, and does it
   conflict with any established result?

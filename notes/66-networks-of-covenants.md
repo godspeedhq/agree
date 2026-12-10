@@ -11,6 +11,10 @@ of any size, even infinitely many people:
 - or the commitment is unconditional;
 - everyone acts exactly as bound.
 
+*[REV 74.REV13] Throughout: "someone else in the set" should read "someone in the set, possibly
+themselves" (`SelfSupporting` allows self-dependence), and every result assumes each acts exactly as
+bound.*
+
 **1. When is the outcome settled?** "Everyone keeps" is always a consistent state. It is the **only**
 one exactly when there is no **self-supporting group**. A self-supporting group is a set of
 conditional members, each of whom depends on someone else in the set (66.THM1). Such a group can
@@ -24,7 +28,7 @@ depended on Cara and not on Ben, there would be no self-supporting group, and ev
 keep.
 
 **2. Who is forced to keep?** Exactly the people whose commitments trace back, through conditions
-that are all met, to unconditional members. That set is the least consistent state, and it is
+that are all met, to unconditional members *[REV 74.REV11: or whose conditions are vacuous]*. That set is the least consistent state, and it is
 contained in every consistent state (66.THM2).
 
 This is the obligation-level form of stage 08's finding that mutual reference needs an anchor.

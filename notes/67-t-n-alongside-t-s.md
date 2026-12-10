@@ -24,17 +24,22 @@ that any exist, or that they are good, or where they would come from. Writing do
    (67.THM1). Under T_N, you can be bound without having agreed to anything (67.THM2).
 2. **Independent obligations are a genuinely new ingredient, if there are any.** Two situations can
    be identical in everything else (the choices, the promise and its content) and still differ in
-   obligations (67.THM2). So they cannot be defined from the rest. This settles their **status** if
+   obligations (67.THM2). So they cannot be defined from the rest. *[REV 74.REV2: from acts and promises,
+   in this model, by construction. A reductive T_N (§3(a)) could define them from wills or evaluations.]*
+   This settles their **status** if
    they exist. It does not settle **whether** they exist.
 3. **When a promise conflicts with an independent obligation**, there are two readings, and both are
    modelled:
    - **Dilemma reading:** both stand, and whatever the party does, it fails one of them (67.THM3).
    - **Priority reading:** a promise that conflicts is not valid. Then a person can promise and yet
      not entitle the other to rely on it (67.THM4). Under T_S that cannot happen except when the
-     promise cannot be kept.
+     promise cannot be kept. *[REV 74.REV6: under 60.DEF1 even an unkeepable promise entitles. The
+     priority reading revises entitlement under T_S as well.]*
 4. **Independent obligations settle networks of conditional promises.** An independent obligation
    to perform acts like an unconditional promise in stage 66: it can stop a group from collapsing
-   together (67.THM5).
+   together (67.THM5). *[REV 74.REV5: if parties comply, i.e. act exactly as bound. Under the dilemma
+   reading a party may be unable to. THM5 and THM6 are immediate from 66.THM1 and from
+   `Set.Nonempty.subset_singleton_iff`.]*
 5. **A shared standard forces agreement only if it is determinate.** If everyone must keep within
    one exact outcome, their wills coincide (67.THM6). If the standard leaves room ("choose 0 or 1"),
    compliant parties can still disagree completely (67.CEX1). This is stage 08's anchor point again:
@@ -70,11 +75,13 @@ Derived:
 
 **67.DEF2 (two sources, distinguished).** An obligation is **commitment-derived** if it would be
 absent had i not made the committing act. It is **independent** if it is present whatever i's
-committing acts. The model's two components realise exactly these.
+committing acts. The model's two components realise exactly these. *[REV 74.REV3: are **intended** to
+realise these. A single `NormModel` has no counterfactual, so nothing in it stops `indep` varying with
+`promised`. And "consent" throughout 67 means "a committing act": a coerced promise is a committing act.]*
 
 ## 2. Results (✓L, `Obligation.lean`)
 
-**67.THM1 (`ts_obligations`) [general].** Under T_S: obl = oblC, and every obligation requires
+**67.THM1 (`ts_obligations`) [general; immediate from definitions, 74.REV5].** Under T_S: obl = oblC, and every obligation requires
 `promised`. T_S is recovered exactly, as the special case. ✓L
 
 **67.THM2 (`indep_not_determined`) [model].**
@@ -139,7 +146,10 @@ differ on whether violation is inevitable, and on whether j was entitled.
 
 **(f) Which theorems survive under T_N.**
 - **Structural theorems (00–58, 61–62, 66's fixed-point result, 63):** these do not mention
-  obligation. Adding an unconstrained component is a conservative extension, so they survive
+  obligation. *[REV 74.REV4: wrong as stated. 07, 26, 29, 58 and 66 are about commitment or
+  obligation. Correct claim: every earlier theorem survives **about commitment-derived obligation**
+  (conservativity). Whether one holds for **total** obligation (oblC ∪ indep) must be checked case by
+  case; 66 → 67.THM5 is one such check.]* Adding an unconstrained component is a conservative extension, so they survive
   unchanged. *(Argued: the standard fact that a new symbol with no new axioms adds no theorems in the
   old vocabulary. Not machine-checked as a meta-theorem.)*
 - **60.THM1, THM2, THM9:** unchanged; they do not depend on the source of obligation.

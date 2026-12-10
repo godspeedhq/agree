@@ -338,8 +338,9 @@ perform. All four come apart, except that justified implies entitled.
 facts about them. It can't be defined from what one can tell apart, but needs no new primitive.
 
 **Busy chooser** [62, 71] — An infinite run of choices crowding down toward a moment with no first one.
-If every split is someone's choice, every plan is carried out exactly when choices are independent at
-every moment and there are no busy choosers.
+Assume no backward branching, that histories not yet parted offer the same options (NC), and that every
+split is someone's choice. Then every plan is carried out exactly when choices are independent at every
+moment and there are no busy choosers.
 
 **Collapsible / sustaining group** [70] — In a "bound if at least k keep" network: a collapsible group
 can all fail together even if everyone outside keeps; a sustaining group can all keep on its own
@@ -352,13 +353,13 @@ nothing is established.
 **Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
 is the case where there are none. Representing them is not showing that they exist.
 
-**Self-supporting group** [66] — Conditional promisers each of whom depends on someone else in the
-group. Such a group can collapse together, with no one outside forcing them back. A network is settled
-exactly when it has none.
+**Self-supporting group** [66] — Conditional promisers each of whom depends on someone in the group
+(possibly themselves). Such a group can collapse together, with no one outside forcing them back. If
+everyone acts exactly as bound, a network is settled exactly when it has none.
 
 **Learning vs reconceiving** [63] — Learning: updating which explanation of someone's behaviour is most
-plausible, from a fixed list. Reconceiving: changing the list itself. Restoring trust in someone you
-thought perfect, after a breach, needs reconceiving.
+plausible, from a fixed list. Reconceiving: changing the list itself. Restoring trust after a breach needs reconceiving when every kind you entertained that predicts
+keeping was perfect.
 
 **Limit split** [62] — Two histories that go on together through infinitely many steps and then part
 with no last moment in common. No one's choice can separate them, so the split is like chance.
