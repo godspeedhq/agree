@@ -19,3 +19,4 @@ import Agree.Senses
 import Agree.Messenger
 import Agree.Direction
 import Agree.PBelief
+import Agree.Infinite

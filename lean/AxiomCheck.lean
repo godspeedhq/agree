@@ -72,6 +72,9 @@ import Agree
 #print axioms Agree.aligned_of_swap_fixed
 #print axioms Agree.symmetric_but_disjoint
 #print axioms Agree.necessary_coincidence_not_identity
+#print axioms Agree.Infinite.path_glues
+#print axioms Agree.Infinite.realised_of_ia
+#print axioms Agree.Infinite.ia_of_realised
 #print axioms Agree.factorisation
 #print axioms Agree.kerLe_joint_iff
 #print axioms Agree.each_carries_whole_iff

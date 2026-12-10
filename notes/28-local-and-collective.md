@@ -250,5 +250,5 @@ order is not the only option.
     contradiction. A different construction, perhaps over a larger outcome set, would be needed.
 - **28.OPEN1** Formalise COR1 (join trees) in Lean. Mathlib has no hypergraph acyclicity; a
   definition would be needed and documented.
-- **28.OPEN2** With infinitely many groups (24.REV1 again), does LK over an acyclic pattern still
+- *(Answered for infinite paths in 50.THM1; argued for join trees, 50.COR1.)* **28.OPEN2** With infinitely many groups (24.REV1 again), does LK over an acyclic pattern still
   give GE?
