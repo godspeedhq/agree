@@ -133,6 +133,10 @@ replaces THM5's families?
 
 **58.OPEN2.** With more than two parties, do cross-intersecting families (every choice of one will
 per party meets) ever need a common point? Helly-type conditions (11.THM5) suggest not in general.
+*(Answered no, trivially, after writing: add to 58.THM5 a third party whose only possible will is the
+whole set. The non-trivial version asks which n-party families admit no anchor when every party's
+family is proper. That is a combinatorial question about cross-intersecting families and is not
+pursued here.)*
 
 ---
 
