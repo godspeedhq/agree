@@ -59,6 +59,7 @@ refer back precisely.
 - [12 — One will](12-one-will.md)
 - [13 — Perfection, breach and restoration, revisited](13-perfection-breach-restoration-revisited.md)
 - [14 — The branching structure: definitions and reductions](14-branching-structure.md)
+- [15 — Re-deriving stages 01–07 in the branching structure](15-rederivation-in-the-tree.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

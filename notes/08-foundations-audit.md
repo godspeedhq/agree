@@ -701,6 +701,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 - **08.OPEN8** The directional relations that individuate (§9e): must they be **rigid**, and must they be
   free of rank (03.THM1)? What structure must the directional relations have for distinction without
   division?
+- *(08.OPEN9 answered in 15.REV3.)*
 - **08.OPEN9** Re-derive the main results of 01–07 in the branching structure (P1–P3), to confirm which
   survive.
 - **08.OPEN10** Forgiveness (07.CONJ1) and restoration: deferred until the core is settled (user

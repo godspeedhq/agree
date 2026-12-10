@@ -220,6 +220,7 @@ three.
 
 ## 7. Open questions
 
+- *(02.OPEN1 sharpened in 15.REV1: under independence, necessary agreement in act on a contested matter is impossible.)*
 - **02.OPEN1** Is *necessary* agreement (α, β, γ) still "agreement", or a different concept (unity,
   nature)? The brief asks this; the framework now makes it answerable, not answered.
 - **02.OPEN2** 5:19 "can do nothing of himself": in DEF1 terms, *cannot* means the option is absent

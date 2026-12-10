@@ -95,6 +95,8 @@ different layers.
 
 ## 3. Restoration is never a return (Q3)
 
+*(Split in 15.REV2 into a structural part, no moment recurs, and a memory-dependent part.)*
+
 **07.THM2 [general, given ASM1].** After any breach, no later state equals any state before it.
 *Proof:* the history at any later time contains the breach event; histories before it do not. ∎
 

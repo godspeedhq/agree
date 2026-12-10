@@ -191,6 +191,15 @@ moments" makes sense.
 
 **Strategy** [14] — A plan: what an agent will choose at each moment it might face.
 
+**Contested vs non-interfering matter** [15] — A matter is contested if some combination of the
+available choices would conflict, and non-interfering if none would. Under independence, only
+non-interfering agreement in act cannot fail (15.THM2). *Example:* one person picks the colour and the
+other the shape, which is non-interfering. Two people picking the same restaurant independently is
+contested.
+
+**Label-equivalent moments** [15] — Two different moments at which everyone's wills, knowledge,
+commitments and trust are the same.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
