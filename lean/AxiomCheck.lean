@@ -168,6 +168,10 @@ import Agree
 #print axioms Agree.Normative.ring_all_or_nothing
 #print axioms Agree.Normative.breach_unravels
 #print axioms Agree.Normative.ring_unconditional
+#print axioms Agree.Normative.mem_bindStep
+#print axioms Agree.Normative.all_consistent
+#print axioms Agree.Normative.determinate_iff
+#print axioms Agree.Normative.forced_performers
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations

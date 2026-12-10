@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 66.THM1–2 ✓L | any network of conditional covenants: determinate iff no self-supporting group; the forced performers are the least fixed point | 65, 08.THM1 |
 | 65.THM1–3 ✓L | rings of conditional covenants: all or nothing; one breach unravels; one unconditional member fixes all-perform | 60, 33.THM4 |
 | 63.THM1–3 ✓L | restoring expectation after a breach needs a fallible kind; near-perfect standards make one breach decisive; a fallible standard lets a record outweigh it | P3 (plausibility), 60 |
 | 60.THM1–9 ✓L | (when j's information does not anticipate i's choice) trust in a free agent is not knowledge; expectation tracks information; obligation can change unknown; status knowable iff measurable; consequences of breach come apart (by construction, 64.REV1) | P2, P3 (belief), P4a; T_S; entitlement a bridge principle |
@@ -146,7 +147,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 259 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 263 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -166,7 +167,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Perfections | 06.THM8, 52.THM1–2 |
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
-| Normative | 60.THM1–9, 65.THM1–3 |
+| Normative | 60.THM1–9, 65.THM1–3, 66.THM1–2 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

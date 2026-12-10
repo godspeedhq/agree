@@ -253,4 +253,68 @@ theorem ring_unconditional (n : ℕ) (p : ℕ → Bool) (h : RingConsistent n tr
 
 end Ring
 
+
+/-! ### Networks of conditional covenants (65.OPEN1) -/
+
+section Network
+
+variable {V : Type*} (pred : V → Set V) (uncond : V → Prop)
+
+/-- One step: `v` is bound (and, acting as bound, performs) if it is unconditional or every party
+its commitment depends on performs. -/
+def bindStep : Set V →o Set V where
+  toFun X := {v | uncond v ∨ pred v ⊆ X}
+  monotone' _ _ h _ hv := hv.imp id fun h' => h'.trans h
+
+@[simp] theorem mem_bindStep {X : Set V} {v : V} :
+    v ∈ bindStep pred uncond X ↔ uncond v ∨ pred v ⊆ X := Iff.rfl
+
+/-- A consistent state: the set of performers is exactly the set of bound parties. -/
+def NetConsistent (X : Set V) : Prop := bindStep pred uncond X = X
+
+/-- A self-supporting group: non-empty, all conditional, each depending on someone in the group. -/
+def SelfSupporting (S : Set V) : Prop :=
+  S.Nonempty ∧ ∀ v ∈ S, ¬ uncond v ∧ ∃ u ∈ pred v, u ∈ S
+
+/-- "Everyone performs" is always consistent. -/
+theorem all_consistent : NetConsistent pred uncond Set.univ := by
+  ext v; simp
+
+/-- 66.THM1 (determinacy). In any network of conditional covenants, of any size, "everyone performs"
+is the only consistent state iff there is no self-supporting group. -/
+theorem determinate_iff :
+    (∀ X, NetConsistent pred uncond X → X = Set.univ) ↔ ¬ ∃ S, SelfSupporting pred uncond S := by
+  constructor
+  · rintro hdet ⟨S, ⟨w, hw⟩, hS⟩
+    have hle : bindStep pred uncond Sᶜ ≤ Sᶜ := by
+      intro v hv hvS
+      obtain ⟨hnu, u, hu, huS⟩ := hS v hvS
+      rcases hv with h | h
+      · exact hnu h
+      · exact h hu huS
+    have hfix := hdet _ (OrderHom.map_lfp (bindStep pred uncond))
+    have := OrderHom.lfp_le (bindStep pred uncond) hle
+    rw [hfix] at this
+    exact this (Set.mem_univ w) hw
+  · rintro hno X hX
+    by_contra hne
+    apply hno
+    refine ⟨Xᶜ, ?_, fun v hv => ?_⟩
+    · obtain ⟨w, hw⟩ := (Set.ne_univ_iff_exists_notMem X).1 hne
+      exact ⟨w, hw⟩
+    · have hv' : v ∉ bindStep pred uncond X := by rw [hX]; exact hv
+      rw [mem_bindStep, not_or] at hv'
+      refine ⟨hv'.1, ?_⟩
+      obtain ⟨u, hu, huX⟩ := Set.not_subset.1 hv'.2
+      exact ⟨u, hu, huX⟩
+
+/-- 66.THM2 (what is forced). The least fixed point is consistent and is contained in every
+consistent state: it is exactly the set of parties who perform in every consistent state. -/
+theorem forced_performers :
+    NetConsistent pred uncond (OrderHom.lfp (bindStep pred uncond)) ∧
+      ∀ X, NetConsistent pred uncond X → OrderHom.lfp (bindStep pred uncond) ⊆ X :=
+  ⟨OrderHom.map_lfp _, fun _ hX => OrderHom.lfp_le_fixed _ hX⟩
+
+end Network
+
 end Agree.Normative

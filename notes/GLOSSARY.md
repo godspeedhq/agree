@@ -334,6 +334,10 @@ restricting oneself so that another can safely rely. The log used one word for b
 Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
 perform. All four come apart, except that justified implies entitled.
 
+**Self-supporting group** [66] — Conditional promisers each of whom depends on someone else in the
+group. Such a group can collapse together, with no one outside forcing them back. A network is settled
+exactly when it has none.
+
 **Learning vs reconceiving** [63] — Learning: updating which explanation of someone's behaviour is most
 plausible, from a fixed list. Reconceiving: changing the list itself. Restoring trust in someone you
 thought perfect, after a breach, needs reconceiving.

@@ -58,6 +58,6 @@ is all-perform. ✓L (Helper: `ring_const`.)
 other's faithfulness (2 Tim 2:13). THM3 shows what such an unconditional member does **structurally**
 in a ring of conditional ones. That is a fact about rings. It says nothing about the text.
 
-**65.OPEN1.** General networks: in a directed graph of conditional covenants, the consistent states
+**65.OPEN1.** *([REV] answered in 66.)* General networks: in a directed graph of conditional covenants, the consistent states
 are determined by the strongly connected components and the unconditional nodes. Prove the general
 statement, as 36.THM1 does for knowledge.
