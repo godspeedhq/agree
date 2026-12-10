@@ -122,6 +122,7 @@ The plain-language reading of each result is in the right-hand column.
 | `evident_of_le`, `no_evident_of_gt`, `no_interdependentP`, `interdependentP_of_le`, `no_interdependentP_general` | 49.THM1–2 | If messengers are lost with chance ε, "I'll go if I'm at least p sure you will" can form exactly when p ≤ (1−ε)/(2−ε), a little under one half. |
 | `path_glues`, `realised_of_ia`, `ia_of_realised` | 50.THM1–2 | With infinitely many groups in a chain, or games that never end, local agreement and independent choices still add up, using one choice after another (dependent choice). |
 | `thm8`, `models`, `m3`, `legitimacy_independent` | 06.THM8, 52.THM1–2, **replaces 06.CEX1–2** | Same values and same knowledge make rational parties act alike. Nothing else follows: rational parties with different values can still always act alike. |
+| `exec_not_origin`, `sole_executor_is_origin`, `all_combinations` (Source) | 53.THM1–2, **corrects 08.CEX1** | You can make sure of something without making the difference only if someone else also makes sure of it. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

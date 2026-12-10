@@ -97,6 +97,7 @@ refer back precisely.
 - [50 — Infinite chains: local agreement and plans still add up](50-infinite-chains.md)
 - [51 — Two decisions by the user](51-two-decisions.md)
 - [52 — The perfections of stage 06, built](52-perfections-built.md)
+- [53 — Carrying out, originating and authorising, built](53-source-built.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

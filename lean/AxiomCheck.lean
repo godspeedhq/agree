@@ -154,6 +154,9 @@ import Agree
 #print axioms Agree.Senses.readings_combinations
 #print axioms Agree.Senses.m3b_m5
 #print axioms Agree.Senses.readings_combinations_butFor
+#print axioms Agree.Source.exec_not_origin
+#print axioms Agree.Source.sole_executor_is_origin
+#print axioms Agree.Source.all_combinations
 #print axioms Agree.Moment.ia_iff
 #print axioms Agree.Moment.nc_iff_factors
 #print axioms Agree.Moment.butFor_defined

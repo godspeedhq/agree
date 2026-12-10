@@ -267,6 +267,8 @@ histories):
 
 > **[REV] 39.REV9.** The instrument row fails if "leads to" means "guarantees": a sole chooser who
 > executes is an origin. Execution without origin needs overdetermination (39 §6; cf. 37.THM1).
+> **[REV] 53.REV1.** Proved and built in Lean (`Source.lean`): execution without origin ⇒ another
+> agent also executes.
 
 **Classification of Src:** **C** (a composite of execution, origin and authorisation) and **D**:
 execution and origin derive from agency (choice partitions) plus possibility; authorisation derives
