@@ -173,6 +173,7 @@ matter of will or of knowledge (DW). None of these is a mathematical question.
 
 ## 6. Open questions
 
+- *(19.OPEN1 answered in part by 22.THM5; 19.THM4 refined by triggers in 22.REV1.)*
 - **19.OPEN1** (DW) in many-party settings: with overlapping groups, can divergent we-attitudes in
   one group be forced by the gluing failures of 17.CEX1? For example, can a participant in a frustrated
   triangle hold coherent we-attitudes in all three groups?

@@ -253,6 +253,11 @@ will); open (able to change and not bound against it). They are independent of o
 **Executive faithfulness** [21] — Acting within one's own will. It is not supplied by the structure: it
 is assumed, committed to, or left open, in which case acting against one's own will can be represented.
 
+**Interpretations I1–I6; triggers** [22] — The six consistent combinations of the JC, JO and DW
+choices. Each choice makes a difference only when its trigger is present. JC needs acts that are
+linked. JO needs a will made by group decision. DW needs participants able to hold different versions
+of the shared will.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
