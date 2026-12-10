@@ -99,6 +99,7 @@ refer back precisely.
 - [52 — The perfections of stage 06, built](52-perfections-built.md)
 - [53 — Carrying out, originating and authorising, built](53-source-built.md)
 - [54 — The levels of joint agreement, built; the rebuild completed](54-levels-built.md)
+- [55 — A leader inside a partial symmetry](55-leader-in-a-partial-symmetry.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

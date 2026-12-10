@@ -124,6 +124,7 @@ The plain-language reading of each result is in the right-hand column.
 | `thm8`, `models`, `m3`, `legitimacy_independent` | 06.THM8, 52.THM1–2, **replaces 06.CEX1–2** | Same values and same knowledge make rational parties act alike. Nothing else follows: rational parties with different values can still always act alike. |
 | `exec_not_origin`, `sole_executor_is_origin`, `all_combinations` (Source) | 53.THM1–2, **corrects 08.CEX1** | You can make sure of something without making the difference only if someone else also makes sure of it. |
 | `k2_k1`, `one_sided_regard`, `all_combinations` (Levels) | 11.THM1, 54.THM1–2, **replaces 11.CEX1** | Acting together includes agreeing on the outcome. Caring for each other must be mutual. Otherwise the levels of joint agreement are independent. |
+| `quota3_anonymous`, `quota3_gen`, `leader_in_singleton_orbit` | 55.THM1 | An even-handed vote (an option passes with three of five) can still have a leader: the one person with two followers. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

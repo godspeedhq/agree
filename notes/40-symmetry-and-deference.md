@@ -76,7 +76,7 @@ deference). Leadership is never produced by the agreement set alone. This extend
 
 ## 5. Open questions
 
-- **40.OPEN1** With partial symmetry (orbits of the symmetry group), total difference-makers come in
+- *(Answered yes in 55.THM1.)* **40.OPEN1** With partial symmetry (orbits of the symmetry group), total difference-makers come in
   whole orbits. Can a leader by deference exist inside an orbit of size one while other orbits have
   several members? (Expected yes. A sole leader is exactly a singleton orbit that makes a difference,
   with no other orbit doing so.)

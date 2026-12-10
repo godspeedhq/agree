@@ -79,6 +79,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
+| 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
 | 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K4b mutual, otherwise free | 11.DEF1 (levels as data) |
 | 53.THM1–2 ✓L | execution without origin is overdetermination | 08.DEF2, H13 (IA) |
 | 52.THM0–2 ✓L | 06.THM8; perfections and legitimacy tables built | 06.ASM1 (R) |
@@ -139,7 +140,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 187 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 190 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -164,7 +165,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
 | Freedoms | 21.THM1 in full (34.THM1) |
 | Outcome | 37.THM1–2 |
-| Deference | 39.THM1, 40.THM1, 40.COR1 |
+| Deference | 39.THM1, 40.THM1, 40.COR1, 55.THM1 |
 | Belief | 33.THM1 for monotone operators (35.THM0), 35.THM1–3, 39.THM5 |
 | Common | 33.THM1–5, boundary at n = 0; 36.THM1; 39.THM2, 39.COR1, 39.CEX1 |
 | Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1, 38.THM1 |
