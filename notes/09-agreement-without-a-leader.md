@@ -237,6 +237,8 @@ anonymity they give the same two different results. ∎
 So under any rule that treats the parties alike, a leader is impossible. Leadership is precisely a
 **failure of anonymity in difference-making**.
 
+*(Amended in 16.REV1: J3 → J3′ (cross-responsiveness), J5 split, J6 candidate added.)*
+
 **09.DEF6 (genuine joint agreement: candidate conditions).** Parties in N each contribute cᵢ by their
 own choice, jointly realising outcome x. They are in *genuine joint agreement* if:
 - **J1 Joint fit:** x ∈ A(P).

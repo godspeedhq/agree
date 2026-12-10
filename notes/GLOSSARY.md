@@ -200,6 +200,18 @@ contested.
 **Label-equivalent moments** [15] — Two different moments at which everyone's wills, knowledge,
 commitments and trust are the same.
 
+**Cross-responsiveness (J3′)** [16] — Each party's will makes a difference to some other party's act.
+*Example:* picnickers who all run for the same shelter lack it. Friends who pick a restaurant by talking
+have it.
+
+**Self-origination (J6)** [16] — A party's will is not secretly set by someone else, bypassing that
+party's own choices. It comes in three strengths (16.DEF2). The strongest also rules out a shared will
+unless "we chose" counts as "I chose".
+
+**Common knowledge** [05, 16] — Each knows, each knows the other knows, and so on without end. It is
+needed for guaranteed coordination when people must act at the same moment over an unreliable channel,
+but not for agreement as such.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
