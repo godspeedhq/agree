@@ -16,7 +16,7 @@ python -I scripts/axiom_report.py   # regenerates AxiomCheck.lean; reports axiom
 
 ## Status
 
-- Run `python -I scripts/axiom_report.py` after every change. It lists each theorem as *constructive* (no `Classical.choice` in the proof term) or *classical*. **Caveat:** "classical" means the proof term as written uses choice, often only because automation such as `simp` pulls it in. Whether the *result* needs choice is a separate question, recorded in the notes where it matters (e.g. `factorisation` genuinely needs it to pick preimages).
+- Run `python -I scripts/axiom_report.py` after every change. It matches results by qualified name, fails on any missing theorem, and scans the sources for `sorry`, `admit` and `axiom` (notes/32, 36). It lists each theorem as *constructive* (no `Classical.choice` in the proof term) or *classical*. **Caveat:** "classical" means the proof term as written uses choice, often only because automation such as `simp` pulls it in. Whether the *result* needs choice is a separate question, recorded in the notes where it matters (e.g. `factorisation` genuinely needs it to pick preimages).
 
 - No `sorry`, no `admit`, no `axiom` declarations.
 - Every theorem depends only on Lean's three standard axioms, as `AxiomCheck.lean` shows:
@@ -105,6 +105,7 @@ The plain-language reading of each result is in the right-hand column.
 | `interdependentB_common` | 35.THM1 | If each intends only when believing the others do, and believes its own willingness, then wherever all intend it is common belief. |
 | `interdependentB_not_coincide` | 35.THM2 | Under belief, one can intend while wrongly believing the other does. |
 | `interdependentB_needs_self_belief` | 35.THM3 | Without believing one's own willingness, even mutual belief can fail. |
+| `graph_edge_subset`, `graph_reach_subset`, `graph_strongly_connected_ck` | 36.THM1 | Parties need not each wait on everyone: if the chain of "I'll come if I know you're coming" links everyone to everyone, it is all-or-none and common knowledge. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation

@@ -101,6 +101,9 @@ where i is willing). The intentions Xᵢ are interdependent if, for every i,
 
 i intends exactly when willing and knowing that every other party intends.
 
+> **[REV] 36.REV2.** "Every other party" is the complete conditioning graph, a modelling choice. The
+> results hold for any strongly connected graph (36.THM1).
+
 **33.DEF3 (one-way conditioning).** X₁ = I₁, and X₂ = I₂ ∩ K₂X₁: the second conditions on the first,
 not conversely.
 
@@ -170,6 +173,9 @@ What can form them is a **public event**: something that is transparent the mome
 such as a declaration all parties witness together. This is Lewis's *basis* and Gilbert's *open*
 expression of readiness. THM4 says the equations cannot pick the solution themselves, so such an
 event is not decoration: it is **what selects** which public event the intentions occupy.
+
+> **[REV] 36.REV3.** ARG2 is [argued; imported theorem]: it combines a static result with Halpern &
+> Moses's run-based theorem, and the run-based model is not built here (36.OPEN2).
 
 **33.ARG3 (Velleman's worry, made exact).** THM4: "nobody intends" always solves the interdependence
 equations. The structure alone never forces intending; it forces only that intending, if it happens,

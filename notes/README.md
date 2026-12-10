@@ -80,6 +80,7 @@ refer back precisely.
 - [33 — Common knowledge: where it comes from](33-common-knowledge.md)
 - [34 — The five freedoms: independence shown in full](34-five-freedoms-independence.md)
 - [35 — Intentions conditioned on belief](35-belief-conditioned-intentions.md)
+- [36 — Fourth audit: stages 32–35](36-fourth-audit.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

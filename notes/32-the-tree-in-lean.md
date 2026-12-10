@@ -144,6 +144,9 @@ only if nature cooperates.
 
   They coincide exactly when nothing branches outside the agents' choices.
 
+> **[REV] 36.REV1.** The nature case is 30's row "alternative outcome without alternative action"; IA
+> at every node is alternative action (agentive, 23.DEF4).
+
 **Bearing on earlier stages.** 14.THM2 is used only in 15 (15.THM1's product assumption, and 15 §4's
 restatement of 02.THM2–3), and only in the direction now machine-checked. 14.CEX1 is not used by
 any later result (searched: notes 15–31). No later result changes.

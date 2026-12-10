@@ -24,7 +24,7 @@ for fn in sorted(os.listdir('Agree')):
         m = re.match(r'^end\s+(\S+)\s*$', line)
         if m and stack and stack[-1] == m.group(1):
             stack.pop(); continue
-        m = re.match(r'^(?:theorem|lemma)\s+([^\s({\[:]+)', line)
+        m = re.match(r'^(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|nonrec)\s+)*(?:theorem|lemma)\s+([^\s({\[:]+)', line)
         if m:
             names.append((fn, m.group(1), '.'.join(stack + [m.group(1)])))
 
@@ -50,6 +50,13 @@ for fn, n, q in names:
     kind = 'classical' if 'Classical.choice' in ax else 'constructive'
     print('%-16s %-44s %-12s %s' % (fn, n, kind, ', '.join(ax) or '(none)'))
 errors = [l for l in out.splitlines() if 'error' in l]
+# Stage 36: also scan the sources, so a `sorry` in a definition, or an added axiom, cannot pass.
+for fn in sorted(os.listdir('Agree')):
+    if fn.endswith('.lean'):
+        for k, line in enumerate(io.open(os.path.join('Agree', fn), encoding='utf-8').read().splitlines(), 1):
+            code = line.split('--')[0]
+            if re.search(r'\bsorry\b|\badmit\b', code) or re.match(r'^\s*axiom\s', code):
+                errors.append('%s:%d: forbidden token: %s' % (fn, k, line.strip()))
 for l in errors:
     print('LEAN:', l)
 print('\n%d theorems; %d with sorry, non-standard axioms or missing; %d Lean errors' % (len(names), bad, len(errors)))

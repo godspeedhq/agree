@@ -66,6 +66,9 @@ positive introspection].** Under self-belief:
 - Then Xᵢ ⊆ BᵢXⱼ for every j, including i. Belief distributes over intersections, so Xᵢ ⊆ Bᵢ(⋂ⱼ Xⱼ).
 - Hence ⋂ⱼ Xⱼ is contained in "everyone believes it", and THM0 applies. ∎ ✓L
 
+> **[REV] 36.REV5, 36.REV7.** The proof also uses closure of belief under intersection. And THM2's
+> model satisfies self-belief, so coincidence fails from non-factivity alone.
+
 **35.COR1.** Since ⋂ⱼ Xⱼ ⊆ CB(⋂ⱼ Xⱼ), monotonicity gives Xᵢ ⊆ Bᵢ CB(⋂ⱼ Xⱼ). Whoever intends believes
 that the joint intention is common belief, rightly or wrongly. *(Immediate from THM1 and `B_mono`;
 not separately stated in Lean.)*
@@ -111,6 +114,9 @@ expect (THM1 needs no communication at all). So the formation problem of 33.ARG2
 **reliability** problem: belief-conditioned joint intention can form without a public basis, but it
 may be mistaken. Whether this matches Monderer & Samet's common p-belief, and how Rubinstein's e-mail
 game behaves here, is 33.OPEN2. Not checked.
+
+> **[REV] 36.REV6.** "THM1 needs no communication at all" is withdrawn: the model has no time. THM1
+> shows that common belief follows from the attitudes alone, with no public event in the model.
 
 **35.PHIL1 (kept open).** Do the relationships that motivate the investigation run on knowledge or on
 belief? The mathematics says the choice matters in one precise place. With knowledge, joint intention

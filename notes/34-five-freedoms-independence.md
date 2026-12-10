@@ -79,7 +79,8 @@ The freedoms are read off as in 21.DEF1:
   *actual divergence*, which is not needed for the separations.
 - **WA**: some cell of i guarantees a different will of i, whatever the other does.
 - **WJ**: some successor has a different shared will, and no cell of i guarantees one.
-- **O**: WA, through a cell that i's commitments allow.
+- **O**: WA, through a cell that i's commitments allow. *(This reads 21's "contains" as
+  "guarantees"; recorded as a choice in 36.REV4.)*
 
 **34.THM1 (`all_combinations`) [model; machine-checked by exhaustive evaluation].** For every
 assignment of truth values (a, p, wa, wj, o) with o ⇒ wa, the model with parameters (a, p, wa, wj, o)

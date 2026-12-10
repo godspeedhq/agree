@@ -158,5 +158,48 @@ theorem oneway_without_mutual_knowledge :
     have := h 1 (by decide)
     exact absurd this.2.1 (by decide)
 
+/-! ### Conditioning graphs (stage 36) -/
+
+/-- 36.DEF1: interdependence along a graph. `G i j` says that `i` conditions on `j`: `i` intends
+exactly when disposed to and knowing that each `j` with `G i j` intends. `Interdependent` is the
+complete graph without loops; one-way conditioning (33.THM5) is a single edge. -/
+def InterdependentG (G : ι → ι → Prop) (π : ∀ i, Ω → C i) (I X : ι → Set Ω) : Prop :=
+  ∀ i, X i = I i ∩ {ω | ∀ j, G i j → Knows (π i) (X j) ω}
+
+theorem graph_edge_subset {G : ι → ι → Prop} {π : ∀ i, Ω → C i} {I X : ι → Set Ω}
+    (h : InterdependentG G π I X) {i j : ι} (hij : G i j) : X i ⊆ X j := by
+  intro ω hω
+  rw [h i] at hω
+  exact knows_true (hω.2 j hij)
+
+/-- 36.THM1(a): whoever intends, everyone it reaches by conditioning also intends. -/
+theorem graph_reach_subset {G : ι → ι → Prop} {π : ∀ i, Ω → C i} {I X : ι → Set Ω}
+    (h : InterdependentG G π I X) {i j : ι} (hr : Relation.ReflTransGen G i j) : X i ⊆ X j := by
+  induction hr with
+  | refl => exact subset_rfl
+  | tail _ hbc ih => exact ih.trans (graph_edge_subset h hbc)
+
+/-- 36.THM1(b): if every party can reach every other by conditioning (strongly connected) and every
+party conditions on someone, the intentions coincide, are common knowledge wherever they hold, and
+carry common knowledge of all dispositions. -/
+theorem graph_strongly_connected_ck {G : ι → ι → Prop} {π : ∀ i, Ω → C i} {I X : ι → Set Ω}
+    (h : InterdependentG G π I X) (hsc : ∀ i j, Relation.ReflTransGen G i j)
+    (hout : ∀ i, ∃ j, G i j) (i : ι) :
+    (∀ j, X j = X i) ∧ X i ⊆ CK π (X i) ∧ X i ⊆ CK π (⋂ k, I k) := by
+  have heq : ∀ j, X j = X i := fun j =>
+    Set.Subset.antisymm (graph_reach_subset h (hsc j i)) (graph_reach_subset h (hsc i j))
+  have htr : X i ⊆ E π (X i) := by
+    intro ω hω k
+    obtain ⟨j, hkj⟩ := hout k
+    have hωk : ω ∈ X k := (heq k).symm ▸ hω
+    rw [h k] at hωk
+    have := hωk.2 j hkj
+    rwa [heq j] at this
+  have hck := (transparent_iff_ck π (X i)).mp htr
+  refine ⟨heq, hck, hck.trans (ck_mono π fun ω hω => Set.mem_iInter.mpr fun k => ?_)⟩
+  have hωk : ω ∈ X k := (heq k).symm ▸ hω
+  rw [h k] at hωk
+  exact hωk.1
+
 end Common
 end Agree

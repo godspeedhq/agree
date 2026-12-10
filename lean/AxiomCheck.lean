@@ -28,6 +28,9 @@ import Agree
 #print axioms Agree.Common.interdependent_gives_ck
 #print axioms Agree.Common.interdependent_extremes
 #print axioms Agree.Common.oneway_without_mutual_knowledge
+#print axioms Agree.Common.graph_edge_subset
+#print axioms Agree.Common.graph_reach_subset
+#print axioms Agree.Common.graph_strongly_connected_ck
 #print axioms Agree.Freedoms.fOpen_willAlone
 #print axioms Agree.Freedoms.all_combinations
 #print axioms Agree.extends_of_consistent
