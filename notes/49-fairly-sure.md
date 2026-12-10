@@ -56,6 +56,16 @@ Xᵢ = Iᵢ ∩ {i p-believes Xⱼ}.
 - (b) `interdependentP_of_le`: if p ≤ crit, and both are disposed once the message arrived, then
   "intend iff it arrived" is a solution. ✓L
 
+**49.THM3 (`no_interdependentP_general`, 49.OPEN1) [model; machine-checked; added after the first
+commit].** Above the threshold, interdependent p-intentions formed only after the first message are
+empty for **both** parties, **whether or not they coincide**. *Proof:* take the least state n where
+anyone intends. One party's cell there is {n − 1, n}, and the other's is {n, n + 1} (`cells_split`).
+- The first party cannot intend at n: what it must p-believe misses n − 1.
+- Hence the second cannot either: what it must p-believe (the first party's intention) misses n.
+
+Above the threshold, no one p-believes an event that misses the lower state of a two-state cell
+(`not_pbel_of_low`). ∎ ✓L
+
 ## 2. Remarks
 
 **49.ARG1 (relation to 33, 35, 46).**
@@ -64,8 +74,8 @@ Xᵢ = Iᵢ ∩ {i p-believes Xⱼ}.
 
 So moving from knowledge to belief does not dissolve the problem. It converts it into a **price in
 confidence**. The price does not fall as the channel improves: as ε → 0, crit rises only to ½.
-Unlike knowledge, belief need not coincide across parties (35.THM2), which is why 49.THM2(a) assumes
-coinciding intentions. Without coincidence the question is open (49.OPEN1).
+Unlike knowledge, belief need not coincide across parties (35.THM2), so 49.THM2(a) assumed
+coinciding intentions. THM3 removes the assumption.
 
 **49.ARG2 (relation to the literature).** The threshold structure parallels Rubinstein's electronic
 mail game (16.ARG3, [REF✓]) and Monderer & Samet's common p-belief. The exact value here is for this
@@ -82,5 +92,5 @@ material.
 
 ## 4. Open questions
 
-- **49.OPEN1** Without the coincidence assumption: can interdependent p-intentions with Xₐ ≠ X_b form
+- *(Answered in THM3: no.)* **49.OPEN1** Without the coincidence assumption: can interdependent p-intentions with Xₐ ≠ X_b form
   above crit?

@@ -162,6 +162,81 @@ theorem interdependentP_of_le {p : ℝ} (hp : p ≤ crit ε) :
   simp only [Set.mem_inter_iff, Set.mem_ofPred_eq]
   exact ⟨fun hn => ⟨hn, evident_of_le hε0 hε1 hp n hn i⟩, fun h => h.1⟩
 
+omit hε0 hε1 in
+/-- For `n ≥ 1`, one party's cell is `{n - 1, n}` and the other's is `{n, n + 1}`. -/
+theorem cells_split (n : ℕ) (hn : 1 ≤ n) :
+    ∃ i, cell i n = {n - 1, n - 1 + 1} ∧ cell (!i) n = {n, n + 1} := by
+  rcases Nat.even_or_odd n with ⟨k, hk⟩ | ⟨k, hk⟩
+  · refine ⟨false, ?_, ?_⟩
+    · simp only [cell, lo]
+      rw [if_neg (by omega), if_neg (by omega)]
+      congr 2 <;> omega
+    · simp only [cell, lo, Bool.not_false]
+      rw [if_neg (by simp)]
+      congr 2 <;> omega
+  · refine ⟨true, ?_, ?_⟩
+    · simp only [cell, lo]
+      rw [if_neg (by simp)]
+      congr 2 <;> omega
+    · simp only [cell, lo, Bool.not_true]
+      rw [if_neg (by omega), if_neg (by omega)]
+      congr 2 <;> omega
+
+/-- Above the threshold, nobody p-believes an event that misses the lower state of a two-state
+cell. -/
+theorem not_pbel_of_low {p : ℝ} (hp : crit ε < p) {i : Bool} {n m : ℕ} {E : Set ℕ}
+    (hc : cell i n = {m, m + 1}) (hm : m ∉ E) : ¬ PBel ε p i E n := by
+  intro hb
+  unfold PBel at hb
+  rw [hc, mass_pair] at hb
+  unfold massIn at hb
+  rw [Finset.sum_pair (by omega), if_neg hm, zero_add] at hb
+  have hle : (if m + 1 ∈ E then w ε (m + 1) else 0) ≤ w ε (m + 1) := by
+    split_ifs
+    · exact le_rfl
+    · exact (w_pos hε0 hε1 _).le
+  have hpos : 0 < (1 - ε) ^ m * ε := mul_pos (pow_pos (by linarith) _) hε0
+  unfold w at hle hb
+  unfold crit at hp
+  rw [div_lt_iff₀ (by linarith)] at hp
+  rw [pow_succ] at hle hb
+  generalize (if m + 1 ∈ E then (1 - ε) ^ m * (1 - ε) * ε else 0) = t at hb hle
+  nlinarith
+
+/-- 49.THM3 (49.OPEN1): above the threshold, interdependent p-intentions formed only after the first
+message arrived are empty for both parties, whether or not they coincide. Take the least state where
+anyone intends; whichever party intends there p-believes the other's intention on a cell whose lower
+state is outside it. -/
+theorem no_interdependentP_general {p : ℝ} (hp : crit ε < p) (I X : Bool → Set ℕ)
+    (h : InterdependentP (ε := ε) p I X) (hX : ∀ i, X i ⊆ {n | 1 ≤ n}) : ∀ i, X i = ∅ := by
+  by_contra hne
+  push Not at hne
+  obtain ⟨i₀, hi₀⟩ := hne
+  obtain ⟨n₀, hn₀⟩ := hi₀
+  have hex : ∃ n, n ∈ X true ∨ n ∈ X false := ⟨n₀, by cases i₀ <;> simp_all⟩
+  let n := Nat.find hex
+  have hn : n ∈ X true ∨ n ∈ X false := Nat.find_spec hex
+  have hmin : ∀ m < n, m ∉ X true ∧ m ∉ X false := fun m hm =>
+    ⟨fun h' => Nat.find_min hex hm (Or.inl h'), fun h' => Nat.find_min hex hm (Or.inr h')⟩
+  have hn1 : 1 ≤ n := by
+    rcases hn with h' | h'
+    · exact hX true h'
+    · exact hX false h'
+  have hbel : ∀ k, n ∈ X k → PBel ε p k (X (!k)) n := fun k hk => by
+    rw [h k] at hk; exact hk.2
+  obtain ⟨i, hlo, hhi⟩ := cells_split n hn1
+  -- party i's cell is {n-1, n}; party !i's is {n, n+1}
+  have hlow : ∀ k, n - 1 ∉ X k := fun k => by
+    cases k
+    · exact (hmin (n - 1) (by omega)).2
+    · exact (hmin (n - 1) (by omega)).1
+  have hi_not : n ∉ X i := fun hk => not_pbel_of_low hε0 hε1 hp hlo (hlow _) (hbel i hk)
+  have hj_not : n ∉ X (!i) := fun hk => by
+    have hb := hbel (!i) hk
+    rw [Bool.not_not] at hb
+    exact not_pbel_of_low hε0 hε1 hp hhi hi_not hb
+  cases i <;> rcases hn with h' | h' <;> simp_all
+
 end
 
 end PBelief

@@ -107,6 +107,9 @@ import Agree
 #print axioms Agree.PBelief.no_evident_of_gt
 #print axioms Agree.PBelief.no_interdependentP
 #print axioms Agree.PBelief.interdependentP_of_le
+#print axioms Agree.PBelief.cells_split
+#print axioms Agree.PBelief.not_pbel_of_low
+#print axioms Agree.PBelief.no_interdependentP_general
 #print axioms Agree.padoa
 #print axioms Agree.not_definable_of_pair
 #print axioms Agree.threshold_upward
