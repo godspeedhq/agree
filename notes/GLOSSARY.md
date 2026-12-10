@@ -329,6 +329,10 @@ needs none.
 parties distinct on the matter. Agr_J: genuine joint agreement. Agr_that: a common accepted
 proposition. Agr_test: equal reports. GE and GK: collective existence and consistency (28).
 
+**Mistaken participation** [35] — A party intends as part of a joint intention, believing the others intend, when they do not. Possible under belief, impossible under knowledge (35.THM2).
+
+**Self-belief** [35] — Wherever a party is disposed to intend, it believes it is. Needed for interdependent belief-conditioned intentions to be commonly believed (35.THM1, THM3).
+
 **Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
 
 **Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.

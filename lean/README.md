@@ -101,6 +101,10 @@ The plain-language reading of each result is in the right-hand column.
 | `interdependent_extremes` | 33.THM4 | Those conditions are also met by nobody intending: they never force anyone to start. |
 | `oneway_without_mutual_knowledge` | 33.THM5 | If only one party waits on the other, both can intend while the first doesn't even know the second does. |
 | `fOpen_willAlone`, `all_combinations` | 21.THM1, 34.THM1 | The five freedoms can be present or absent in any combination, apart from the built-in link, for one agent at one moment on one matter. |
+| `cg_of_transparent` | 35.THM0 | 33.THM1 for any monotone operator: if it holds of an event whenever the event holds, every level holds. |
+| `interdependentB_common` | 35.THM1 | If each intends only when believing the others do, and believes its own willingness, then wherever all intend it is common belief. |
+| `interdependentB_not_coincide` | 35.THM2 | Under belief, one can intend while wrongly believing the other does. |
+| `interdependentB_needs_self_belief` | 35.THM3 | Without believing one's own willingness, even mutual belief can fail. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation

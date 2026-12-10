@@ -219,7 +219,7 @@ claimed.**
 
 ## 7. Open questions
 
-- **33.OPEN1** Conditioning on **belief** (or trust) instead of knowledge: do interdependent
+- *(Answered in 35.ARG1.)* **33.OPEN1** Conditioning on **belief** (or trust) instead of knowledge: do interdependent
   intentions still generate common belief, and do they still coincide?
 - **33.OPEN2** With probabilistic conditioning (Monderer & Samet's common p-belief), does THM4's
   multiplicity persist, and does the e-mail game (Rubinstein) select the empty solution?

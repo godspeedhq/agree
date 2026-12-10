@@ -1,4 +1,10 @@
 import Agree
+#print axioms Agree.Belief.cg_of_transparent
+#print axioms Agree.Belief.B_mono
+#print axioms Agree.Belief.B_B
+#print axioms Agree.Belief.interdependentB_common
+#print axioms Agree.Belief.interdependentB_not_coincide
+#print axioms Agree.Belief.interdependentB_needs_self_belief
 #print axioms Agree.agreementSet_no_parties
 #print axioms Agree.agreementSet_one_party
 #print axioms Agree.closed_intervals_meet

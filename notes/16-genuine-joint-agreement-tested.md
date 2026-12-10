@@ -225,7 +225,7 @@ either, characterises any relationship in the source material.
 
 ## 5. Open questions
 
-- **16.OPEN1** Are J1, J2, J3′, J4, J5 and J6 (some variant) sufficient? Next candidate counterexamples:
+- **16.OPEN1** *(Mistaken participation made precise in 35.ARG2.)* Are J1, J2, J3′, J4, J5 and J6 (some variant) sufficient? Next candidate counterexamples:
   deviant causal chains in J3′ (dependence via a wayward route), and agreement achieved by mistake about
   others' wills that happens to be corrected.
 - **16.OPEN2** Can "joint origination counted as one's own" (J6, third variant) be defined in the tree
