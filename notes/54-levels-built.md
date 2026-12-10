@@ -19,12 +19,15 @@ dispositions to help, regard for another and wills about a relationship are **da
 derived from anything else. So a machine check can only confirm what the definitions link, and that
 nothing else is linked. The links are:
 - acting together includes agreeing on the outcome (K2 ⇒ K1);
-- person-support must be **mutual**. "Helping a stranger" is one-sided, so it is not K4b.
+- acting together, and supporting each other's parts (K4a), both presuppose a joint activity that is
+  at least intended (11.THM1, second clause; added in 56).
 
-Every other combination occurs (96 in all).
+Person-support is defined as mutual ("each i"), so "helping a stranger" is not K4b. That is a
+reading of the definition, not a link. Every other combination occurs (128 in all, since 56).
 
-With this stage, **every independence table in the log has been built in Lean** (stages 43–54), as
-the user chose in 51. Some rows are realised only after repair; each repair is recorded.
+With this stage, the **independence tables** of the log have been rebuilt (stages 43–54), as the user
+chose in 51. **Two exceptions** remain argued rather than built (56.REV1): 06.CEX3 (covenant) and the
+non-central rows of 16.CEX4. Some rows are realised only after repair; each repair is recorded.
 
 ---
 
@@ -39,7 +42,8 @@ the user chose in 51. Some rows are realised only after repair; each repair is r
 
 **54.THM1 (`one_sided_regard`).** If one party gives no weight to the other's good, K4b fails. ✓L
 
-**54.THM2 (`all_combinations`) [model].** All 96 combinations respecting K2 ⇒ K1 occur. ✓L
+**54.THM2 (`all_combinations`) [model].** All combinations respecting K2 ⇒ K1, K2 ⇒ intended and
+K4a ⇒ intended occur: 128 (revised in 56; first stated as 96 without the K4a clause). ✓L
 
 **54.ARG1 (what the machine check adds).** Little beyond THM0–1. Once the levels are independent data,
 their independence is immediate. The substantive work is in the **rows**: does each described
@@ -87,7 +91,8 @@ extension, which stays deferred with forgiveness.
 
 | Table | Stage | Outcome |
 |---|---|---|
-| 06.CEX1–3 | 52, 54 | built; strengthened (rational agents) |
+| 06.CEX1–2 | 52 | built; strengthened (rational agents) |
+| 06.CEX3 | 54 | **argued, not built**; Rel₂ read as K3b is a stipulation (56.REV1) |
 | 08.CEX1 | 53 | corrected: execution without origin is overdetermination |
 | 08.CEX2 | 39 | withdrawn (G4 ⇒ G1); no model needed |
 | 09.CEX2 | 48 | corrected and built |

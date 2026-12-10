@@ -52,8 +52,11 @@ history starting at m that follows every agent's strategy at every step.
 - (a) `realised_of_ia`: IA at every moment ⇒ every profile is realised from every moment.
 - (b) `ia_of_realised`: every profile realised from m ⇒ IA at m (given non-empty cell sets). ✓L
 
-So 32's finite-tree characterisation (`viable_iff_allRealisable`, `allRobust_iff_iaAll`) carries over
-to infinite discrete histories, without nature.
+So the analogue of 32's finite-tree characterisation holds for infinite discrete histories: every
+profile realised from every moment ⇔ IA at every moment. *(56.REV1: viability and robust realisation
+are not defined in `Infinite.lean`, so 32's theorems do not literally carry over. Cells need not
+separate successors, so nature is **allowed**. IA everywhere also gives robust realisation along any
+successor consistent with the profile, argued.)*
 
 ## 2. Remarks
 
@@ -67,8 +70,12 @@ not on anything about agreement.
 - 14.OPEN1 is answered for **ω-histories** (each history is an endless sequence of steps).
 - It is not answered for histories with limit moments, where "the moment after all these steps"
   exists and could fail to be reached. That case is 32.OPEN3.
-- 38.OPEN1 (robust realisation with nature, as a greatest fixed point) is also left open. THM2 has
-  no nature.
+- 38.OPEN1 (robust realisation with nature): argued yes (56.REV1). Since IA holds at every moment,
+  every successor consistent with the profile leads to a moment where a consistent successor exists
+  again. Not machine-checked.
+- *Choice (56.REV1):* `realised_of_ia` picks a successor at every moment at once, which is full
+  choice in strength. "Dependent choice suffices" is argued, not shown. For countably branching
+  trees, countable choice suffices in 50.COR1, not full AC.
 
 ## 3. Revisions
 

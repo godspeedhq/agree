@@ -96,6 +96,8 @@ import Agree
 #print axioms Agree.testimony_needs_trust
 #print axioms Agree.unanimous_but_false
 #print axioms Agree.Levels.k2_k1
+#print axioms Agree.Levels.k4a_intended
+#print axioms Agree.Levels.k2_intended
 #print axioms Agree.Levels.one_sided_regard
 #print axioms Agree.Levels.all_combinations
 #print axioms Agree.Messenger.transparent_empty
@@ -163,6 +165,7 @@ import Agree
 #print axioms Agree.Source.exec_not_origin
 #print axioms Agree.Source.sole_executor_is_origin
 #print axioms Agree.Source.all_combinations
+#print axioms Agree.Source.three_agents
 #print axioms Agree.Moment.ia_iff
 #print axioms Agree.Moment.nc_iff_factors
 #print axioms Agree.Moment.butFor_defined

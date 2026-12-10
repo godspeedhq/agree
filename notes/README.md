@@ -100,6 +100,7 @@ refer back precisely.
 - [53 — Carrying out, originating and authorising, built](53-source-built.md)
 - [54 — The levels of joint agreement, built; the rebuild completed](54-levels-built.md)
 - [55 — A leader inside a partial symmetry](55-leader-in-a-partial-symmetry.md)
+- [56 — Sixth audit (stages 46, 48–54)](56-sixth-audit.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

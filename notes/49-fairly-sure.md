@@ -14,18 +14,29 @@ chance ε. Then:
   each is p-sure the other does;
 - if p is larger, no such intentions ever form, however many messages get through.
 
-The threshold is always a little under ½. For example, with ε = 10% it is 0.9/1.9 ≈ 0.47.
+The threshold is always below ½, and close to ½ only when the channel is good. With ε = 10% it is
+0.9/1.9 ≈ 0.47; with ε = 90% it is 0.1/1.1 ≈ 0.09. *(Corrected in 56.REV1: an earlier wording said
+"always a little under ½".)*
 
-*Why one half?* Whoever received the last message that arrived does not know whether their own reply
-arrived. Given that it was sent, it was lost with chance ε. And the earlier message did arrive, which
-makes "my message arrived and theirs was lost" and "my message was lost" nearly equally likely. So at
-the edge of the chain, one party is only about 50% sure. If the intention needs more confidence than
-that, the edge collapses, and with it, step by step, the whole chain.
+*Why below one half?* (Corrected in 56.REV1.) Look at the earliest point where the intentions would
+start, and at the party who **sent** the message that first got through there. That party cannot tell
+two situations apart:
+- "my message arrived, and the reply was lost";
+- "my message was lost".
+
+Each involves exactly one loss. The first also has one extra successful delivery, so it is less likely
+by the factor 1 − ε. So this party is at most (1 − ε)/(2 − ε) sure that the other has started. If the
+intention needs more confidence than that, it cannot start there. The argument then repeats one step
+up the chain.
 
 *What it means for agreement.* Agreement conditioned on certainty needs a public event (46). Agreement
-conditioned on **confidence** can form over an unreliable channel, but only if each party is content
-to proceed on less than even odds that the other will. Demanding confidence above one half brings back
-the impossibility.
+conditioned on **confidence** can form over an unreliable channel, but only if **at least one** party
+(the sender at the start of the chain) is content to proceed with confidence at most
+(1 − ε)/(2 − ε) that the other will. If both demand more, the impossibility returns. *(56.REV1: the
+other party can demand certainty within the solution.)*
+*Scope (56.REV1):* this is for intentions formed only **after the first message arrives**. If they may
+start as soon as the fact holds (46's condition), the threshold depends on the prior chance that the
+fact is false, and can be much higher.
 
 ---
 
@@ -81,7 +92,7 @@ coinciding intentions. THM3 removes the assumption.
 mail game (16.ARG3, [REF✓]) and Monderer & Samet's common p-belief. The exact value here is for this
 protocol and this prior. It is not taken from either source, and it is computed in the model.
 
-**49.ARG3 (caution).** "Willing to act on less than even odds" is a property of the parties'
+**49.ARG3 (caution).** "Willing to act on confidence below crit" is a property of the parties'
 dispositions, not of agreement. The mathematics says what threshold makes the intentions possible. It
 does not say what threshold is reasonable, and it says nothing about any relationship in the source
 material.

@@ -16,9 +16,9 @@ originating it. Stage 39 found the example faulty: if you are the only one choos
 makes sure of the outcome, then your choice also made the difference.
 
 **This stage builds the corrected picture and proves the diagnosis.** You can carry something out
-without originating it only if **someone else also makes sure of it**: the outcome is
-overdetermined. All eight combinations of the three notions occur, and the "carried out but not
-originated" combination always involves a second guarantor.
+without originating it only if **the others' actual choices also make sure of it**: the outcome is
+overdetermined. With two people, that means the other person alone makes sure of it. With more, it
+may take several of them together (56.CEX1). All eight combinations of the three notions occur.
 
 *Example:* two people each press a button, and the door opens if either button is pressed. Each made
 sure it opened (execution). Neither made the difference: had either not pressed, the other's press
@@ -35,10 +35,10 @@ would still have opened it. So neither is an origin.
   not.
 - **Authorisation:** a separate datum (will plus deference). It has no causal clause.
 
-**53.THM1 (`exec_not_origin`) [general].** If i executes φ but is not its origin, then j also executes
+**53.THM1 (`exec_not_origin`) [general for two agents; 56.CEX1 for three].** If i executes φ but is not its origin, then j also executes
 φ. *Execution without origin is overdetermination.* ✓L
 
-**53.COR1 (`sole_executor_is_origin`) [general].** If j has only one available cell, an executor is
+**53.COR1 (`sole_executor_is_origin`) [general for two agents].** If j has only one available cell, an executor is
 an origin. This proves the stage 39 finding (39.REV9) about 08.CEX1's instrument row. ✓L
 
 **53.THM2 (`all_combinations`) [model].** All 8 combinations of execution, origin and authorisation

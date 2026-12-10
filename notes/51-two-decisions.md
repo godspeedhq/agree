@@ -20,8 +20,8 @@ stated only in words (notes 06, 08, 11).
 
 ## 1. Definitions adopted
 
-**51.DEF1 (23.DEF2 refined).** On a matter M:
-- **unity**: distinct on M and forming a whole on M (23.DEF2, unchanged);
+**51.DEF1 (23.DEF5 refined; cited as 23.DEF2 before 56).** On a matter M:
+- **unity**: distinct on M and forming a whole on M (23.DEF5, unchanged);
 - **aligned unity**: unity, and the parties' wills on M are aligned (A_M ≠ ∅, will level, 39.DEF2).
 
 23.THM2 (unity and agreement are independent) is about **unity**. By definition, aligned unity implies

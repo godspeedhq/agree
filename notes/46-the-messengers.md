@@ -57,8 +57,7 @@ Some 0 is indistinguishable for Ben from *none*. Induction then reaches *none*. 
   attack when p is false, never attack at all. ✓L
 
 **46.THM2 (`two_levels`).** At some 2, both know that both know p. Each finite level of mutual
-knowledge is reachable with enough messages. Only the level 1 instance is machine-checked; the
-general n is the evident pattern, not proved. ✓L (instance)
+knowledge is reachable with enough messages. The general n is THM3 (`eit_exact`). ✓L
 
 **46.THM3 (`E_atLeast`, `eit_exact`) [model; machine-checked; added after the first commit].**
 Level k of mutual knowledge of p ("everyone knows that everyone knows … p", k + 1 times) holds

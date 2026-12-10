@@ -15,7 +15,8 @@ in Lean.
 
 The result is slightly **stronger** than 06 claimed. Every combination not excluded by 06.THM8
 occurs **with both parties rational**. In particular, two rational parties with genuinely different
-values can always act alike, since the same act can be best for different reasons. Stage 06's
+values can act alike in every scenario (some such pairs exist; 56.REV1), since the same act can be
+best for different reasons. Stage 06's
 version of that row used deference, which is not rational choice in this sense.
 
 The stage also completes 06's table of three kinds of legitimacy:

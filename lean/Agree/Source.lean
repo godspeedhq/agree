@@ -34,8 +34,8 @@ instance : Decidable (ExecJ M) := by unfold ExecJ; infer_instance
 instance : Decidable (OriginI M) := by unfold OriginI; infer_instance
 instance : Decidable (AuthI M) := by unfold AuthI; infer_instance
 
-/-- 53.THM1: execution without origin is overdetermination. If `i` executes φ but is not its origin,
-then `j` executes φ too. -/
+/-- 53.THM1 (two agents): execution without origin is overdetermination. If `i` executes φ but is
+not its origin, then `j` executes φ too. For three or more agents see `three_agents`. -/
 theorem exec_not_origin (haj : M.avJ M.aj = true) (he : ExecI M) (hno : ¬ OriginI M) : ExecJ M := by
   refine ⟨fun c hc => ?_, he.2⟩
   by_contra hf
@@ -56,7 +56,7 @@ overdetermination (φ = "someone chooses yes", both choose yes). -/
 def model (e r a : Bool) : Moment where
   avI _ := true
   avJ _ := true
-  o c d := if e && r then c else if e then c || d else if r then c && d else false
+  o c d := if e && r then c else if e then c || d else if r then c && d else d
   ai := true
   aj := true
   auth := a
@@ -68,6 +68,17 @@ theorem all_combinations :
     ∀ e r a : Bool,
       (ExecI (model e r a) ↔ e = true) ∧ (OriginI (model e r a) ↔ r = true) ∧
       (AuthI (model e r a) ↔ a = true) := by
+  decide
+
+/-- 56.CEX1 (three agents): φ = "i, or both j and k", everyone choosing yes. `i` executes φ (its yes
+guarantees φ, which is not settled) and is not its origin (with the others' actual choices, φ holds
+whatever `i` does), yet neither `j` nor `k` alone guarantees φ. With more than two agents,
+execution without origin needs the others **together** to guarantee φ, not any single one. -/
+theorem three_agents :
+    let φ : Bool → Bool → Bool → Bool := fun i j k => i || (j && k)
+    (∀ j k, φ true j k = true) ∧ ¬ (∀ i j k, φ i j k = true) ∧
+    (∀ i, φ i true true = true) ∧
+    ¬ (∀ i k, φ i true k = true) ∧ ¬ (∀ i j, φ i j true = true) := by
   decide
 
 end Source

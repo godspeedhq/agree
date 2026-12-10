@@ -81,7 +81,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
 | 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
 | 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K4b mutual, otherwise free | 11.DEF1 (levels as data) |
-| 53.THM1–2 ✓L | execution without origin is overdetermination | 08.DEF2, H13 (IA) |
+| 53.THM1–2 ✓L | execution without origin is overdetermination (two agents; jointly for more, 56.CEX1) | 08.DEF2, H13 (IA) |
 | 52.THM0–2 ✓L | 06.THM8; perfections and legitimacy tables built | 06.ASM1 (R) |
 | 50.THM1–2 ✓L | infinite path gluing; IA ⇔ realisation on ω-histories | dependent choice |
 | 49.THM1–2 ✓L | p-conditioned intentions over a lossy channel: possible iff p ≤ (1−ε)/(2−ε) | 33.DEF2, p-belief |
@@ -140,7 +140,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 190 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 193 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -158,8 +158,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | PBelief | 49.THM1–3 |
 | Infinite | 50.THM1–2 |
 | Perfections | 06.THM8, 52.THM1–2 |
-| Source | 53.THM1–2 |
-| Levels | 11.THM1, 54.THM1–2 |
+| Source | 53.THM1–2 (two agents), 56.CEX1 |
+| Levels | 11.THM1 (both clauses), 54.THM1–2 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
