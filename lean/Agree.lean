@@ -16,3 +16,4 @@ import Agree.Deference
 import Agree.Cyclic
 import Agree.Witness
 import Agree.Senses
+import Agree.Messenger

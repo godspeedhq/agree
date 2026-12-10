@@ -87,6 +87,11 @@ import Agree
 #print axioms Agree.redundant_report
 #print axioms Agree.testimony_needs_trust
 #print axioms Agree.unanimous_but_false
+#print axioms Agree.Messenger.transparent_empty
+#print axioms Agree.Messenger.no_ck
+#print axioms Agree.Messenger.no_interdependent
+#print axioms Agree.Messenger.no_attack
+#print axioms Agree.Messenger.two_levels
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations
