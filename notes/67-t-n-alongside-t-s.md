@@ -189,7 +189,7 @@ differ on whether violation is inevitable, and on whether j was entitled.
 
 ## 5. Open
 
-- **67.OPEN1 (reductive T_N).** Which fixed rules from existing structure (wills, evaluations,
+- **67.OPEN1 (reductive T_N).** *([REV] answered for the anchoring role in 75: a determinate rule is never neutral.)* Which fixed rules from existing structure (wills, evaluations,
   capabilities) yield independent obligations with reasonable properties? Is there an impossibility,
   in the style of 10.THM8, for rules that are neutral, anonymous and always determinate?
 - **67.OPEN2 (entitlement without promise).** Under T_N, what structure gives j an entitlement

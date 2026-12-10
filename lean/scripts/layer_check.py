@@ -12,7 +12,7 @@ LAYERS = {
     1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries",
                     "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains"]),
     2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies",
-                              "Restraint", "Persons", "Indwelling"]),
+                              "Restraint", "Persons", "Indwelling", "ReductiveTN"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
                               "Source", "Witness", "Freedoms", "Unformed"]),
     4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges"]),

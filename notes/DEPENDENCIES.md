@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 75.THM1–4 ✓L | a determinate standard computed from wills or evaluations is never neutral; a neutral set-valued one is trivial at indifference; so an anchoring reductive T_N builds in an outcome-preference | 17.THM1, 26.THM2, 67.THM6, 08.THM1 |
 | 73.THM1–7 ✓L | mutual information-containment = equal partitions; mutual will-containment = one will; mutual provenance symmetric, irreflexive, discerning; reflexive relations never discern; regard for a will is a counterfactual rule; a live ground needs a contingent act; learning vs exercising not separable by behaviour | 59, 69, 10.THM7, 25 |
 | 72.THM1–3 ✓L | joint satisfiability of obligations = agreement of the same sets; self-regarding never conflict collectively; relational can (triangle) | 09, 28, 41, 61, 67 |
 | 71.THM1–6 ✓L | maximal chains; every profile realised ⇔ IA everywhere ∧ no busy chooser (under NC, global NoNature); 62.THM3 strengthened via Zorn | 62, 14.DEF1–5 |
@@ -153,7 +154,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 408 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 413 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -181,6 +182,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Chains | 71.THM1–6 (62.LEM1, THM3, THM4, CEX1 now ✓L) |
 | ObligationFamilies | 72.THM1–3 |
 | Indwelling | 73.THM1–7, 73.CEX1–6 |
+| ReductiveTN | 75.THM1–4, 75.COR1 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

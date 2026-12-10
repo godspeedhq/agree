@@ -39,7 +39,7 @@ Holy Spirit. The mathematics must stand on its own:
 
 ## Status
 
-The research log has reached stage 74. For an overview, start with the [synthesis](notes/57-synthesis.md).
+The research log has reached stage 75. For an overview, start with the [synthesis](notes/57-synthesis.md).
 - Stage 08 audited the foundations.
 - Stages 09–17 rebuilt agreement as a joint relation among any number of parties, in a tree of
   possible histories, with leadership and authority as derived special cases. They also examined what

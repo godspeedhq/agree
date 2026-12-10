@@ -309,6 +309,11 @@ import Agree
 #print axioms Agree.no_neutral_resolute
 #print axioms Agree.no_anonymous_neutral_on_disagreement
 #print axioms Agree.neutral_of_subsingleton
+#print axioms Agree.ReductiveTN.determinate_standard_not_neutral
+#print axioms Agree.ReductiveTN.neutral_standard_trivial
+#print axioms Agree.ReductiveTN.neutral_standard_no_forcing
+#print axioms Agree.ReductiveTN.determinate_eval_not_neutral
+#print axioms Agree.ReductiveTN.standard_forces
 #print axioms Agree.Reputation.window_gain
 #print axioms Agree.Reputation.lost_mono
 #print axioms Agree.Reputation.geo
