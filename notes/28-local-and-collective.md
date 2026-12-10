@@ -238,8 +238,16 @@ order is not the only option.
 ## 8. Open questions
 
 - **28.CONJ1** For every cyclic (non-α-acyclic) H, there is a locally consistent (LK) family over H with
-  ⋂ W_S = ∅. *Status: conjecture.* True for the triangle. Its plausibility rests on reductions of a
-  cyclic H to a cycle, which is not checked.
+  ⋂ W_S = ∅. *Status: conjecture.*
+  - **Proved for graph cycles of every length k ≥ 3 (28.THM2′, informal proof):** binary choices;
+    "equal" on k − 1 edges and "differ" on one. Each relation allows every value for each single
+    party, so LK holds. Going round the cycle, the values would have to change parity an odd number of
+    times and still return to the start, which is impossible, so ⋂ = ∅. The triangle is the case
+    k = 3, and is machine-checked.
+  - **A failed attempt, recorded:** the same parity trick does not work for the hypergraph of all
+    three-element subsets of four parties, which is cyclic because it is not conformal. Each party
+    lies in three relations, an odd number, so summing the parity constraints yields no
+    contradiction. A different construction, perhaps over a larger outcome set, would be needed.
 - **28.OPEN1** Formalise COR1 (join trees) in Lean. Mathlib has no hypergraph acyclicity; a
   definition would be needed and documented.
 - **28.OPEN2** With infinitely many groups (24.REV1 again), does LK over an acyclic pattern still
