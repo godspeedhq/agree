@@ -86,6 +86,7 @@ refer back precisely.
 - [39 — Sweep of models described only in words](39-sweep-of-word-models.md)
 - [40 — Symmetry rules out leadership by deference too](40-symmetry-and-deference.md)
 - [41 — Every cyclic pattern can be locally consistent with no joint outcome](41-cyclic-patterns.md)
+- [42 — Yes-or-no wills suffice](42-yes-or-no-suffices.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

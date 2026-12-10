@@ -127,6 +127,8 @@ All wills are finite and non-empty, as BFMY assume. ∎
 This is the n-party version of 00.CEX1 (pairwise ≠ collective), now exact. **Collective agreement is
 a property of the whole pattern; no local test can certify it unless the pattern is a tree.**
 
+*(**[REV] 42.REV1.** Binary wills always suffice, using the non-linear will "exactly one of us".)*
+
 **41.ARG2 (the modulus).** The clique gadget needs values modulo k − 1. With two values (yes or no),
 the case k − 1 even (for example k = 3) works by parity. Case k = 4 does not, which is where 28's
 attempt failed. Whether **binary** wills always suffice for every cyclic pattern is a separate
@@ -150,7 +152,7 @@ become possible.
 
 ## 7. Open questions
 
-- **41.OPEN1** For which cyclic H do **binary** wills suffice? (Cycles: always. Clique gaps of odd
+- *(Answered in 42: always.)* **41.OPEN1** For which cyclic H do **binary** wills suffice? (Cycles: always. Clique gaps of odd
   size: yes, by parity. K₄⁽³⁾ with binary values: unknown.)
 - **41.OPEN2** Formalise the embedding (hypergraphs, primal graph, conformal, chordal) and BFMY's
   equivalence in Lean (28.OPEN1).

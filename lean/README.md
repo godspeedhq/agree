@@ -112,6 +112,7 @@ The plain-language reading of each result is in the right-hand column.
 | `coarsest_knowledge_common`, `equal_information_common`, `nonnested_no_ck` | 39.THM2, **corrects 16.CEX4** | If someone knows no more than anyone else, whatever they know is common knowledge. Lacking common knowledge needs each to know something the other doesn't. |
 | `total_differenceMaker_symm`, `no_total_leader_of_symmetric` | 40.THM1 | Under an even-handed rule, leadership by deference needs a lopsided pattern of who follows whom. |
 | `clique_locally_consistent`, `clique_no_joint`, `k43_no_joint`, `cycle_locally_consistent`, `cycle_no_joint` | 41.THM1–2 | Whenever the overlap of groups is not tree-like, there are wills that agree group by group and admit no outcome at all. The four-person case needs three values, not two. |
+| `oneWill_proj`, `oneWill_locally_consistent`, `oneWill_no_joint`, `k43_binary_no_joint` | 42.THM1 | Yes-or-no is enough: if each group of all-but-one wills "exactly one of us says yes", any two groups agree on their shared members, but no outcome satisfies them all. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

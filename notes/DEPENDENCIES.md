@@ -79,6 +79,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
+| 42.THM1 ✓L | binary clique gadget: "exactly one of us" | P4ˢ |
 | 40.THM1 ✓L | anonymous rule + symmetric dependence ⇒ no leader by deference | P4a, rules |
 | 39.THM1 ✓L | deference: direct vs total difference-making | P4a, rules |
 | 39.THM2 ✓L | coarsest information: what it knows is common knowledge | P3 |
@@ -127,7 +128,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 134 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 140 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -138,7 +139,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Roles | 26.THM2(b), 26.THM4, 26.THM5 |
 | Knowledge | factivity, 27.THM1 (with the boundary), 27.THM2, 27.THM3–7 |
 | Gluing | 28.THM1–5, 11.COR1 |
-| Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1) |
+| Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
 | Freedoms | 21.THM1 in full (34.THM1) |

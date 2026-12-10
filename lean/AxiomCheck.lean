@@ -43,7 +43,13 @@ import Agree
 #print axioms Agree.Cyclic.stepWill_proj_univ_succ
 #print axioms Agree.Cyclic.stepWill_proj_univ_self
 #print axioms Agree.Cyclic.cycle_locally_consistent
+#print axioms Agree.Cyclic.yes_congr
+#print axioms Agree.Cyclic.yes_insert
+#print axioms Agree.Cyclic.oneWill_proj
+#print axioms Agree.Cyclic.oneWill_locally_consistent
+#print axioms Agree.Cyclic.oneWill_no_joint
 #print axioms Agree.Cyclic.k43_no_joint
+#print axioms Agree.Cyclic.k43_binary_no_joint
 #print axioms Agree.Deference.deferrer_is_differenceMaker
 #print axioms Agree.Deference.nobody_on_deference_domain
 #print axioms Agree.Deference.leader_by_total_effect

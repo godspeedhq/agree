@@ -191,12 +191,152 @@ theorem cycle_locally_consistent (hk3 : 3 ≤ k) (d : ZMod k → G) {i j : ZMod 
 
 end Cycle
 
+/-! ### (A′) A binary clique gadget (stage 42): "exactly one of us says yes" -/
+
+section Binary
+
+variable {N : Type*} [DecidableEq N]
+
+/-- The number of parties in `S` saying yes. -/
+def yes (S : Finset N) (t : N → Bool) : ℕ := (S.filter (fun u => t u = true)).card
+
+/-- The will of `C \ {v}`: exactly one of us says yes. -/
+def oneWill (C : Finset N) (v : N) : Set (N → Bool) := {t | yes (C.erase v) t = 1}
+
+omit [DecidableEq N] in
+theorem yes_congr {S : Finset N} {t u : N → Bool} (h : ∀ w ∈ S, t w = u w) : yes S t = yes S u := by
+  unfold yes
+  congr 1
+  exact Finset.filter_congr fun w hw => by rw [h w hw]
+
+theorem yes_insert {S : Finset N} {a : N} (ha : a ∉ S) (t : N → Bool) :
+    yes (insert a S) t = yes S t + (if t a = true then 1 else 0) := by
+  unfold yes
+  rw [Finset.filter_insert]
+  split_ifs with h
+  · rw [Finset.card_insert_of_notMem (fun hm => ha (Finset.mem_filter.mp hm).1)]
+  · simp
+
+/-- 42.THM1(a): the projection of "exactly one of `C \ {v}`" onto a set `S` missing a member `u` of
+`C \ {v}` is "at most one yes among `(C \ {v}) ∩ S`"; in particular it depends only on that count. -/
+theorem oneWill_proj (C : Finset N) (v : N) {S : Set N} {u : N} (hu : u ∈ C.erase v) (huS : u ∉ S)
+    [DecidablePred (· ∈ S)] (t : N → Bool) :
+    t ∈ proj S (oneWill C v) ↔ yes ((C.erase v).filter (· ∈ S)) t ≤ 1 := by
+  classical
+  set D := C.erase v
+  set A := D.filter (· ∈ S)
+  set B := D.filter (· ∉ S)
+  have hD : D = A ∪ B := (Finset.filter_union_filter_not_eq (· ∈ S) D).symm
+  have hAB : Disjoint A B := Finset.disjoint_filter.mpr fun _ _ h1 h2 => h2 h1
+  have hyes : ∀ t', yes D t' = yes A t' + yes B t' := fun t' => by
+    unfold yes; rw [hD, Finset.filter_union, Finset.card_union_of_disjoint]
+    exact Finset.disjoint_filter_filter hAB
+  have huB : u ∈ B := Finset.mem_filter.mpr ⟨hu, huS⟩
+  constructor
+  · rintro ⟨w, hw, hag⟩
+    have h1 : yes A t = yes A w := yes_congr fun x hx => hag x (Finset.mem_filter.mp hx).2
+    have hw' : yes D w = 1 := hw
+    have := hyes w
+    omega
+  · intro h
+    -- set everyone outside S to "no", except `u`, who says yes iff nobody in A does
+    let w : N → Bool := fun x => if x ∈ S then t x else (x = u && decide (yes A t = 0))
+    refine ⟨w, ?_, fun x hx => by simp [w, hx]⟩
+    have hA : yes A w = yes A t := yes_congr fun x hx => by simp [w, (Finset.mem_filter.mp hx).2]
+    have hB : yes B w = if yes A t = 0 then 1 else 0 := by
+      have hBe : B = insert u (B.erase u) := (Finset.insert_erase huB).symm
+      rw [hBe, yes_insert (Finset.notMem_erase u B)]
+      have h0 : yes (B.erase u) w = 0 := by
+        unfold yes
+        rw [Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+        intro x hx
+        have hxS : x ∉ S := (Finset.mem_filter.mp (Finset.mem_of_mem_erase hx)).2
+        have hxu : x ≠ u := Finset.ne_of_mem_erase hx
+        simp [w, hxS, hxu]
+      have hwu : w u = decide (yes A t = 0) := by simp [w, huS]
+      rw [h0, hwu]
+      by_cases hz : yes A t = 0 <;> simp [hz]
+    simp only [oneWill, Set.mem_ofPred_eq]
+    rw [hyes, hA, hB]
+    split_ifs <;> omega
+
+/-- 42.THM1(a′): the binary clique gadget is locally consistent: two group wills project onto their
+common parties as the same set ("at most one yes among `C \ {v, w}`"). -/
+theorem oneWill_locally_consistent (C : Finset N) {v w : N} (hv : v ∈ C) (hw : w ∈ C)
+    (hvw : v ≠ w) :
+    proj ((↑(C.erase v) : Set N) ∩ ↑(C.erase w)) (oneWill C v) =
+      proj ((↑(C.erase v) : Set N) ∩ ↑(C.erase w)) (oneWill C w) := by
+  classical
+  ext t
+  rw [oneWill_proj C v (u := w) (Finset.mem_erase.mpr ⟨hvw.symm, hw⟩) (fun h => by simp at h),
+    oneWill_proj C w (u := v) (Finset.mem_erase.mpr ⟨hvw, hv⟩) (fun h => by simp at h)]
+  have : (C.erase v).filter (· ∈ (↑(C.erase v) : Set N) ∩ ↑(C.erase w)) =
+      (C.erase w).filter (· ∈ (↑(C.erase v) : Set N) ∩ ↑(C.erase w)) := by
+    ext x
+    simp only [Finset.mem_filter, Set.mem_inter_iff, Finset.mem_coe]
+    tauto
+  rw [this]
+
+/-- 42.THM1(b): with at least three parties, no joint outcome gives exactly one yes in every group of
+all-but-one. -/
+theorem oneWill_no_joint (C : Finset N) (hC : 3 ≤ C.card) :
+    ¬ ∃ t : N → Bool, ∀ v ∈ C, t ∈ oneWill C v := by
+  rintro ⟨t, ht⟩
+  by_cases h0 : ∃ a ∈ C, t a = true
+  · obtain ⟨a, ha, hta⟩ := h0
+    -- the group without `a` has exactly one yes, `b`; then the group without some third party `c`
+    -- contains both `a` and `b`
+    have h1 := ht a ha
+    simp only [oneWill, Set.mem_ofPred_eq, yes, Finset.card_eq_one] at h1
+    obtain ⟨b, hb⟩ := h1
+    have hbm : b ∈ (C.erase a).filter (fun u => t u = true) := hb ▸ Finset.mem_singleton_self b
+    obtain ⟨hbC, htb⟩ := Finset.mem_filter.mp hbm
+    have hba : b ≠ a := Finset.ne_of_mem_erase hbC
+    have hbC' : b ∈ C := Finset.mem_of_mem_erase hbC
+    obtain ⟨c, hcC, hca, hcb⟩ : ∃ c ∈ C, c ≠ a ∧ c ≠ b := by
+      by_contra hn
+      push Not at hn
+      have : C ⊆ {a, b} := fun x hx => by
+        by_cases hxa : x = a
+        · simp [hxa]
+        · simp [hn x hx hxa]
+      have := Finset.card_le_card this
+      have := Finset.card_le_two (a := a) (b := b)
+      omega
+    have h2 := ht c hcC
+    simp only [oneWill, Set.mem_ofPred_eq, yes] at h2
+    have hsub : ({a, b} : Finset N) ⊆ (C.erase c).filter (fun u => t u = true) := by
+      intro x hx
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+      rcases hx with rfl | rfl
+      · exact Finset.mem_filter.mpr ⟨Finset.mem_erase.mpr ⟨hca.symm, ha⟩, hta⟩
+      · exact Finset.mem_filter.mpr ⟨Finset.mem_erase.mpr ⟨hcb.symm, hbC'⟩, htb⟩
+    have := Finset.card_le_card hsub
+    rw [Finset.card_pair hba.symm] at this
+    omega
+  · push Not at h0
+    obtain ⟨v, hv⟩ : C.Nonempty := Finset.card_pos.mp (by omega)
+    have h1 := ht v hv
+    simp only [oneWill, Set.mem_ofPred_eq, yes] at h1
+    have : (C.erase v).filter (fun u => t u = true) = ∅ :=
+      Finset.filter_eq_empty_iff.mpr fun x hx => by simp [h0 x (Finset.mem_of_mem_erase hx)]
+    rw [this] at h1
+    simp at h1
+
+end Binary
+
 /-- 41.COR1: the case where 28's parity attempt failed. Four parties, the four groups of three, values
 mod 3, targets `(1, 0, 0, 0)`: locally consistent, no joint outcome. -/
 theorem k43_no_joint :
     ¬ ∃ t : Fin 4 → ZMod 3, ∀ v ∈ (Finset.univ : Finset (Fin 4)),
       t ∈ sumWill (m := 3) Finset.univ (fun v => if v = 0 then 1 else 0) v := by
   exact clique_no_joint (N := Fin 4) Finset.univ (fun v => if v = 0 then 1 else 0) (by decide)
+
+/-- 42.COR1: the four-party case with two values: each group of three wills "exactly one of us says
+yes". Locally consistent, no joint outcome. -/
+theorem k43_binary_no_joint :
+    ¬ ∃ t : Fin 4 → Bool, ∀ v ∈ (Finset.univ : Finset (Fin 4)), t ∈ oneWill Finset.univ v :=
+  oneWill_no_joint _ (by decide)
 
 end Cyclic
 end Agree
