@@ -67,6 +67,7 @@ refer back precisely.
 - [20 — Will and evaluation: is one enough?](20-will-and-evaluation.md)
 - [21 — Kinds of freedom, and the possibility of disagreement](21-kinds-of-freedom.md)
 - [22 — "One will": the three choices, each followed independently](22-one-will-three-choices.md)
+- [23 — Agreement, unity, identity, coexistence](23-agreement-unity-identity-coexistence.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

@@ -258,6 +258,19 @@ choices. Each choice makes a difference only when its trigger is present. JC nee
 linked. JO needs a will made by group decision. DW needs participants able to hold different versions
 of the shared will.
 
+**Identity, coexistence, agreement, unity (on a matter)** [23] — Identity: no relevant distinction.
+Coexistence: distinct, in a common world. Agreement: distinct, and accepting something in common.
+Unity: distinct, and each carrying one coherent whole. These overlap. Unity and agreement are
+independent: a perfect enemy forms a whole without agreement.
+
+**Four senses of "could disagree"** [23] — Logical: their natures allow it. Practical: some possible
+future reaches it. Epistemic: someone cannot rule it out. Agentive: someone could choose an act that
+brings it about. Agentive implies practical, which implies logical. Epistemic is separate.
+
+**Grounds of necessary agreement** [23] — Common content (both necessarily accept something);
+non-interference (they choose separate things); linked options (one's choice removes the other's
+option to clash).
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

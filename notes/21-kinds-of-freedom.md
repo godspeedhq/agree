@@ -133,6 +133,7 @@ These come apart, and a relationship may have some without others.
 
 ## 5. Open questions
 
+- *(21.OPEN1 addressed by properties rather than words in 23.REV1.)*
 - **21.OPEN1** Which subsets of contingency dimensions make "agreement" the right word, and which make
   "unity", "identity" or "coexistence" better (02.OPEN1, continued)? This is partly a question about
   words, and should be decided only with the user.
