@@ -25,6 +25,7 @@ import Agree
 #print axioms Agree.Commitment.endures_without_anchor
 #print axioms Agree.Commitment.realises_iff_faithful
 #print axioms Agree.Commitment.keepable_iff_allRealisable
+#print axioms Agree.Commitment.robustlyKeepable_iff_iaAll
 #print axioms Agree.Commitment.conflict_through_world
 #print axioms Agree.Common.K_subset
 #print axioms Agree.Common.K_mono

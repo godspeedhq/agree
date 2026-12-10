@@ -194,6 +194,25 @@ theorem keepable_iff_allRealisable (t : DTree N) :
     obtain ⟨h, hh⟩ := hall (fun i => (hK i).some)
     exact ⟨h, fun i => ⟨_, (hK i).some_mem, (realises_iff_faithful t _ h).1 hh i⟩⟩
 
+
+/-- Commitments can be kept together **whatever nature does**: some profile drawn from them is
+robustly realised (38.DEF1). -/
+def RobustlyKeepable (t : DTree N) (K : ∀ i, Set (Strat i t)) : Prop :=
+  ∃ σ : ∀ i, Strat i t, (∀ i, σ i ∈ K i) ∧ RobustReal t σ
+
+/-- 58.THM8: in well-formed trees, every family of non-empty commitments can be kept together
+whatever nature does iff IA holds at every node (with or without nature; via 38.THM1). -/
+theorem robustlyKeepable_iff_iaAll (t : DTree N) (hw : WellFormed t) :
+    (∀ K : ∀ i, Set (Strat i t), (∀ i, (K i).Nonempty) → RobustlyKeepable t K) ↔ IAAll t := by
+  rw [← allRobust_iff_iaAll t hw]
+  constructor
+  · intro hK σ
+    obtain ⟨τ, hτ, hr⟩ := hK (fun i => {σ i}) (fun i => Set.singleton_nonempty _)
+    have : τ = σ := funext fun i => hτ i
+    exact this ▸ hr
+  · intro hall K hK
+    exact ⟨fun i => (hK i).some, fun i => (hK i).some_mem, hall _⟩
+
 /-- Two agents whose choices are tied: both choose `true` or both choose `false`. -/
 def tied : DTree (Fin 2) := .node Bool (fun _ => Bool) (fun _ s => s) (fun _ => .leaf)
 

@@ -168,8 +168,11 @@ no". Commitments "0 chooses yes" and "1 chooses no" are each keepable, and not j
 **58.ARG4.**
 - (a) IA has a second reading: **no commitment can be defeated by another's commitment through the
   structure of the world.** This complements 14.THM5 (no one can guarantee what another can prevent).
-- (b) 58.THM7 is about **some** faithful history existing. If nature may still choose, keeping a
-  commitment whatever nature does is the robust version. By 38.THM1 it should hold exactly when IA
-  holds at every node, with or without nature. Argued, not proved.
+- (b) 58.THM7 is about **some** faithful history existing. If nature may still choose, keeping
+  commitments whatever nature does is the robust version. That is now proved:
+
+  **58.THM8 (`robustlyKeepable_iff_iaAll`) [general].** In well-formed trees, every family of
+  non-empty commitments can be kept together whatever nature does iff IA holds at every node, with
+  or without nature (via 38.THM1). ✓L
 - (c) The first half of 58.OPEN1 is not answered. Wills over histories, and "every history faithful
   to all commitments keeps agreement", are not yet modelled in the tree.
