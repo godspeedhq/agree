@@ -55,6 +55,8 @@ import Agree
 #print axioms Agree.Deference.leader_by_total_effect
 #print axioms Agree.Deference.total_differenceMaker_symm
 #print axioms Agree.Deference.no_total_leader_of_symmetric
+#print axioms Agree.Direction.lead_oneWay
+#print axioms Agree.Direction.all_combinations
 #print axioms Agree.Freedoms.fOpen_willAlone
 #print axioms Agree.Freedoms.all_combinations
 #print axioms Agree.extends_of_consistent

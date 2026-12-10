@@ -79,6 +79,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
+| 48.THM1–2 ✓L | rank, authority, leadership, information: independent; first three are directions | 10.DEF1 |
 | 47.THM3 (gadgets ✓L) | binary embedding repaired ("at most one" on other groups) | 41 §3, 42.THM1 |
 | 46.THM1 ✓L | messenger channel: no CK, no interdependent intentions, no coordinated attack | 33.DEF2, P3 |
 | 45.THM1–2 ✓L | meaningful: M3 ⇒ M5 ⇒ M1 ⇐ M4, M2 free; nothing else | 30.DEF2 |
@@ -133,7 +134,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 159 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 161 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -147,6 +148,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Witness | 43.THM1 (J3 non-vacuous since 47) |
 | Senses | 44.THM1–2, 45.THM1–2, 47 (but-for M3) |
 | Messenger | 46.LEM1, 46.THM1–2 |
+| Direction | 48.THM1–2 |
 | Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1); 42.THM1 (binary) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |

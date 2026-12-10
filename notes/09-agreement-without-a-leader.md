@@ -399,7 +399,8 @@ runs one way. The user's challenge requires that this not be confused with leade
 *(Row "rank without direction" corrected in 10.REV1.)*
 
 *(**[REV] 39.REV4.** "Independent" is false as stated: leadership ⇒ direction; three separations are
-not exhibited; see 39 §2.)*
+not exhibited; see 39 §2. **Rebuilt in 48**, machine-checked: the four switches are independent,
+and bare direction follows from rank, authority or leadership.)*
 
 **09.CEX2 (these are independent).**
 

@@ -92,6 +92,7 @@ refer back precisely.
 - [45 — The readings of "meaningful agreement", rebuilt](45-meaningful-rebuilt.md)
 - [46 — The messengers: agreement over an unreliable channel, proved](46-the-messengers.md)
 - [47 — Fifth audit (stages 39–45)](47-fifth-audit.md)
+- [48 — Direction, rank, authority and leadership, built](48-direction-rank-authority-built.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
