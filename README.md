@@ -1,1 +1,45 @@
 # agree
+
+An investigation into the fundamental nature of agreement. It seeks the irreducible mathematical
+foundations of agreement through first-principles reasoning, with formal verification in Lean 4 to
+follow.
+
+## The question
+
+What does it mean for distinct entities to agree? The aim is the smallest sufficient set of
+independent principles from which agreement, and related notions, can be built. Those notions are
+unity, distinction, authority, commitment, covenant, disagreement, breach and restoration. The
+investigation also asks which of these are fundamental and which are derived. A derived property may
+still be important.
+
+## Inspiration, not axioms
+
+The questions are inspired by how Scripture presents the relationship of the Father, the Son and the
+Holy Spirit. The mathematics must stand on its own:
+- Scripture prompts questions and tests interpretations. It is never an axiom.
+- This is not a theological proof and does not seek one.
+- No significance is attached to any number, including three, unless the mathematics forces it.
+- Neither symmetry nor asymmetry, nor any particular interpretation, is assumed in advance.
+
+## Method
+
+- **Incremental.** Each stage is a numbered note in [`notes/`](notes/README.md). Every claim is
+  tagged as a definition, assumption, theorem, counterexample, conjecture, rejected hypothesis, open
+  question or philosophical observation.
+- **History preserved.** Earlier conclusions are never silently rewritten. Revisions cite the entry
+  they revise, and rejected ideas stay on record. Git records the history of the understanding, not
+  the validity of the conclusions.
+- **Established mathematics first.** Existing theory is used where it suffices (branching-time logic
+  of agency, social choice, consensus models, discernibility, Helly's theorem). References are marked
+  as verified or unverified.
+- **Readable.** Each stage opens with a plain-language summary, and terms are collected in the
+  [glossary](notes/GLOSSARY.md).
+- **Formal verification later.** Formalisation in Lean 4 begins once the foundations are stable,
+  with no `sorry` and no unjustified axioms. It has not started yet.
+
+## Status
+
+The research log has reached stage 13. Stage 08 audited the foundations. Stages 09–13 rebuilt
+agreement as a joint relation among any number of parties, with leadership and authority as derived
+special cases. They also examined what "one will" can mean mathematically. Open questions are listed
+at the end of each stage.
