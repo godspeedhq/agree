@@ -347,6 +347,8 @@ proposition. Agr_test: equal reports. GE and GK: collective existence and consis
 
 **Meaningful as exclusion / as news** [45] — The two families of readings of "meaningful agreement": what it rules out (M1, M3, M4, M5) and what it tells an observer (M2).
 
+**p-belief, p-evident** [49] — Being at least p sure (by weight within what one cannot tell apart). An event is p-evident if wherever it holds, everyone p-believes it (Monderer & Samet).
+
 **Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
 
 **Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.

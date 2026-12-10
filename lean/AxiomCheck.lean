@@ -100,6 +100,13 @@ import Agree
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations
 #print axioms Agree.Outcome.exec_iff_of_fits
+#print axioms Agree.PBelief.mem_cell
+#print axioms Agree.PBelief.mass_pair
+#print axioms Agree.PBelief.w_pos
+#print axioms Agree.PBelief.evident_of_le
+#print axioms Agree.PBelief.no_evident_of_gt
+#print axioms Agree.PBelief.no_interdependentP
+#print axioms Agree.PBelief.interdependentP_of_le
 #print axioms Agree.padoa
 #print axioms Agree.not_definable_of_pair
 #print axioms Agree.threshold_upward

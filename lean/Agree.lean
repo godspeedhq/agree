@@ -18,3 +18,4 @@ import Agree.Witness
 import Agree.Senses
 import Agree.Messenger
 import Agree.Direction
+import Agree.PBelief

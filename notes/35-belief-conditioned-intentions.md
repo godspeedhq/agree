@@ -141,7 +141,7 @@ true, which is knowledge again. Stated conditionally, not as a reading.
 
 ## 6. Open questions
 
-- **35.OPEN1** Probabilistic conditioning (33.OPEN2 continued): with p-belief, is there a threshold p
+- *(Answered for the messenger channel in 49: threshold (1 − ε)/(2 − ε).)* **35.OPEN1** Probabilistic conditioning (33.OPEN2 continued): with p-belief, is there a threshold p
   above which THM1's structure survives?
 - **35.OPEN2** Is self-belief a substantive condition on agents, or part of what it is to have a
   disposition? If the second, should Iᵢ be defined to be Bᵢ-measurable?

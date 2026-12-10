@@ -119,6 +119,7 @@ The plain-language reading of each result is in the right-hand column.
 | `transparent_empty`, `no_ck`, `no_interdependent`, `no_attack`, `two_levels`, `E_atLeast`, `eit_exact` | 46.THM1–2 | Messengers that can be lost never produce common knowledge, so "I'll go if I know you'll go" never forms over them, and coordinated attack is impossible. Each finite level of "I know you know" is still reachable. |
 | `m3b_m5`, `readings_combinations_butFor` | 47.REV1 | The results of stage 45 also hold with "achievement" read as stage 30 defined it (could have led to failure), not only in the stronger sense (would have guaranteed failure). |
 | `lead_oneWay`, `all_combinations` (Direction) | 48.THM1–2, **replaces 09.CEX2** | Rank, authority, leadership and who-informs-whom can each be present or absent independently. Rank, authority and leadership are each a one-way relation. |
+| `evident_of_le`, `no_evident_of_gt`, `no_interdependentP`, `interdependentP_of_le` | 49.THM1–2 | If messengers are lost with chance ε, "I'll go if I'm at least p sure you will" can form exactly when p ≤ (1−ε)/(2−ε), a little under one half. |
 | `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
