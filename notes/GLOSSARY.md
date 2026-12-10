@@ -153,6 +153,23 @@ all. On d scales, with "convex" wills, every d + 1 must be checked.
 **Veto player** [11] — Someone who can block agreement alone. When agreement is the overlap of
 individual wills, everyone is one.
 
+**Shared will W; projection; conditional expression** [12] — A shared will is a will over joint
+outcomes, taken as basic. A participant's *projection* is what it asks of that participant alone, which
+loses information. A participant's *conditional expression* is what it asks of that participant given
+what the others do, from which the whole can be recovered. *Example:* W = "both at the beach or both
+in the park". Ann's projection is {beach, park}. Her conditional expression is "beach if Ben is at the
+beach, park if Ben is in the park".
+
+**Rectangle (product set)** [12] — A joint will that is just "Ann: any of these; Ben: any of those",
+with no linking. Wills about one's own part alone can only build rectangles.
+
+**Intervention; common source** [12] — An intervention asks "what if this one thing alone had been
+different?". Wills that always coincide may do so because one copies the other, because each copies
+the other, or because both come from a common source. Interventions tell these apart.
+
+**Change rule** [12] — Who can alter a will. An overlap of individual wills can be destroyed by anyone.
+A shared will with a joint change rule can be changed only together.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
@@ -176,6 +193,7 @@ a sibling of"). One-directional: a relates to b but not b to a ("is a parent of"
 | Lᵢ, P, A(P) | party i's will; the profile of all wills; the agreement set ⋂ Lᵢ | 09 |
 | f | selection rule: picks one outcome from the agreement set | 09 |
 | wᵢⱼ, π | consensus weight i gives j; effective authority | 09 |
+| W, πᵢ(W), Wᵢ(y) | shared will; projection; conditional expression | 12 |
 | u, uᵢ | evaluation: how an agent ranks or scores outcomes | 04 |
 | 𝓛ₜ | the wills an agent considers possible at t | 05 |
 | Next(L), Cap(L) | wills still open after commitments; wills the agent is capable of | 05, 06 |

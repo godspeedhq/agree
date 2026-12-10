@@ -166,6 +166,8 @@ could happen*. That is a reformulation, not a resolution.
 evidently a unity. Necessary compatibility is strong only if the entities act on a **shared**
 aspect where conflict was otherwise possible. (Same concern as 01.CONJ1, first bullet.)
 
+*(Upheld in a sharpened form in 12.REV1; 02.OPEN3 answered in part by 12.REV3.)*
+
 **02.CONJ1.** β and γ can be told apart by a test that does not mention the word "will": vary one
 participant's possibilities while holding the other's fixed. Under γ this is always possible
 (product); under β it is not. Status: this is just DEF2 restated. It becomes a conjecture of

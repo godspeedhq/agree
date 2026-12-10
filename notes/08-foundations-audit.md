@@ -687,6 +687,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 
 - **08.OPEN1** Check ARG1: do all six possibility primitives reduce to the branching structure without
   loss?
+- *(08.OPEN2: a third option, independent acts with linked wills, in 12.REV2.)*
 - **08.OPEN2** State independence of agents precisely, and decide whether the β-foundation is worth
   keeping. What does β express that F-γ cannot?
 - **08.OPEN3** Are G1–G5 *sufficient* for genuine agreement? Search for a counterexample satisfying all
