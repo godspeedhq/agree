@@ -78,6 +78,8 @@ response, a joint will W, or a glued family of shared wills) such that each part
 - and Z is **coherent**: it is realisable, which means it glues (17.DEF3) where several groups are
   involved.
 
+*(23.DEF4 extended to five senses, separating alternative preference; 30.REV1.)*
+
 **23.DEF4 (modal status of alignment, four senses).** Alignment on M at moment m is:
 - **logically contingent** if some admissible profile (consistent with each party's nature: the class
   of attitudes it can have at all) has A = ∅;

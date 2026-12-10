@@ -12,6 +12,7 @@ open Agree
 #print axioms eq_of_swap_fixed
 #print axioms aligned_of_swap_fixed
 #print axioms symmetric_but_disjoint
+#print axioms necessary_coincidence_not_identity
 #print axioms factorisation
 #print axioms kerLe_joint_iff
 #print axioms each_carries_whole_iff

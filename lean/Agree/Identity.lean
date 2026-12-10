@@ -34,4 +34,24 @@ theorem symmetric_but_disjoint :
   · intro b; cases b <;> simp [P, Set.image_singleton]
   · ext x; cases x <;> simp [P]
 
+/-! ### 30.THM1 — necessary, total coincidence of will without identity
+
+A matter-structure assigns each party a will and an evaluation (20: two roles). Indistinctness on the
+matter = the swap fixes the structure. Two parties whose wills coincide in *every* possible situation,
+but whose evaluations differ in some situation, are aligned necessarily and are not indistinct. -/
+
+/-- In each possible situation `w`, each party has a will and an evaluation. -/
+abbrev MStructure (W ι X : Type*) := W → ι → Set X × (X → ℕ)
+
+theorem necessary_coincidence_not_identity {W X : Type*} (S : MStructure W Bool X)
+    (hwill : ∀ w, (S w true).1 = (S w false).1) (hne : ∀ w, (S w true).1.Nonempty)
+    (w₀ : W) (heval : (S w₀ true).2 ≠ (S w₀ false).2) :
+    (∀ w, ((S w true).1 ∩ (S w false).1).Nonempty) ∧
+    ¬ (∀ w, (fun i => S w (Equiv.swap true false i)) = S w) := by
+  refine ⟨fun w => by rw [hwill w, Set.inter_self]; exact (hwill w) ▸ hne w, ?_⟩
+  intro hsym
+  have := congrFun (hsym w₀) true
+  simp only [Equiv.swap_apply_left] at this
+  exact heval (congrArg Prod.snd this).symm
+
 end Agree

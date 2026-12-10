@@ -320,6 +320,11 @@ bound by a commitment cannot itself be derived.
 **Ought implies can** [29] — Not a theorem when obligations come from commitments, since one can
 promise the impossible. It is not adopted as an axiom.
 
+**Five readings of "meaningful agreement"** [30] — As a relation (it rules something out); as
+evidence (to an observer); as an achievement (the parties made it so); as costly (it goes against some
+preference); as a contingent fact. Each needs a different kind of possible disagreement, and the first
+needs none.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
