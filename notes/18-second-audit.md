@@ -41,6 +41,8 @@ recorded:
 
 *(18.THM1 is checked against secondary sources only: 24.REV9.)*
 
+*(18.THM1 restated precisely in 28.REV1: BFMY uses equal projections and full extendability; the "only if" for mere existence is 28.CONJ1.)*
+
 **18.THM1 (when overlapping shared wills glue) [REF✓].** Beeri, Fagin, Maier & Yannakakis, "On the
 desirability of acyclic database schemes", *JACM* (1983), as reported in later work: Atserias &
 Kolaitis, "Structure and Complexity of Bag Consistency", and NSF PAR copies. For a family of relations

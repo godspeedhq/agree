@@ -4,3 +4,4 @@ import Agree.Identity
 import Agree.Primitives
 import Agree.Roles
 import Agree.Knowledge
+import Agree.Gluing

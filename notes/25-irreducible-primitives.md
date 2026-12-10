@@ -112,6 +112,8 @@ it shows up only as which side is classified as faulty when the two diverge. Tha
 
 ## 4. Complexity from representation
 
+*(25.THM4 literature support corrected: a one-way embedding, not inter-translatability; 28.REV3.)*
+
 **25.THM4 (choice partitions with act types ≈ labelled actions) [informal argument; recognised].** In
 concurrent game structures (used for ATL), each agent at each state has a set of **action labels**, and
 a transition function maps label profiles to successors. Stit models with act types (14.DEF4) carry the

@@ -54,6 +54,8 @@ Fix states Ω (histories, or moments with their pasts), the actual state ω*, an
 information function πᵢ : Ω → Cᵢ. States with the same value are indistinguishable for i (14's ~ᵢ, in
 function form).
 
+*(27.DEF1 distributed knowledge: the "sharing everything" gloss needs care; 28.REV6. Several references in 27 are now verified: 28.REF2.)*
+
 **27.DEF1.**
 - **True:** φ ⊆ Ω holds if ω* ∈ φ.
 - **Knows:** Kᵢφ at ω iff φ holds at every ω′ with πᵢ(ω′) = πᵢ(ω) (`Knows`). Knowledge is factive

@@ -72,6 +72,7 @@ refer back precisely.
 - [25 — Are the primitives irreducible?](25-irreducible-primitives.md)
 - [26 — Leadership, authority and coordination, re-examined](26-roles-authority-coordination.md)
 - [27 — Knowledge, evidence and testimony](27-knowledge-evidence-testimony.md)
+- [28 — Local and collective agreement](28-local-and-collective.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

@@ -304,6 +304,15 @@ report was produced.
 **Distributed knowledge** [27] — What a group would know by pooling everything its members know. It can
 exceed what any member knows.
 
+**Local compatibility / local consistency / global existence / global consistency** [28] — LC: any
+two groups' wills can be met together. LK: any two allow exactly the same options for their common
+members. GE: some joint outcome satisfies every group. GK: every option any group accepts can be
+completed to such a joint outcome. The database theorem of Beeri, Fagin, Maier and Yannakakis relates
+LK and GK.
+
+**Existence, discovery, realisation** [28] — That a joint outcome exists; that it can be found; that
+the parties actually land in it. Acting separately is safe only when the agreeable set is a product.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

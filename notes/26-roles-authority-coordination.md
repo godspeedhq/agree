@@ -177,6 +177,8 @@ can make a difference between profiles with the same singleton agreement set
 (`no_discretion_on_singletons`). Any authority a fitting rule confers is exercised only on profiles
 where |A(P)| ≥ 2 (what the parties left open) or where A(P) = ∅ (where fitting imposes nothing).
 
+*(26.THM6(d) refined for infinitely many voters, and the mediator wording corrected: 28.REV4–5.)*
+
 **26.THM6 (conditions for exclusive authority) [general; relative to 17.THM1 and 24.REV2].**
 - (a) A deterministic, resolute rule on will profiles cannot be neutral when |X| ≥ 2 (24.REV2).
 - (b) The available responses are, exhaustively for rules that take wills as input:

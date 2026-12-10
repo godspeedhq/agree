@@ -1,5 +1,14 @@
 import Agree
 open Agree
+#print axioms extends_of_consistent
+#print axioms triangle_full_projections
+#print axioms triangle_no_joint
+#print axioms path_pairwise_compatible
+#print axioms path_no_joint
+#print axioms pairwise_of_collective
+#print axioms hollow_simplex
+#print axioms safe_iff_product
+#print axioms same_not_safe
 #print axioms eq_of_swap_fixed
 #print axioms aligned_of_swap_fixed
 #print axioms symmetric_but_disjoint

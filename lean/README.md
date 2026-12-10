@@ -75,6 +75,11 @@ The plain-language reading of each result is in the right-hand column.
 | `redundant_report` | 27.THM5 | A report that merely repeats another adds no knowledge. |
 | `testimony_needs_trust` | 27.THM6 | A true report from a witness who might be lying gives the hearer no knowledge. Knowing the witness is honest does. |
 | `unanimous_but_false` | 27.THM7 | Witnesses repeating one mistaken source agree and are wrong. *Almost trivial; included as a model.* |
+| `extends_of_consistent` | 28.THM1 | If one group's options on the shared members are all available to the other group, each of its options can be completed to an outcome both accept. No finiteness needed; only one direction of matching. |
+| `triangle_full_projections`, `triangle_no_joint` | 28.THM2 | Three pairwise wills in a loop that match on every overlap and still have no joint outcome. |
+| `path_pairwise_compatible`, `path_no_joint` | 28.THM3 | Even with no loop, "any two can be met together" does not give a joint outcome. The precise local condition matters. |
+| `pairwise_of_collective`, `hollow_simplex` | 28.THM4 | If everyone agrees on something, every two do; not conversely. |
+| `safe_iff_product`, `same_not_safe` | 28.THM5 | Parties choosing separately are guaranteed to fit exactly when the agreeable outcomes are all combinations of individual options. |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
@@ -100,7 +105,7 @@ Each is recorded as a revision in notes/24.
 Stage 18 §5 also listed:
 - the branching structure and independence of agents (14.THM1);
 - Helly (11.THM5–6). Mathlib v4.36.0 has `Convex.helly_theorem` in `Mathlib/Analysis/Convex/Radon.lean` (checked); not yet connected;
-- BFMY acyclicity (18.THM1);
+- BFMY acyclicity for general join trees (28.COR1; the two-relation step is done);
 - the evaluation results of stage 20.
 
 These are the next candidates.

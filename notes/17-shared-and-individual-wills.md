@@ -144,6 +144,8 @@ THM3.
 
 ## 4. Overlapping shared wills (12.OPEN3)
 
+*(17.DEF3 "glue" is global existence (GE); the stronger global consistency (GK) is separate: 28.REV2.)*
+
 **17.DEF3.** For sub-groups S ⊆ N, let W_S be a shared will of S, over the joint acts of S's members. A
 family (W_S) **glues** if some global joint outcome x has its restriction to S in W_S for every S.
 
