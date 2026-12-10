@@ -122,6 +122,8 @@ refer back precisely.
 - [75 — Can obligations be defined from attitudes? (reductive T_N)](75-reductive-t-n.md)
 - [76 — Exactly where an even-handed rule is impossible](76-where-neutrality-fails.md)
 - [77 — One theory of the branching tree](77-one-tree.md)
+- [78 — When some branching is nature's: escaping busy choosers](78-escaping-busy-choosers.md)
+- [79 — What remains foundational: a census of open questions](79-what-remains-foundational.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

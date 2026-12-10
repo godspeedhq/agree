@@ -10,7 +10,7 @@ import pathlib, re, sys
 LAYERS = {
     0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives"]),
     1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries",
-                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains", "NeutralRules"]),
+                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains", "NeutralRules", "Escape"]),
     2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies",
                               "Restraint", "Persons", "Indwelling", "ReductiveTN"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",

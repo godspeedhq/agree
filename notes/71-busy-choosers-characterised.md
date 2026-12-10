@@ -139,7 +139,7 @@ GlobalNoNature: **every profile is realised ⇔ IA at every moment ∧ NoBusy.**
 
 ## 5. Open
 
-- **71.OPEN1.** The exact condition without GlobalNoNature. Conjecture: every profile is realised iff
+- **71.OPEN1.** *([REV] answered for robust realisation in 78.THM3; plain version 78.OPEN1.)* The exact condition without GlobalNoNature. Conjecture: every profile is realised iff
   each busy final segment can be escaped by nature, with consistent cells below the escape.
 - **71.OPEN2 (68.OPEN2).** *([REV] answered in 77.)* Bridge `Tree.lean`'s inductive trees to `Chains.lean`'s partial-order
   trees, so that 32's and 71's theorems read as one theory.

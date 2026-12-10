@@ -210,9 +210,9 @@ can tell apart (25; DEPENDENCIES §1). Further:
 - forgiveness and the moral side of restoration (deferred).
 
 **Mathematical:**
-- histories with limit moments (32.OPEN3);
+- histories with limit moments (32.OPEN3); *([REV] answered in 62, ✓L in 71.)*
 - a temporal model of commitment and covenant (06.CEX3 argued only; 54.REV2);
-- formalising the cyclic-pattern embedding (47.OPEN1);
+- formalising the cyclic-pattern embedding (47.OPEN1); *([REV] done in 61.)*
 - difference-making with infinitely many parties (24.OPEN1);
 - sufficiency of J1–J6 (16.OPEN1);
 - building rows N1′, N3′ and N4′ of 43.TAB1 (43.OPEN1);

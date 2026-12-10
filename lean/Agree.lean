@@ -40,3 +40,4 @@ import Agree.Indwelling
 import Agree.ReductiveTN
 import Agree.NeutralRules
 import Agree.TreeBridge
+import Agree.Escape

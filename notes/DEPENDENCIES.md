@@ -1,6 +1,6 @@
 # Dependency map
 
-*Maintained alongside the stages. Last updated: stage 57 (2026-12-10). This map records the current
+*Maintained alongside the stages. Last updated: stage 79 (2026-12-10); the open questions are classified in 79. This map records the current
 state. It does not declare a stable core.*
 
 This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 78.THM3 ✓L | robust realisation ⇔ IA everywhere ∧ escapability (no NoNature needed); a viability family suffices for plain realisation | 71, 62.CEX2 |
 | 77.THM1–4 ✓L | finite inductive trees are partial-order trees; histories = maximal chains (no dead ends); NC, IA, realisation agree; 14.THM2 from 71.THM2 | 32, 71, 14.DEF1 |
 | 76.THM3 ✓L | on a domain closed under relabelling, a neutral determinate rule exists iff every profile's symmetries fix some outcome | 17.THM1, 10.THM8, 75 |
 | 75.THM1–4 ✓L | a determinate standard computed from wills or evaluations is never neutral; a neutral set-valued one is trivial at indifference; so an anchoring reductive T_N builds in an outcome-preference | 17.THM1, 26.THM2, 67.THM6, 08.THM1 |
@@ -156,7 +157,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 474 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 504 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -187,6 +188,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | ReductiveTN | 75.THM1–4, 75.COR1 |
 | NeutralRules | 76.THM1–3, 76.COR1, 76.EX1 |
 | TreeBridge | 77.THM1–4, 77.CEX1, 77.COR1 |
+| Escape | 78.THM1–4, 78.COR1, 78.CEX1 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |
