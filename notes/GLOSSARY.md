@@ -250,8 +250,10 @@ material.
 in will, alone (could change one's will by oneself); in will, together (the group could change its
 will); open (able to change and not bound against it). They are independent of one another.
 
+**Aligned unity** [51] — Unity (forming a whole) together with aligned wills. Plain "unity" does not require alignment (user's decision, 51).
+
 **Executive faithfulness** [21] — Acting within one's own will. It is not supplied by the structure: it
-is assumed, committed to, or left open, in which case acting against one's own will can be represented.
+is assumed, committed to, or left open, in which case acting against one's own will can be represented. Since 51 it is never a core assumption, only a stated hypothesis (user's decision).
 
 **Interpretations I1–I6; triggers** [22] — The six consistent combinations of the JC, JO and DW
 choices. Each choice makes a difference only when its trigger is present. JC needs acts that are

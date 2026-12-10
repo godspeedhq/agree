@@ -95,6 +95,7 @@ refer back precisely.
 - [48 — Direction, rank, authority and leadership, built](48-direction-rank-authority-built.md)
 - [49 — "I'll go if I'm fairly sure you will": a sharp threshold](49-fairly-sure.md)
 - [50 — Infinite chains: local agreement and plans still add up](50-infinite-chains.md)
+- [51 — Two decisions by the user](51-two-decisions.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

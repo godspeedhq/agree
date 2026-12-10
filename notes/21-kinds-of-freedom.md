@@ -141,5 +141,5 @@ These come apart, and a relationship may have some without others.
 - **21.OPEN1** Which subsets of contingency dimensions make "agreement" the right word, and which make
   "unity", "identity" or "coexistence" better (02.OPEN1, continued)? This is partly a question about
   words, and should be decided only with the user.
-- **21.OPEN2** Executive faithfulness (REV2): should it be an assumption of the core, like R, or left
+- *(Decided by the user in 51: a hypothesis, never a core assumption.)* **21.OPEN2** Executive faithfulness (REV2): should it be an assumption of the core, like R, or left
   variable so that akrasia is representable?

@@ -232,7 +232,7 @@ framework does (22.REM1).
 
 ## 8. Open questions
 
-- **23.OPEN1** Should "unity" require alignment (excluding wholes of opposition)? The user's
+- *(Decided by the user in 51: both kept, "unity" and "aligned unity".)* **23.OPEN1** Should "unity" require alignment (excluding wholes of opposition)? The user's
   description is neutral. The choice is recorded, not made.
 - **23.OPEN2** Is there a route to necessary, joint, contested agreement with free acts that does
   **not** bring wholeness? Or does PHIL2's "only route" hold in every framework of this kind? A proof
