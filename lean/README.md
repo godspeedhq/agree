@@ -80,6 +80,8 @@ The plain-language reading of each result is in the right-hand column.
 | `path_pairwise_compatible`, `path_no_joint` | 28.THM3 | Even with no loop, "any two can be met together" does not give a joint outcome. The precise local condition matters. |
 | `pairwise_of_collective`, `hollow_simplex` | 28.THM4 | If everyone agrees on something, every two do; not conversely. |
 | `safe_iff_product`, `same_not_safe` | 28.THM5 | Parties choosing separately are guaranteed to fit exactly when the agreeable outcomes are all combinations of individual options. |
+| `no_restraint_without_commitment`, `restraint_from_commitment` | 29.THM2 | An agent choosing the best it can among what its commitments allow refuses something better only when a commitment excludes it, and then pays a real cost by its own lights. |
+| `commitment_not_definable` | 29.THM3 | Whether an agent is committed cannot be worked out from its preferences, its capabilities and the others' wills. |
 | `aligned_of_swap_fixed` | 23.THM1, **corrected** | Parties indistinct on a matter agree on it, **provided the outcomes do not mention the parties**. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 

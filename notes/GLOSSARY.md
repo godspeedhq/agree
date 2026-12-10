@@ -313,6 +313,13 @@ LK and GK.
 **Existence, discovery, realisation** [28] — That a joint outcome exists; that it can be found; that
 the parties actually land in it. Acting separately is safe only when the agreeable set is a product.
 
+**Derived will; relational restraint** [29] — The best one can do, by one's own preferences, among
+what one's commitments to others allow. Restraint then comes from the relationship. The capacity to be
+bound by a commitment cannot itself be derived.
+
+**Ought implies can** [29] — Not a theorem when obligations come from commitments, since one can
+promise the impossible. It is not adopted as an axiom.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

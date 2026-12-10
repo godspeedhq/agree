@@ -46,6 +46,9 @@ open Agree
 #print axioms no_neutral_resolute
 #print axioms no_anonymous_neutral_on_disagreement
 #print axioms neutral_of_subsingleton
+#print axioms no_restraint_without_commitment
+#print axioms restraint_from_commitment
+#print axioms commitment_not_definable
 #print axioms agreementSet_anonymous
 #print axioms agreementSet_neutral
 #print axioms fitting_forced_on_singleton

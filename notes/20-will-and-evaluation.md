@@ -77,6 +77,8 @@ E-max represents neither: its will is always the top set.
 *Proof.* (a) Rank L at the top, the rest below. (b) There is only one ranking, and the will is its top.
 (c) Equal rankings have equal top sets. ∎
 
+*(20.THM3 sharpened: the admissibility role may take relational content; the reflexive capacity to commit is what cannot be derived; 29.REV1.)*
+
 **20.THM3 (costly restraint needs two attitudes) [general].** Any theory that represents costly
 restraint contains, for each agent, two attitudes that can diverge: an evaluation and an admissibility
 attitude (a will or a commitment) **not** determined by that evaluation.
