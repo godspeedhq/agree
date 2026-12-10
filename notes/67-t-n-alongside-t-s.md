@@ -185,6 +185,6 @@ differ on whether violation is inevitable, and on whether j was entitled.
 - **67.OPEN2 (entitlement without promise).** Under T_N, what structure gives j an entitlement
   against i that i never granted? Is it the same component as i's independent obligation, read as
   directed (a correlative), or a further one?
-- **67.OPEN3 (many parties).** With many parties, independent obligations to different parties can
+- **67.OPEN3 (many parties).** *([REV] answered in 72: it is agreement's local-vs-collective question; scope, not source, decides.)* With many parties, independent obligations to different parties can
   conflict among themselves. Characterise when a family of independent obligations is jointly
   satisfiable (cf. 58.THM7, 41 for the local-vs-collective form).

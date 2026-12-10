@@ -116,6 +116,7 @@ refer back precisely.
 - [69 — Knowing a person, and relationships with no first moment](69-persons-and-no-first-moment.md)
 - [70 — Threshold networks of covenants, and reputation](70-thresholds-and-reputation.md)
 - [71 — Maximal chains in Lean, and busy choosers characterised](71-busy-choosers-characterised.md)
+- [72 — When many obligations can all be met](72-families-of-obligations.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

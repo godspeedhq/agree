@@ -236,6 +236,9 @@ import Agree
 #print axioms Agree.Obligation.all_indep_settles
 #print axioms Agree.Obligation.determinate_standard_forces
 #print axioms Agree.Obligation.indeterminate_standard
+#print axioms Agree.ObligationFamilies.jointly_iff_agreement
+#print axioms Agree.ObligationFamilies.self_regarding_jointly
+#print axioms Agree.ObligationFamilies.relational_triangle
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations

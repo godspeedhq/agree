@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 72.THM1–3 ✓L | joint satisfiability of obligations = agreement of the same sets; self-regarding never conflict collectively; relational can (triangle) | 09, 28, 41, 61, 67 |
 | 71.THM1–6 ✓L | maximal chains; every profile realised ⇔ IA everywhere ∧ no busy chooser (under NC, global NoNature); 62.THM3 strengthened via Zorn | 62, 14.DEF1–5 |
 | 70.THM1–9 ✓L | threshold covenant networks: forced = in no collapsible group, maximal = union of sustaining groups (k-core); reputation deters iff g ≤ δr/(1−δ), not in the last round, not unobserved | 66, 63, 60 |
 | 69.THM1–8 ✓L | knowing what e is like = knowing all about e = knowing e's dispositions; not knowing who; provenance not definable from information; over ℤ with finite deterministic dynamics nothing is established, selection still needed | 27, 33.THM3–4, 08.THM1 |
@@ -177,6 +178,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Persons, Unformed | 69.THM1–8, 69.CEX1–3 |
 | Threshold, Reputation | 70.THM1–9, 70.LEM1, 70.CEX1 |
 | Chains | 71.THM1–6 (62.LEM1, THM3, THM4, CEX1 now ✓L) |
+| ObligationFamilies | 72.THM1–3 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |
