@@ -203,6 +203,11 @@ Dimensions:
 | N4 | ✘ | ✔ | ✘ | ✔ | ✔ | mutual covenant on a matter on which the parties have not yet acted (K3 without K2) |
 | N5 | ✔ | ✔ | ✔ | ✘ | ✔ | committed partners acting sequentially, with no common knowledge of fit |
 
+> **[REV] 39.REV5.** Under J4 as written, N5 (equal information) and N2 (nested information) cannot
+> lack CK: if a party's information is the coarsest, what it knows is common knowledge (39.THM2,
+> machine-checked). GJ ⇏ CK needs non-nested information (39.CEX1). N1, N3 and N4 need
+> re-stipulation (39 §3).
+
 **Consequences.**
 - GJ ⇏ Pref (N1); GJ ⇏ Know (N2); GJ ⇏ CK (N2, N5); GJ ⇏ Rel₂ (N1, N2).
 - Pref ∧ Know ∧ CK ⇏ GJ (N3). This **strengthens 13.THM2**: common evaluation, common information and

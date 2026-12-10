@@ -96,6 +96,9 @@ Then i is the only difference-maker, so Lead_m(i).
 *Proof:* the honoured commitments give Lⱼ ⊆ Lᵢ = {x}. Wills are non-empty, so A(P) = {x} and the result
 is x whatever the others will. Changing Lᵢ changes x. ∎
 
+> **[REV] 39.REV3.** On the honoured domain, changing Lᵢ forces Lⱼ to change too, so i is not a
+> difference-maker under 09.DEF3 as written. THM3 holds for total difference-making (39.DEF1).
+
 Without commands, authority does **not** give leadership. With delegation (|Lᵢ| ≥ 2), each deferrer
 chooses within Lᵢ and is a difference-maker (04.THM3(b); 09.CEX2).
 

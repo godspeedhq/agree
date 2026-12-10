@@ -165,6 +165,10 @@ permuting the parties does not change A(P). No party is singled out by them.
 
 Both are relationships in the same theory. Leadership holds in one and not the other: E3.
 
+> **[REV] 39.REV2.** Under 09.DEF3 as written (others' wills held fixed), the "with a leader" row fails:
+> Ben is a difference-maker on the unrestricted domain, and no one is on the deference domain
+> (`Deference.lean`). It holds for **total** difference-making (39.DEF1), with deference as dependence.
+
 **09.REM1 (n parties).** 00.CEX1 already showed that wills which agree two at a time need not agree all
 together. For example, {a,b}, {b,c} and {a,c} have no common element. So agreement of n parties is a
 property of the whole profile, not of its pairs. The leaderless definitions are n-party from the start,
@@ -229,7 +233,7 @@ Neither is a leader.
 
 This is E1: leadership is defined from wills and the rule, not taken as primitive. It refines 08.DEF4,
 which defined a leader by others' deference. The two agree: if every j ≠ i defers to i, so that
-Lⱼ := Lᵢ, then only i's will can change A(P).
+Lⱼ := Lᵢ, then only i's will can change A(P). *(True only for total difference-making: 39.REV2.)*
 
 *(09: finitely many parties is assumed when "sole difference-maker" is read as "depends only on that party": 24.REV1. 09.THM3 itself is machine-checked as `anonymous_differenceMaker`.)*
 
@@ -393,6 +397,9 @@ runs one way. The user's challenge requires that this not be confused with leade
 - **Leadership:** sole difference-making on a matter (09.DEF3).
 
 *(Row "rank without direction" corrected in 10.REV1.)*
+
+*(**[REV] 39.REV4.** "Independent" is false as stated: leadership ⇒ direction; three separations are
+not exhibited; see 39 §2.)*
 
 **09.CEX2 (these are independent).**
 

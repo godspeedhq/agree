@@ -201,5 +201,41 @@ theorem graph_strongly_connected_ck {G : ι → ι → Prop} {π : ∀ i, Ω →
   rw [h k] at hωk
   exact hωk.1
 
+/-! ### Nested information (stage 39) -/
+
+/-- 39.THM2: if party `b`'s information is the coarsest (every party can tell apart at least what
+`b` can), then whatever `b` knows is common knowledge. -/
+theorem coarsest_knowledge_common (π : ∀ i, Ω → C i) (b : ι)
+    (hcoarse : ∀ j ω ω', π j ω' = π j ω → π b ω' = π b ω) (φ : Set Ω) :
+    K (π b) φ ⊆ CK π φ := by
+  have htr : K (π b) φ ⊆ E π (K (π b) φ) := by
+    intro ω hω j ω' e ω'' e''
+    exact hω ω'' (e''.trans (hcoarse j ω ω' e))
+  exact ((transparent_iff_ck π _).mp htr).trans (ck_mono π (K_subset (π b) φ))
+
+/-- 39.COR1: with equal information, "each knows φ" is common knowledge of φ. -/
+theorem equal_information_common [Nonempty ι] (π : ∀ i, Ω → C i)
+    (heq : ∀ i j ω ω', π i ω' = π i ω → π j ω' = π j ω) (φ : Set Ω) :
+    E π φ ⊆ CK π φ := by
+  intro ω hω
+  obtain ⟨b⟩ := ‹Nonempty ι›
+  exact coarsest_knowledge_common π b (fun j => heq j b) φ (hω b)
+
+/-- 39.CEX1: with non-nested information, both know φ and φ is not common knowledge. States 0, 1,
+2; φ = "not 2". Party A cannot tell 0 from 1; party B cannot tell 1 from 2. At 0 both know φ, but A
+does not know that B knows φ. -/
+theorem nonnested_no_ck :
+    let π : ∀ _ : Bool, Fin 3 → Bool := fun i ω => if i then decide (ω = 2) else decide (ω = 0)
+    let φ : Set (Fin 3) := {ω | ω ≠ 2}
+    (0 : Fin 3) ∈ E (C := fun _ => Bool) π φ ∧ (0 : Fin 3) ∉ CK (C := fun _ => Bool) π φ := by
+  intro π φ
+  constructor
+  · intro i ω' e
+    cases i <;> revert ω' <;> decide
+  · intro h
+    have h1 : (0 : Fin 3) ∈ E (C := fun _ => Bool) π (E (C := fun _ => Bool) π φ) := h 1
+    have hB : (1 : Fin 3) ∈ E (C := fun _ => Bool) π φ := h1 true 1 (by decide)
+    exact absurd (hB false 2 (by decide)) (by decide)
+
 end Common
 end Agree

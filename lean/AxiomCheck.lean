@@ -5,6 +5,7 @@ import Agree
 #print axioms Agree.Belief.interdependentB_common
 #print axioms Agree.Belief.interdependentB_not_coincide
 #print axioms Agree.Belief.interdependentB_needs_self_belief
+#print axioms Agree.Belief.ring_not_enough_under_belief
 #print axioms Agree.agreementSet_no_parties
 #print axioms Agree.agreementSet_one_party
 #print axioms Agree.closed_intervals_meet
@@ -31,6 +32,12 @@ import Agree
 #print axioms Agree.Common.graph_edge_subset
 #print axioms Agree.Common.graph_reach_subset
 #print axioms Agree.Common.graph_strongly_connected_ck
+#print axioms Agree.Common.coarsest_knowledge_common
+#print axioms Agree.Common.equal_information_common
+#print axioms Agree.Common.nonnested_no_ck
+#print axioms Agree.Deference.deferrer_is_differenceMaker
+#print axioms Agree.Deference.nobody_on_deference_domain
+#print axioms Agree.Deference.leader_by_total_effect
 #print axioms Agree.Freedoms.fOpen_willAlone
 #print axioms Agree.Freedoms.all_combinations
 #print axioms Agree.extends_of_consistent

@@ -170,5 +170,5 @@ subject to the dependencies of 37.THM1 and 37.ARG1. It is not "all 256 combinati
 - **37.OPEN1** Machine-check 37.ARG2 with commitments and information in one model.
 - **37.OPEN2** With nature: is "execution" one notion, or does it split into raising the chance of
   the outcome and guaranteeing it (dstit)?
-- **37.OPEN3** Every model stated only in words in the log should be built, at least once, in Lean.
+- *(Independence tables swept in 39.)* **37.OPEN3** Every model stated only in words in the log should be built, at least once, in Lean.
   Which remain? (A sweep is due.)

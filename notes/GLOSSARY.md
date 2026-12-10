@@ -339,6 +339,10 @@ proposition. Agr_test: equal reports. GE and GK: collective existence and consis
 
 **Selection (repaired)** [37] — Choosing among agreed outcomes: an alternative choice would give a different outcome that also fits. Implies execution (37.THM1).
 
+**Total difference-maker** [39] — A party whose will, changed on its own with the wills that depend on it following, changes the result. Leadership by deference is total, not direct, difference-making (39.DEF1).
+
+**Level (of alignment)** [39] — Will level (some outcome all accept) or act level (what was done fits). Modal claims hold within a level, not across (39.REV6).
+
 **Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
 
 **Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.

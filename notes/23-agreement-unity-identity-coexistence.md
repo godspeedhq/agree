@@ -141,6 +141,9 @@ anticipated** in the descriptions.
 
 ## 4. Four senses of possibility
 
+*(**[REV] 39.REV6.** (a) holds within one level (wills, or acts), not across: act-level contingency
+does not give will-level logical contingency. 23.THM5 holds for will-level alignment.)*
+
 **23.THM4 (the senses are ordered, except epistemic) [general].**
 - (a) Agentive contingency ⇒ practical contingency ⇒ logical contingency.
 - (b) Epistemic contingency is independent of practical contingency in both directions.

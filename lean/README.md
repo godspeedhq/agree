@@ -108,6 +108,9 @@ The plain-language reading of each result is in the right-hand column.
 | `graph_edge_subset`, `graph_reach_subset`, `graph_strongly_connected_ck` | 36.THM1 | Parties need not each wait on everyone: if the chain of "I'll come if I know you're coming" links everyone to everyone, it is all-or-none and common knowledge. |
 | `sel_exec`, `fac_exec`, `five_combinations`, `exec_iff_of_fits` | 37.THM1–2, **corrects 26.THM1** | Choosing among agreed outcomes, or making the difference to whether the agreement is met, both count as carrying it out. When the outcome fits, those are the only ways of carrying it out. |
 | `allRobust_of_iaAll`, `iaAll_of_allRobust`, `allRobust_iff_iaAll`, `natureRescue_not_robust` | 38.THM1 | Every plan can be carried out whatever chance does exactly when, at every moment, any combination of choices is possible. |
+| `deferrer_is_differenceMaker`, `nobody_on_deference_domain`, `leader_by_total_effect` | 39.THM1, **corrects 09.CEX1, 10.THM3** | A follower who copies the leader still "makes a difference" if you change the follower's will alone. Leadership by deference shows up only when the follower's will is allowed to follow. |
+| `coarsest_knowledge_common`, `equal_information_common`, `nonnested_no_ck` | 39.THM2, **corrects 16.CEX4** | If someone knows no more than anyone else, whatever they know is common knowledge. Lacking common knowledge needs each to know something the other doesn't. |
+| `ring_not_enough_under_belief` | 39.THM5 | Under belief, a ring of "I'll come if I think the next one is coming" does not even give "each thinks all are coming". |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation
@@ -130,6 +133,8 @@ Items 1–4 are revisions in notes/24; items 5–6 in notes/32.
    without nature and fails with it.
 6. **14.THM5 and 15.THM1 need non-empty cases** (32.REV2): representation artefacts.
 7. **26.THM1's selection row was impossible** (notes/37.REV1): selection, as defined, is execution.
+8. **09.CEX1, 10.THM3 (leadership by deference) and 16.CEX4 (N2, N5)** contradicted their definitions
+   (notes/39.REV2–5).
 
 ## Not formalised yet
 

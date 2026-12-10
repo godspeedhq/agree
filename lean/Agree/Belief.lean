@@ -166,5 +166,35 @@ theorem interdependentB_needs_self_belief :
     have := hsub (show false ∈ I false by simp [I]) true rfl (by simp [pl])
     simp [I] at this
 
+/-- 36.OPEN1: belief-conditioned intentions along a conditioning graph. -/
+def InterdependentBG (G : ι → ι → Prop) (π : ∀ i, Ω → C i) (pl : ι → Set Ω) (I X : ι → Set Ω) :
+    Prop :=
+  ∀ i, X i = I i ∩ {ω | ∀ j, G i j → Believes (π i) (pl i) (X j) ω}
+
+/-- 39.THM1 (a ring is not enough under belief). Three parties in a ring: 0 conditions on 1, 1 on 2,
+2 on 0. Party 2 sees the state and is disposed only at `true`; parties 0 and 1 see nothing, party 1
+finds only `true` plausible, party 0 finds both plausible. Everyone believes its own disposition.
+At `true` all three intend, yet party 0 does not believe that party 2 intends. Under knowledge a
+ring forces common knowledge (36.THM1); under belief it does not even give mutual belief. -/
+theorem ring_not_enough_under_belief :
+    let G : Fin 3 → Fin 3 → Prop := fun i j => j = i + 1
+    let π : ∀ _ : Fin 3, Bool → Bool := fun i ω => if i = 2 then ω else true
+    let pl : Fin 3 → Set Bool := fun i => if i = 1 then {true} else Set.univ
+    let I : Fin 3 → Set Bool := fun i => if i = 2 then {true} else Set.univ
+    let X : Fin 3 → Set Bool := fun i => if i = 2 then {true} else Set.univ
+    InterdependentBG G π pl I X ∧ (∀ i, I i ⊆ B (π i) (pl i) (I i)) ∧
+      (∀ i, true ∈ X i) ∧ ¬ Believes (π 0) (pl 0) (X 2) true := by
+  intro G π pl I X
+  refine ⟨fun i => ?_, fun i => ?_, fun i => ?_, ?_⟩
+  · ext ω
+    fin_cases i <;> cases ω <;>
+      simp [G, π, pl, I, X, Believes, Bool.forall_bool]
+  · intro ω hω
+    fin_cases i <;> cases ω <;> simp_all [π, pl, I, B, Believes]
+  · fin_cases i <;> simp [X]
+  · intro h
+    have := h false rfl (by simp [pl])
+    simp [X] at this
+
 end Belief
 end Agree

@@ -103,6 +103,9 @@ under it. (a)–(c) list the ways it can fail. ∎
 
 ## 3. Relations among the five senses
 
+*(**[REV] 39.REV6–7.** Row "each of the other four ⇒ logical ✔" is false across levels: 30.PHIL2 is a
+counterexample. Other rows need repair; see 39 §4.)*
+
 **30.THM2 (independence) [model per row].**
 
 | Implication | Holds? | Model or proof |
@@ -136,6 +139,7 @@ under it. (a)–(c) list the ways it can fail. ∎
   will*: preferences outside the will. It does not need any possible will disagreement (29.THM2).
 - (M5) needs **alternative outcome**, by definition.
 
+*(**[REV] 39.REV8.** Not for (M4, M1) or (M3, M5): M4 ⇒ M1 and M3 ⇒ M5.)*
 Moreover, the readings are pairwise independent: for each pair, a model satisfies one and not the
 other, using the rows of THM2. *(This independence claim is sketched, not exhibited pair by pair; same
 caveat as 31.REV3.)*

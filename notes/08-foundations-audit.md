@@ -265,6 +265,9 @@ histories):
 - Execution and origin without authorisation: a freelancer acting entirely on his own account.
 ✔ Three distinct notions.
 
+> **[REV] 39.REV9.** The instrument row fails if "leads to" means "guarantees": a sole chooser who
+> executes is an origin. Execution without origin needs overdetermination (39 §6; cf. 37.THM1).
+
 **Classification of Src:** **C** (a composite of execution, origin and authorisation) and **D**:
 execution and origin derive from agency (choice partitions) plus possibility; authorisation derives
 from will plus deference. **Not** from identity: only agents-at-a-moment are needed (avoiding
@@ -399,6 +402,9 @@ from mere compatibility of action. The objection is **upheld**.
 | G5 | **duress**: j tracks i's will only because of i's threat | fit, agency, tracking, awareness |
 
 ✔ G1–G5 are independent. Sufficiency is **not** claimed (08.OPEN3).
+
+> **[REV] 39.REV1.** False: G4 (knowing x fits) implies G1 (knowledge is factive), so the G1 row is
+> impossible. The G3 rows also lose G5. See 39 §1.
 
 **Consequences.**
 - G3's interventional form gives a first answer to **01.OPEN2** (internal vs external source of

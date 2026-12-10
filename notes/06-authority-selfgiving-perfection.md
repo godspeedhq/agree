@@ -279,6 +279,9 @@ affine change, which does not change the maximiser) under the same prior, and br
 From these: Act ⇏ Pref (M1); Act ⇏ Know (M2); Know ⇏ Pref and Know ⇏ Act (M4); Pref ⇏ Know and
 Pref ⇏ Act (M5); Pref ∧ Know ⇏ Act without R (M3); Act ∧ Know ⇏ Pref (M1); Act ∧ Pref ⇏ Know (M2). ✔
 
+*(**[REV] 39.REV9.** Holds for Rel₂ only; some separations not exhibited; see 39 §6. Also 06.CEX1 lacks
+W ⇏ G and W ⇏ C.)*
+
 **06.CEX3 (Rel is independent of the present-tense dimensions).**
 - M6: Act, Know and Pref all hold now, but the future is unconstrained: two strangers in a moment of
   perfect coincidence. ¬Rel₁, ¬Rel₂.
