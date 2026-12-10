@@ -1,6 +1,6 @@
 # Dependency map
 
-*Maintained alongside the stages. Last updated: stage 31 (2026-12-10). This map records the current
+*Maintained alongside the stages. Last updated: stage 57 (2026-12-10). This map records the current
 state. It does not declare a stable core.*
 
 This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
@@ -36,13 +36,13 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A3 | IA as a **condition**, not an assumption (14.REV1) | 15.THM2, 23.THM6 | — |
 | A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
 | A5 | **party-neutral outcomes**, where identity gives alignment | 23.THM1 | no: fails otherwise (24.REV3) |
-| A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available. S5's introspection not argued for |
+| A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available (35); p-belief (49). S5's introspection not argued for |
 | A7 | wills are **sets** (no degrees) | 09 onward | open; bags change 28 |
-| A8 | **finitely many relations**, where gluing is used | 28.COR1 | open (28.OPEN2) |
+| A8 | **finitely many relations**, where gluing is used | 28.COR1 | **weakened**: infinite paths by dependent choice (50.THM1); join trees argued (50.COR1) |
 | A9 | the T_S / T_N fork | 08, 29 | kept open |
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
 | A11 | "ought implies can" | — | **not adopted** (29.ARG1) |
-| A12 | **discrete time, finite histories**, where strategies across time are used (32.ASM1) | 14.THM2, 32.THM1–2 | open (14.OPEN1, 32.OPEN3) |
+| A12 | **discrete time, finite histories**, where strategies across time are used (32.ASM1) | 14.THM2, 32.THM1–2 | **weakened**: ω-histories (50.THM2); limit moments open (32.OPEN3) |
 
 ## 3. Derived definitions (no new primitive)
 
@@ -206,7 +206,8 @@ classical; see the caveat in `lean/README.md`).
 
 - The three "one will" choices JC, JO and DW (19, 22). There are six interpretations; their
   equivalence conditions and differences are stated.
-- Whether unity should require alignment (23.OPEN1).
+- ~~Whether unity should require alignment (23.OPEN1).~~ Decided by the user (51): both "unity" and "aligned unity" are kept.
+- Executive faithfulness: decided by the user (51): a hypothesis, never a core assumption.
 - Whether distinctness through relations alone is real distinctness (10.PHIL2, 30.OPEN2).
 - Which reading of "meaningful agreement" is intended (30.PHIL1). Each has its own answer.
 - T_S vs T_N (08.OPEN6, 29.OPEN1).
