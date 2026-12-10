@@ -366,6 +366,13 @@ memory and causal links no longer fix who is who (81, 83.REV1).
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Owed to (direction)** [87] — Whom an obligation is owed to. For a promise, the person it was
+made to, who need not be the one who benefits. It cannot be worked out from who benefits.
+
+**T_N(good) and T_N(obl)** [86] — Two different things the log has called T_N. T_N(good): a
+standard of what is good for someone, not set by their will (08). T_N(obl): an obligation not
+created by any act of the obliged party (67).
+
 **Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
 is the case where there are none. Representing them is not showing that they exist.
 

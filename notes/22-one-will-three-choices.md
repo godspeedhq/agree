@@ -180,6 +180,7 @@ structure, verdict or classification (THM2–5). No assumption was introduced to
 
 - **22.OPEN1** Is there a fourth trigger, a situation in which some notion defined later separates
   interpretations that THM1 makes equivalent? (19.OPEN2, continued.)
-- **22.OPEN2** Under I1–I2, are "patterns in acts" (correlated plans, conventions) enough to support
+- **22.OPEN2** *([REV] answered in 86: patterns suffice under sequential information; simultaneous
+  linking needs T-JC and names no breacher.)* Under I1–I2, are "patterns in acts" (correlated plans, conventions) enough to support
   everything the log has attributed to unity, such as covenant and breach? Or does covenant require a
   linking will (T-JC under I3–I6)?

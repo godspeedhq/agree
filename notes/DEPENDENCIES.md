@@ -80,6 +80,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 87.THM1–3, CEX1–5 ✓L | agreement invariant under per-agent relabelling of acts; type-sameness needs a fixed identification; direction (owed to) is an addressee under T_S and a further datum under T_N(obl), not recoverable from beneficiaries | 01, 14, 26, 60, 67 |
+| 86.THM1–5, CEX1–5 ✓L | sequential linking covenants reduce to individual strategy commitments; simultaneous ones need a linking will and name no breacher; T_N networks equal T_S networks; T_N(obl) only reclassifies breach; love-as-good needs a supplied standard | 08, 12, 22, 58, 66, 67, 73 |
 | 85.THM1–6, CEX1–4 ✓L | surprise-driven reconceiving is lexicographic learning; unsurprised reconceiving is learning under no fixed rank; awareness not definable from plausibility; overlap of wills is intensional; agreement-that is not | 25, 60, 63, 70 |
 | 84.THM0–1, CEX1–4 ✓L | overlap under a uniform encoding generates sameness, coincidence, fit, covenant consistency; sameness and fit do not generate overlap; role wills do not generate a shared will | 00, 01, 09, 12, 82 |
 | 81 disclosure_breaks_criteria ✓L (83.REV1) | after disclosure, memory and causal links admit both identifications; without it, only one | 81 |
@@ -163,7 +165,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 591 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 627 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -200,6 +202,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | WillShape | 82.THM1–5, 82.CEX1–4 |
 | PrimarySense | 84.THM0–1, 84.CEX1–4 |
 | Reconceive | 85.THM1–6, 85.CEX1–4 |
+| UnityLink | 86.THM1–5, 86.CEX1–5 |
+| Directed | 87.THM1–3, 87.CEX1–5 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

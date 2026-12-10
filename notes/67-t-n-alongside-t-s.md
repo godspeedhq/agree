@@ -100,7 +100,9 @@ modelling choice (§4).
 **67.THM3 (`dilemma`) [general].** If i promised, has an independent obligation ψ, and no available
 act guarantees both, then on the dilemma reading every available act violates some obligation. ✓L
 
-**67.THM4 (`valid_ts`, `promise_without_entitlement`) [general; model].**
+**67.THM4 (`valid_ts`, `promise_without_entitlement`) [general; model].** *[REV 87.CEX5: in this
+witness the promisor stays bound (content ∈ obl) while not entitling, so correlativity fails under the
+priority reading unless it also voids the obligation; 87.Q3.]*
 - *Priority reading:* a commitment is valid iff some available act keeps it while meeting every
   independent obligation.
 - Under T_S, validity is "promised and keepable".
@@ -192,9 +194,12 @@ differ on whether violation is inevitable, and on whether j was entitled.
 - **67.OPEN1 (reductive T_N).** *([REV] answered for the anchoring role in 75: a determinate rule is never neutral.)* Which fixed rules from existing structure (wills, evaluations,
   capabilities) yield independent obligations with reasonable properties? Is there an impossibility,
   in the style of 10.THM8, for rules that are neutral, anonymous and always determinate?
-- **67.OPEN2 (entitlement without promise).** Under T_N, what structure gives j an entitlement
+- **67.OPEN2 (entitlement without promise).** *([REV] answered in 87.PHIL3.)* Under T_N, what structure gives j an entitlement
   against i that i never granted? Is it the same component as i's independent obligation, read as
   directed (a correlative), or a further one?
 - **67.OPEN3 (many parties).** *([REV] answered in 72: it is agreement's local-vs-collective question; scope, not source, decides.)* With many parties, independent obligations to different parties can
   conflict among themselves. Characterise when a family of independent obligations is jointly
   satisfiable (cf. 58.THM7, 41 for the local-vs-collective form).
+
+*[REV 86.ARG1: "T_N" here means independent obligation, T_N(obl). 08.ARG6's T_N is objective good,
+T_N(good). They are different components; see 86.]*

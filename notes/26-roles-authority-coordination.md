@@ -239,7 +239,8 @@ is simply not needed for anything defined so far.
 
 ## 8. Open questions
 
-- **26.OPEN1** Is responsibility derivable without "owed to"? That is, is directedness itself a
+- **26.OPEN1** *([REV] answered in 87: under T_S, commitment plus an addressee map; under T_N(obl),
+  a direction datum.)* Is responsibility derivable without "owed to"? That is, is directedness itself a
   relation of commitment, or a further primitive?
 - **26.OPEN2** If the group must form a joint evaluation, which of Arrow's escape routes fit the
   investigation's constraints? Candidates are restricted domains (single-peakedness), cardinal

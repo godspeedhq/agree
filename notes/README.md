@@ -130,6 +130,8 @@ refer back precisely.
 - [83 — Ninth audit (stages 73–82)](83-ninth-audit.md)
 - [84 — Is there one primary sense of "agree"?](84-one-primary-sense.md)
 - [85 — Coming to see a new possibility; contents finer than possibilities](85-reconceiving-and-fine-content.md)
+- [86 — Are patterns in acts enough for covenant? Do unity, love and covenant need T_N?](86-patterns-links-and-t-n.md)
+- [87 — Must act types be shared? Is "owed to" a primitive?](87-act-types-and-direction.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -105,6 +105,8 @@ construction, and
 the commitment it creates is the change of will that follows. Under **T_N**, an entitlement could
 exist with no promise. Then a new primitive (P7, objective good or right) is needed (08.OPEN6,
 29.OPEN1). **The fork stays open.**
+*[REV 87.PHIL2: "not a new primitive" holds only if act types carry addressees; the addressee is
+not recoverable from beneficiaries (87.CEX2).]*
 
 **60.REV1 (of 59.OPEN6, answered in part).** "Commitment" (self-consistency) and "covenant" (making
 another's reliance safe, 05.DEF6) separate as follows:
