@@ -113,6 +113,11 @@ import Agree
 #print axioms Agree.PBelief.cells_split
 #print axioms Agree.PBelief.not_pbel_of_low
 #print axioms Agree.PBelief.no_interdependentP_general
+#print axioms Agree.Perfections.thm8
+#print axioms Agree.Perfections.rA
+#print axioms Agree.Perfections.models
+#print axioms Agree.Perfections.m3
+#print axioms Agree.Perfections.legitimacy_independent
 #print axioms Agree.padoa
 #print axioms Agree.not_definable_of_pair
 #print axioms Agree.threshold_upward
