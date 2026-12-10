@@ -213,7 +213,7 @@ is the act-level counterpart of 27.THM4 (distributed knowledge exceeds every mem
 
 - **32.OPEN1** Formalise 14.DEF1 and prove that `DTree` is equivalent to its discrete, finite-history
   trees.
-- **32.OPEN2** Is there a **robust** realisability, one that holds whatever nature does, and does IA
+- *(Answered in 38.THM1.)* **32.OPEN2** Is there a **robust** realisability, one that holds whatever nature does, and does IA
   at every node characterise it exactly when nature is present? (Conjecture: yes, if robust means
   that every history that follows the profile's cells stays inside them. Not checked.)
 - **32.OPEN3** With limit moments (14.OPEN1), does NC force the nature case, and so separate

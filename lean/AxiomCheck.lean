@@ -111,3 +111,7 @@ import Agree
 #print axioms Agree.DTree.viable_iff_allRealisable
 #print axioms Agree.DTree.viable_iff_iaAll_of_noNature
 #print axioms Agree.DTree.natureRescue_viable_not_iaAll
+#print axioms Agree.DTree.allRobust_of_iaAll
+#print axioms Agree.DTree.iaAll_of_allRobust
+#print axioms Agree.DTree.allRobust_iff_iaAll
+#print axioms Agree.DTree.natureRescue_not_robust

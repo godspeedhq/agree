@@ -363,6 +363,47 @@ theorem natureRescue_viable_not_iaAll :
   simp at h1 h0
   simp [h1] at h0
 
+/-- 38.DEF1 (robust realisation): the profile's cells are jointly possible at every node it reaches,
+and **every** successor nature may pick within them leads on to a robust realisation. -/
+def RobustReal : (t : DTree N) → (∀ i, Strat i t) → Prop
+  | leaf, _ => True
+  | node _ _ c next, σ =>
+      (∃ s, ∀ i, c i s = (σ i).1) ∧
+        ∀ s, (∀ i, c i s = (σ i).1) → RobustReal (next s) (fun i => (σ i).2 s)
+
+/-- Every profile is robustly realised: the agents can carry out any plan, whatever nature does. -/
+def AllRobust (t : DTree N) : Prop := ∀ σ : ∀ i, Strat i t, RobustReal t σ
+
+/-- 38.THM1(a): IA at every node gives robust realisation of every profile. -/
+theorem allRobust_of_iaAll : ∀ t : DTree N, IAAll t → AllRobust t
+  | leaf, _ => fun _ => trivial
+  | node S C c next, ⟨hs, hn⟩ => by
+      intro σ
+      obtain ⟨s, hsk⟩ := hs (fun i => (σ i).1)
+      exact ⟨⟨s, fun i => congrFun hsk i⟩,
+        fun s' _ => allRobust_of_iaAll (next s') (hn s') (fun i => (σ i).2 s')⟩
+
+/-- 38.THM1(b): in well-formed trees, robust realisation of every profile requires IA at every node.
+So `AllRobust ↔ IAAll`, with or without nature (32.OPEN2 answered). -/
+theorem iaAll_of_allRobust : ∀ t : DTree N, WellFormed t → AllRobust t → IAAll t
+  | leaf, _, _ => trivial
+  | node S C c next, ⟨hC, hn⟩, hall => by
+      classical
+      have dflt : ∀ i s, Strat i (next s) := fun i s => (strat_nonempty i (next s) (hn s)).some
+      refine ⟨fun k => ?_, fun s => ?_⟩
+      · obtain ⟨⟨s, hsk⟩, _⟩ := hall (fun i => (k i, dflt i))
+        exact ⟨s, funext hsk⟩
+      · refine iaAll_of_allRobust (next s) (hn s) (fun τ => ?_)
+        have h := (hall (fun i => (c i s, Function.update (dflt i) s (τ i)))).2 s (fun _ => rfl)
+        simpa using h
+
+theorem allRobust_iff_iaAll (t : DTree N) (hw : WellFormed t) : AllRobust t ↔ IAAll t :=
+  ⟨iaAll_of_allRobust t hw, allRobust_of_iaAll t⟩
+
+/-- In `natureRescue`, every profile is realised by some history, but not robustly. -/
+theorem natureRescue_not_robust : ¬ AllRobust natureRescue := fun h =>
+  natureRescue_viable_not_iaAll.2.2 (iaAll_of_allRobust _ natureRescue_viable_not_iaAll.1 h)
+
 end DTree
 
 end Agree

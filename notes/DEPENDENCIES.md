@@ -81,6 +81,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 36.THM1 ✓L | conditioning graphs: strongly connected ⇒ coincidence and common knowledge | P3, P4a |
 | 33.THM3–4 ✓L | interdependent knowledge-conditioned intentions coincide, generate common knowledge, and include the empty solution | P3, P4a |
 | 35.THM1–3 ✓L | belief conditioning: common belief wherever all intend (given self-belief); coincidence fails | P3 (belief, KD45), P4a |
+| 38.THM1 ✓L | every plan robustly achievable ⇔ IA at every node (with or without nature) | P1a, P2, A12 |
 | 32.THM1–2 ✓L | realisable ⇔ viable; viable ⇔ IA everywhere iff no nature | P1a, P2, A12 |
 | 15.THM1 ✓L | necessary co-determination under a product (non-empty strategy sets) | P1a, P2, kernels |
 | 15.THM2 ✓L (restatement) | under IA, necessary agreement in act = non-interference | P1a, P2, A3 |
@@ -121,7 +122,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 112 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 116 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -138,7 +139,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Outcome | 37.THM1–2 |
 | Belief | 33.THM1 for monotone operators (35.THM0), 35.THM1–3 |
 | Common | 33.THM1–5, boundary at n = 0; 36.THM1 |
-| Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1 |
+| Tree | 14.THM1, NC as factorisation (32.THM0), 14.THM2, 14.THM4–6, 15.THM1–2, 32.THM1–3, 32.CEX1, 38.THM1 |
 
 Run `python -I scripts/axiom_report.py` in `lean/` for the per-theorem axiom list (constructive or
 classical; see the caveat in `lean/README.md`).

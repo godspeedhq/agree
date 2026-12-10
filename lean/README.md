@@ -107,6 +107,7 @@ The plain-language reading of each result is in the right-hand column.
 | `interdependentB_needs_self_belief` | 35.THM3 | Without believing one's own willingness, even mutual belief can fail. |
 | `graph_edge_subset`, `graph_reach_subset`, `graph_strongly_connected_ck` | 36.THM1 | Parties need not each wait on everyone: if the chain of "I'll come if I know you're coming" links everyone to everyone, it is all-or-none and common knowledge. |
 | `sel_exec`, `fac_exec`, `five_combinations`, `exec_iff_of_fits` | 37.THM1–2, **corrects 26.THM1** | Choosing among agreed outcomes, or making the difference to whether the agreement is met, both count as carrying it out. When the outcome fits, those are the only ways of carrying it out. |
+| `allRobust_of_iaAll`, `iaAll_of_allRobust`, `allRobust_iff_iaAll`, `natureRescue_not_robust` | 38.THM1 | Every plan can be carried out whatever chance does exactly when, at every moment, any combination of choices is possible. |
 | `symmetric_but_disjoint` | **counterexample to 23.THM1 as written** | "Each wants the cake for themselves" is perfectly symmetric, yet the two have no will in common. |
 
 ## Discrepancies between the notes and the formalisation
