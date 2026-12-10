@@ -29,3 +29,4 @@ import Agree.Embedding
 import Agree.Limits
 import Agree.Trust
 import Agree.Obligation
+import Agree.Bridges

@@ -112,6 +112,7 @@ refer back precisely.
 - [65 — Rings of conditional covenants](65-rings-of-covenants.md)
 - [66 — Networks of conditional covenants](66-networks-of-covenants.md)
 - [67 — Obligations not created by commitment (T_N alongside T_S)](67-t-n-alongside-t-s.md)
+- [68 — The layers of the theory, and checking that they compose](68-layers-of-the-theory.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

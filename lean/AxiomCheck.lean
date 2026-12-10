@@ -11,6 +11,11 @@ import Agree
 #print axioms Agree.closed_intervals_meet
 #print axioms Agree.open_intervals_fail
 #print axioms Agree.closed_halflines_fail
+#print axioms Agree.Bridges.normative_knows_eq
+#print axioms Agree.Bridges.commitment_agr_eq
+#print axioms Agree.Bridges.no_knowledge_of_free_choice_core
+#print axioms Agree.Bridges.covenant_endures_core
+#print axioms Agree.Bridges.ts_network
 #print axioms Agree.Commitment.nonNarrowing_mono
 #print axioms Agree.Commitment.covenant_endures
 #print axioms Agree.Commitment.end_needs_narrowing

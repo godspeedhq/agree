@@ -148,7 +148,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 272 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 277 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -170,6 +170,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
 | Normative | 60.THM1–9, 65.THM1–3, 66.THM1–2 |
 | Obligation | 67.THM1–6, 67.CEX1 |
+| Bridges | 68.THM2 (extension notions = core notions) |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |
@@ -232,6 +233,9 @@ classical; see the caveat in `lean/README.md`).
 - Forgiveness and the moral side of restoration: **deferred**.
 
 ## 10. Is there a small, stable core?
+
+*Since 68: the layers (foundational, derived, optional extension, specialised model, philosophical)
+are in 68.DEF1. `lean/scripts/layer_check.py` checks that no module imports from a higher layer.*
 
 **Not declared.** The evidence currently supports the following:
 - at least **five irreducible roles** (P1a/b, P2, P3, P4a, P4b), each backed by separating pairs;
