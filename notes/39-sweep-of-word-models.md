@@ -207,6 +207,8 @@ acts. ∎
 - (M3) ⇒ (M5), at one level. A but-for source of alignment has an alternative cell, with the others
   as they were, containing a history where alignment fails. That history passes through m.
 
+*(**[REV] 45.REV1.** Also M5 ⇒ M1, missed here.)*
+
 **39.REV8 (of 30.THM3).** "Pairwise independent" is withdrawn for (M4, M1) and (M3, M5). The other
 pairs stay **sketched**.
 

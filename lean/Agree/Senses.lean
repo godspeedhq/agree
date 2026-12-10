@@ -108,5 +108,57 @@ theorem model_provisos (l e a o r : Bool) (he : e = true → l = true) :
   refine ⟨fun p hp => ?_, by simp [Avail, model]⟩
   cases e <;> cases l <;> simp_all [model]
 
+/-! ### 45: the readings of "meaningful agreement" (30.DEF2) -/
+
+/-- (M1) informative: the actual agreement set is not everything. -/
+def M1 : Prop := ∃ x : Bool, ¬ (M.Li x = true ∧ M.Lj x = true)
+/-- (M2) evidence: an observer cannot rule out a misaligned profile. -/
+def M2 : Prop := Epistemic M
+/-- (M3) achievement: the actual history fits and some party could have broken it. -/
+def M3 : Prop := Fits M false false false ∧ Agentive M
+/-- (M4) cost: some party's will excludes an outcome at the top of its evaluation. -/
+def M4 : Prop := ∃ x : Bool, M.topI false x = true ∧ M.Li x = false
+/-- (M5) contingent fact: some available history fails fit. -/
+def M5 : Prop := Practical M
+
+instance : Decidable (M1 M) := by unfold M1; infer_instance
+instance : Decidable (M2 M) := by unfold M2; infer_instance
+instance : Decidable (M3 M) := by unfold M3 Fits; infer_instance
+instance : Decidable (M4 M) := by unfold M4; infer_instance
+instance : Decidable (M5 M) := by unfold M5; infer_instance
+
+/-- 45.THM1: the links. (M3) ⇒ (M5) ⇒ (M1) and (M4) ⇒ (M1). -/
+theorem m5_m1 : M5 M → M1 M := fun ⟨_, _, _, _, hn⟩ => ⟨_, hn⟩
+
+theorem m4_m1 : M4 M → M1 M := fun ⟨x, _, hx⟩ => ⟨x, fun h => by simp [hx] at h⟩
+
+theorem m3_m5 (h : Avail M false false false) : M3 M → M5 M :=
+  fun ⟨_, ha⟩ => agentive_practical M h ha
+
+/-- A second family: `m` makes the actual wills exclude `false`, `c` puts `false` at the top of i's
+evaluation. -/
+def model₂ (m e a o c : Bool) : Model where
+  adm := p₀ :: (if e then [pₘ] else [])
+  epi := p₀ :: (if e then [pₘ] else [])
+  Li := fun x => x || !m
+  Lj := fun x => x || !m
+  avN n := !n || (o && !a)
+  avI c := !c || a
+  avJ d := !d
+  out n c _ := !n && !c
+  topI _ := fun x => if c then !x else x
+  topJ _ := fun x => x
+
+/-- 45.THM2: every combination of (M1)–(M5) that respects 45.THM1 occurs: (M2) is free, and the
+others form 7 patterns, so 14 combinations. -/
+theorem readings_combinations :
+    ∀ m e a o c : Bool, (a = true → o = true) → (o = true → m = true) → (c = true → m = true) →
+      ((M1 (model₂ m e a o c) ↔ m = true) ∧
+       (M2 (model₂ m e a o c) ↔ e = true) ∧
+       (M3 (model₂ m e a o c) ↔ a = true) ∧
+       (M4 (model₂ m e a o c) ↔ c = true) ∧
+       (M5 (model₂ m e a o c) ↔ o = true)) := by
+  decide
+
 end Senses
 end Agree

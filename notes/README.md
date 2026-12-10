@@ -89,6 +89,7 @@ refer back precisely.
 - [42 — Yes-or-no wills suffice](42-yes-or-no-suffices.md)
 - [43 — Genuine joint agreement without common knowledge, built](43-the-repaired-table.md)
 - [44 — The senses of "disagreement was possible", rebuilt by level](44-senses-by-level.md)
+- [45 — The readings of "meaningful agreement", rebuilt](45-meaningful-rebuilt.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

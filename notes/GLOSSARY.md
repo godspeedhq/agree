@@ -345,6 +345,8 @@ proposition. Agr_test: equal reports. GE and GK: collective existence and consis
 
 **Clique gap** [41] — A set of parties every two of whom share a group, with no group containing them all. One of the two ways a pattern fails to be tree-like.
 
+**Meaningful as exclusion / as news** [45] — The two families of readings of "meaningful agreement": what it rules out (M1, M3, M4, M5) and what it tells an observer (M2).
+
 **Interdependent intentions** [33] — Each party intends exactly when willing and knowing that the others intend. They coincide and generate common knowledge (33.THM3); "nobody intends" always also satisfies them (33.THM4).
 
 **Transparent (event)** [33] — Whenever it holds, everyone knows it holds. Equivalent to being common knowledge whenever it holds (33.THM1). A *public event* is one equal to its own mutual knowledge.

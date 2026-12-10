@@ -139,7 +139,7 @@ counterexample. Other rows need repair; see 39 §4. **Rebuilt in 44.THM1–2, ma
   will*: preferences outside the will. It does not need any possible will disagreement (29.THM2).
 - (M5) needs **alternative outcome**, by definition.
 
-*(**[REV] 39.REV8.** Not for (M4, M1) or (M3, M5): M4 ⇒ M1 and M3 ⇒ M5.)*
+*(**[REV] 39.REV8, 45.REV1.** Not independent: M3 ⇒ M5 ⇒ M1 and M4 ⇒ M1; all other patterns occur (45.THM2, machine-checked).)*
 Moreover, the readings are pairwise independent: for each pair, a model satisfies one and not the
 other, using the rows of THM2. *(This independence claim is sketched, not exhibited pair by pair; same
 caveat as 31.REV3.)*

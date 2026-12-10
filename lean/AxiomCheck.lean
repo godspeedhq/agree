@@ -121,6 +121,10 @@ import Agree
 #print axioms Agree.Senses.agentive_practical
 #print axioms Agree.Senses.all_combinations
 #print axioms Agree.Senses.model_provisos
+#print axioms Agree.Senses.m5_m1
+#print axioms Agree.Senses.m4_m1
+#print axioms Agree.Senses.m3_m5
+#print axioms Agree.Senses.readings_combinations
 #print axioms Agree.Moment.ia_iff
 #print axioms Agree.Moment.nc_iff_factors
 #print axioms Agree.Moment.butFor_defined

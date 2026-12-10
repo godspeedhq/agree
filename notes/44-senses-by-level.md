@@ -91,5 +91,5 @@ in the source material is not a question this mathematics settles.
 
 ## 4. Open questions
 
-- **44.OPEN1** The same rebuild for 30.THM3's readings (M1)–(M5), with the two links of 39.THM4. The
+- *(Answered in 45.)* **44.OPEN1** The same rebuild for 30.THM3's readings (M1)–(M5), with the two links of 39.THM4. The
   model of THM2 should extend with evaluations-versus-wills (M4) and but-for sources (M3).
