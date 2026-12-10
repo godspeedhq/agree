@@ -63,6 +63,7 @@ refer back precisely.
 - [16 — Genuine joint agreement, tested](16-genuine-joint-agreement-tested.md)
 - [17 — Shared and individual wills together; membership; overlapping wholes](17-shared-and-individual-wills.md)
 - [18 — Second audit: the core after stages 09–17](18-second-audit.md)
+- [19 — The joint-content fork](19-the-joint-content-fork.md)
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
 a leader is treated as a special case, not as the definition. **Refined in stage 10:** neither

@@ -229,6 +229,14 @@ favouring it. Tie-breaking is not a problem that comes from plurality.
 **Acyclic pattern of overlaps** [18] — Sub-groups whose overlaps form no loop, for example AB, BC, CD
 but not AB, BC, AC. For such patterns, shared wills that agree on every overlap always combine.
 
+**We-attitude; joint content** [12, 19] — An individual's will about the group ("I will that we go
+to the beach"). If such attitudes are allowed, and two further choices are made, the individual-first
+and shared-first theories say the same things in different words (19.THM4).
+
+**JC, JO, DW** [19] — The three choices that decide whether "one will" differs from individual wills.
+JC: may attitudes be about us? JO: does choosing together count as choosing for oneself? DW: is a
+disagreement about "our" will a disagreement of will, or a mistake?
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).

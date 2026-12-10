@@ -105,6 +105,8 @@ None is decided. Several have now been shown to be **one choice in several disgu
 - whether joint change rules reduce (12.THM7);
 - where the boundary between manipulation and shared will falls (16.ARG1).
 
+*(Refined and proved in the form 19.THM4.)*
+
 **18.CONJ1.** *The joint-content choice is a single underlying fork.* Every distinction between the
 individual-first and shared-first foundations found so far disappears if individual attitudes may take
 joint content and joint origination counts as one's own, and persists otherwise. Status: conjecture.
