@@ -104,7 +104,7 @@ under it. (a)–(c) list the ways it can fail. ∎
 ## 3. Relations among the five senses
 
 *(**[REV] 39.REV6–7.** Row "each of the other four ⇒ logical ✔" is false across levels: 30.PHIL2 is a
-counterexample. Other rows need repair; see 39 §4.)*
+counterexample. Other rows need repair; see 39 §4. **Rebuilt in 44.THM1–2, machine-checked.**)*
 
 **30.THM2 (independence) [model per row].**
 

@@ -117,6 +117,10 @@ import Agree
 #print axioms Agree.no_discretion_on_singletons
 #print axioms Agree.assignments_swap_closed
 #print axioms Agree.no_assignment_swap_fixed
+#print axioms Agree.Senses.epistemic_logical
+#print axioms Agree.Senses.agentive_practical
+#print axioms Agree.Senses.all_combinations
+#print axioms Agree.Senses.model_provisos
 #print axioms Agree.Moment.ia_iff
 #print axioms Agree.Moment.nc_iff_factors
 #print axioms Agree.Moment.butFor_defined
