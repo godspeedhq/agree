@@ -41,7 +41,7 @@ One error in my previous report to the user is corrected: **22** local commits a
 
 ## 1. Scope
 
-Audited: stages 09–23 (the commits `1462f1a` to `8f56128`) together with the root README. Stages
+Audited: stages 09–23 (the commits `8db4471` to `2fabc36`) together with the root README. Stages
 00–08 were audited in stage 08 and are re-checked here only where later stages depend on them.
 
 ## 2. Findings from the formalisation
