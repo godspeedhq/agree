@@ -99,6 +99,6 @@ compliant non-empty wills forces all wills to its outcome. ✓L
 - **Non-vacuity:** a non-neutral determinate standard exists (any constant rule). A neutral
   set-valued standard exists (`agreementSet`, 26.THM2).
 
-**75.OPEN1.** Partial neutrality: rules neutral only among outcomes some party distinguishes. Is the
+**75.OPEN1.** *([REV] answered in 76.THM3.)* Partial neutrality: rules neutral only among outcomes some party distinguishes. Is the
 residual asymmetry then confined to ties, as 26.THM5's authority was confined to residual
 indeterminacy?

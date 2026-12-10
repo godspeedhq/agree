@@ -141,7 +141,7 @@ GlobalNoNature: **every profile is realised ⇔ IA at every moment ∧ NoBusy.**
 
 - **71.OPEN1.** The exact condition without GlobalNoNature. Conjecture: every profile is realised iff
   each busy final segment can be escaped by nature, with consistent cells below the escape.
-- **71.OPEN2 (68.OPEN2).** Bridge `Tree.lean`'s inductive trees to `Chains.lean`'s partial-order
+- **71.OPEN2 (68.OPEN2).** *([REV] answered in 77.)* Bridge `Tree.lean`'s inductive trees to `Chains.lean`'s partial-order
   trees, so that 32's and 71's theorems read as one theory.
 - **71.DOUBT1.** Prove 62's "robust" wording equivalent to "every good run extends", or record the
   difference.

@@ -107,7 +107,7 @@ This is a description, not a declaration of a stable core (DEPENDENCIES §10 sta
   - `Infinite`'s paths.
 
   Each should either import the core definition or have a bridge lemma.
-- **68.OPEN2 (the tree, twice).** `Tree.lean` uses inductive finite trees; `Limits.lean` uses partial
+- **68.OPEN2 (the tree, twice).** *([REV] answered in 77, given no dead ends.)* `Tree.lean` uses inductive finite trees; `Limits.lean` uses partial
   orders. A bridge showing that the inductive trees embed as partial-order trees satisfying 14.DEF1
   would let 32's theorems and 62's be read as one theory. This connects to the maximal-chain work in
   progress.

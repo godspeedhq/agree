@@ -120,6 +120,8 @@ refer back precisely.
 - [73 — Indwelling, love, grounds, and learning a disposition](73-indwelling-love-grounds-learning.md)
 - [74 — Eighth audit (stages 63–72)](74-eighth-audit.md)
 - [75 — Can obligations be defined from attitudes? (reductive T_N)](75-reductive-t-n.md)
+- [76 — Exactly where an even-handed rule is impossible](76-where-neutrality-fails.md)
+- [77 — One theory of the branching tree](77-one-tree.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

@@ -10,12 +10,12 @@ import pathlib, re, sys
 LAYERS = {
     0: ("foundational", ["Kernel", "Knowledge", "Profiles", "Gluing", "Tree", "Primitives"]),
     1: ("derived", ["Common", "Belief", "Roles", "Identity", "Deference", "Boundaries",
-                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains"]),
+                    "Outcome", "Cyclic", "Embedding", "Infinite", "Limits", "Chains", "NeutralRules"]),
     2: ("optional extension", ["Commitment", "Normative", "Trust", "Obligation", "Threshold", "Reputation", "ObligationFamilies",
                               "Restraint", "Persons", "Indwelling", "ReductiveTN"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
                               "Source", "Witness", "Freedoms", "Unformed"]),
-    4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges"]),
+    4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges", "TreeBridge"]),
 }
 
 def main() -> int:
