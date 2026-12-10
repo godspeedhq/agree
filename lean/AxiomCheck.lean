@@ -35,6 +35,15 @@ import Agree
 #print axioms Agree.Common.coarsest_knowledge_common
 #print axioms Agree.Common.equal_information_common
 #print axioms Agree.Common.nonnested_no_ck
+#print axioms Agree.Cyclic.sumWill_cyl
+#print axioms Agree.Cyclic.sumWill_proj_univ
+#print axioms Agree.Cyclic.clique_locally_consistent
+#print axioms Agree.Cyclic.clique_no_joint
+#print axioms Agree.Cyclic.cycle_no_joint
+#print axioms Agree.Cyclic.stepWill_proj_univ_succ
+#print axioms Agree.Cyclic.stepWill_proj_univ_self
+#print axioms Agree.Cyclic.cycle_locally_consistent
+#print axioms Agree.Cyclic.k43_no_joint
 #print axioms Agree.Deference.deferrer_is_differenceMaker
 #print axioms Agree.Deference.nobody_on_deference_domain
 #print axioms Agree.Deference.leader_by_total_effect

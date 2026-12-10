@@ -237,7 +237,7 @@ order is not the only option.
 
 ## 8. Open questions
 
-- **28.CONJ1** For every cyclic (non-α-acyclic) H, there is a locally consistent (LK) family over H with
+- *(**Proved in 41.THM0**; gadgets machine-checked. The K4^(3) case needs values mod 3.)* **28.CONJ1** For every cyclic (non-α-acyclic) H, there is a locally consistent (LK) family over H with
   ⋂ W_S = ∅. *Status: conjecture.*
   - **Proved for graph cycles of every length k ≥ 3 (28.THM2′, informal proof):** binary choices;
     "equal" on k − 1 edges and "differ" on one. Each relation allows every value for each single

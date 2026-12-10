@@ -78,6 +78,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 14.THM4–6 ✓L | but-for source under IA; no guarantee against a preventer; group agency | P1a, P2 |
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
+| 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
 | 40.THM1 ✓L | anonymous rule + symmetric dependence ⇒ no leader by deference | P4a, rules |
 | 39.THM1 ✓L | deference: direct vs total difference-making | P4a, rules |
 | 39.THM2 ✓L | coarsest information: what it knows is common knowledge | P3 |
@@ -126,7 +127,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 125 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 134 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -137,6 +138,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Roles | 26.THM2(b), 26.THM4, 26.THM5 |
 | Knowledge | factivity, 27.THM1 (with the boundary), 27.THM2, 27.THM3–7 |
 | Gluing | 28.THM1–5, 11.COR1 |
+| Cyclic | 41.THM1–2 (the gadgets for 28.CONJ1) |
 | Restraint | 29.THM2–3 |
 | Boundaries | 31.THM1 (n = 0, 1), 11.THM6 with both boundaries |
 | Freedoms | 21.THM1 in full (34.THM1) |
@@ -159,7 +161,7 @@ classical; see the caveat in `lean/README.md`).
 | 04.CONJ1 | determinate agreement under full deference needs a shared standard or an asymmetry | **refined** by 26.THM6: there are four exits, including lottery and deferral, so the dichotomy is incomplete |
 | 07.CONJ1 | forgiveness is covenant concerning the past | **deferred** by instruction |
 | 18.CONJ1 | the joint-content choice is one fork | refined into JC, JO and DW (19.THM4) and triggers (22.THM1) |
-| 28.CONJ1 | every cyclic pattern admits LK without GE | proved for graph cycles; open in general |
+| 28.CONJ1 | every cyclic pattern admits LK without GE | **proved** (41.THM0): gadgets ✓L, embedding argued, BFMY (a)⇔(b) imported |
 
 ## 8. Counterexamples (principal)
 

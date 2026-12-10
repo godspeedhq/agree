@@ -13,3 +13,4 @@ import Agree.Freedoms
 import Agree.Belief
 import Agree.Outcome
 import Agree.Deference
+import Agree.Cyclic
