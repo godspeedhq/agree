@@ -80,7 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (gadgets ✓L) | LK ⇒ joint outcome for every family ⇔ acyclic | P4ˢ; BFMY (a)⇔(b) imported |
 | 55.THM1 ✓L | partial symmetry allows a leader by deference | 39.DEF1, 40.DEF1 |
-| 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K4b mutual, otherwise free | 11.DEF1 (levels as data) |
+| 54.THM0–2 ✓L | levels K1–K5: K2 ⇒ K1, K2 ⇒ intended, K4a ⇒ intended (56), otherwise free | 11.DEF1 (levels as data) |
 | 53.THM1–2 ✓L | execution without origin is overdetermination (two agents; jointly for more, 56.CEX1) | 08.DEF2, H13 (IA) |
 | 52.THM0–2 ✓L | 06.THM8; perfections and legitimacy tables built | 06.ASM1 (R) |
 | 50.THM1–2 ✓L | infinite path gluing; IA ⇔ realisation on ω-histories | dependent choice |
