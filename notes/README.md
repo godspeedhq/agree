@@ -111,6 +111,7 @@ refer back precisely.
 - [64 — Seventh audit (stages 58–62)](64-seventh-audit.md)
 - [65 — Rings of conditional covenants](65-rings-of-covenants.md)
 - [66 — Networks of conditional covenants](66-networks-of-covenants.md)
+- [67 — Obligations not created by commitment (T_N alongside T_S)](67-t-n-alongside-t-s.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

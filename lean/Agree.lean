@@ -28,3 +28,4 @@ import Agree.Normative
 import Agree.Embedding
 import Agree.Limits
 import Agree.Trust
+import Agree.Obligation

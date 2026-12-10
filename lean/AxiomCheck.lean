@@ -172,6 +172,15 @@ import Agree
 #print axioms Agree.Normative.all_consistent
 #print axioms Agree.Normative.determinate_iff
 #print axioms Agree.Normative.forced_performers
+#print axioms Agree.Obligation.ts_obligations
+#print axioms Agree.Obligation.indep_not_determined
+#print axioms Agree.Obligation.dilemma
+#print axioms Agree.Obligation.valid_ts
+#print axioms Agree.Obligation.promise_without_entitlement
+#print axioms Agree.Obligation.indep_settles
+#print axioms Agree.Obligation.all_indep_settles
+#print axioms Agree.Obligation.determinate_standard_forces
+#print axioms Agree.Obligation.indeterminate_standard
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations

@@ -25,7 +25,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
 | P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6) |
 | P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1); open (25.OPEN1) |
-| P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1) |
+| P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from the rest if present (67.THM2); existence not addressed |
 
 ## 2. Primitive assumptions and standing conditions
 
@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 67.THM1–6 ✓L | T_S as the special case of a T_N model; independent obligations not definable; dilemma vs priority; they settle covenant networks; a determinate shared standard forces agreement | optional extension; bridge principles marked per result |
 | 66.THM1–2 ✓L | any network of conditional covenants: determinate iff no self-supporting group; the forced performers are the least fixed point | 65, 08.THM1 |
 | 65.THM1–3 ✓L | rings of conditional covenants: all or nothing; one breach unravels; one unconditional member fixes all-perform | 60, 33.THM4 |
 | 63.THM1–3 ✓L | restoring expectation after a breach needs a fallible kind; near-perfect standards make one breach decisive; a fallible standard lets a record outweigh it | P3 (plausibility), 60 |
@@ -147,7 +148,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 263 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 272 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -168,6 +169,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Source | 53.THM1–2 (two agents), 56.CEX1 |
 | Levels | 11.THM1 (both clauses), 54.THM1–2 |
 | Normative | 60.THM1–9, 65.THM1–3, 66.THM1–2 |
+| Obligation | 67.THM1–6, 67.CEX1 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

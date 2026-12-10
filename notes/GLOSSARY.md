@@ -334,6 +334,9 @@ restricting oneself so that another can safely rely. The log used one word for b
 Justified: entitled and you know it. Trust: you expect them to perform. Trustworthy: they will in fact
 perform. All four come apart, except that justified implies entitled.
 
+**Independent obligation (T_N)** [67] — An obligation not created by any act of the obliged party. T_S
+is the case where there are none. Representing them is not showing that they exist.
+
 **Self-supporting group** [66] — Conditional promisers each of whom depends on someone else in the
 group. Such a group can collapse together, with no one outside forcing them back. A network is settled
 exactly when it has none.
