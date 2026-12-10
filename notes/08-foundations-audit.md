@@ -314,6 +314,8 @@ Can will be derived from evaluation, as "the set of best outcomes", or "outcomes
 
 Can evaluation be derived from will? No: a set cannot recover a ranking.
 
+*(Resolved in 20.REV1.)*
+
 **08.ARG3.** Two foundations are possible and are preserved (§11):
 - **F-E**: evaluation primitive; will derived as a threshold set. Delegation then means a lowered
   threshold.
@@ -696,6 +698,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 - **08.OPEN3** Are G1–G5 *sufficient* for genuine agreement? Search for a counterexample satisfying all
   five.
 - **08.OPEN4** Re-run 06's independence analysis with genuine agreement in place of compliance.
+- *(08.OPEN5 answered in 20.REV1: both roles are needed, made of one material.)*
 - **08.OPEN5** F-E vs F-W: is there a case only one of them can represent?
 - **08.OPEN6** Do the brief's central questions (unity, love, covenant) require T_N, or can they be
   answered in T_S?

@@ -237,6 +237,15 @@ and shared-first theories say the same things in different words (19.THM4).
 JC: may attitudes be about us? JO: does choosing together count as choosing for oneself? DW: is a
 disagreement about "our" will a disagreement of will, or a mistake?
 
+**Costly restraint vs generous admission** [08, 20] — Costly restraint means willing an option while
+excluding one you prefer, such as keeping a promise you would rather break. Generous admission means
+accepting options you don't rank highest. Only the second can be expressed if a will is just "the
+options ranked high enough".
+
+**Two roles: preference and will** [20] — Preference is what one ranks higher. Will is what one accepts
+and does. A ranking is a nested list of acceptable sets, so both roles are built from the same
+material.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
