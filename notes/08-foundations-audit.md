@@ -685,6 +685,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 
 ## 14. Open questions
 
+- *(08.OPEN1 answered in 14.REV4; P2 amended with act types in 14.REV3; the possibility fork becomes a condition, 14.REV1.)*
 - **08.OPEN1** Check ARG1: do all six possibility primitives reduce to the branching structure without
   loss?
 - *(08.OPEN2: a third option, independent acts with linked wills, in 12.REV2.)*

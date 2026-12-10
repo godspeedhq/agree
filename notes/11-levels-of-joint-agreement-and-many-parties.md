@@ -100,6 +100,8 @@ per the SEP notes on Shared Agency **[REF✓]**, citation only). The "unhelpful 
 
 *Proof:* by definition. ∎
 
+*(K3c restated as commitment to one's component of a group strategy in 14.REV2; 11.OPEN1 answered in 14.ARG2.)*
+
 **11.THM2 (role-support follows from outcome-commitment) [model].** Suppose:
 - K3c holds: each i is committed to x being realised;
 - some j falters, so that x will be realised only if some other party acts to enable j's part;

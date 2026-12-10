@@ -178,6 +178,19 @@ food has diverged. A friend who promised to come and then doesn't has breached.
 will, and the conditions for genuine joint agreement hold. The parties' acts may differ: one sends,
 the other goes.
 
+**Moment; history; choice cell** [14] — A moment is a point in the tree of possible times. A history is
+one complete path through the tree. A choice cell is the bundle of histories still open after an agent
+makes one particular choice at a moment.
+
+**Independence of agents (IA)** [08, 14] — Whatever each agent chooses at a moment, the combination is
+possible. No one's choice makes another's option impossible. *Example:* if Ann can turn left or right
+and Ben can stop or go, all four combinations can happen.
+
+**Act type** [14] — A label saying what kind of act a choice is, so that "the same act at two different
+moments" makes sense.
+
+**Strategy** [14] — A plan: what an agent will choose at each moment it might face.
+
 **Primitive** [all] — A notion taken as given, not defined from others.
 
 **Stit** [08] — "Seeing to it that": a logic of agency in branching time (Belnap, Perloff & Xu 2001).
@@ -202,6 +215,8 @@ a sibling of"). One-directional: a relates to b but not b to a ("is a parent of"
 | f | selection rule: picks one outcome from the agreement set | 09 |
 | wᵢⱼ, π | consensus weight i gives j; effective authority | 09 |
 | W, πᵢ(W), Wᵢ(y) | shared will; projection; conditional expression | 12 |
+| Mom, <, Hₘ | moments, earlier-than, histories through m | 14 |
+| Choiceᵢᵐ, τᵢ, σᵢ | agent i's choice cells at m; act-type labels; a strategy | 14 |
 | u, uᵢ | evaluation: how an agent ranks or scores outcomes | 04 |
 | 𝓛ₜ | the wills an agent considers possible at t | 05 |
 | Next(L), Cap(L) | wills still open after commitments; wills the agent is capable of | 05, 06 |
