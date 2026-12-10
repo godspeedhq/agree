@@ -69,9 +69,35 @@ Which kind of agreement any source text describes is left open.
   meshing subplans and the intention to act "in accordance with and because of" the others'
   intentions. It states **no** common-knowledge condition. That Bratman's shared intention includes
   "common knowledge between us" (Bratman 1993, *Ethics*) is **from memory [REF?]**.
+> **[REV] 33.REV4 (Bratman, read in the original).** Bratman, "Modest Sociality and the Distinctiveness
+> of Intention", draft of 25 Sept 2008 for a Princeton seminar (text extracted from the PDF; published
+> version not checked) **[REF✓, draft]**:
+> - condition **(vii)** is "Common knowledge among the participants of all these conditions";
+> - his reason is that participants "normally know of the fact of the shared intention", so "we need an
+>   element … whose functioning involves such thoughts and knowledge of each about our shared
+>   intention. Here something like a common knowledge condition seems apt, **at least given our primary
+>   interest in sufficient conditions**";
+> - condition **(v)**, "interdependence in the persistence of each person's relevant intentions", is
+>   glossed as: each believes "that for each of us the persistence of his own intention in favor of the
+>   joint activity depends causally and rationally on his continued knowledge that the other also so
+>   intends".
+>
+> Three consequences:
+> 1. Bratman offers common knowledge in a **sufficient** condition, not as necessary. So 31.ARG2's
+>    "the concept requires it" overstated him.
+> 2. His reason is **transparency** (33.THM1).
+> 3. His (v), read as a condition on the intentions themselves, **is** 33.DEF2. By 33.THM3, common
+>    knowledge that all intend then follows from (v), and (vii) is redundant **for the intentions**. It
+>    is not redundant for his other conditions (meshing subplans, responsiveness), which 33.THM3 does not
+>    touch. Caveat: Bratman states (v) as something each **believes** about the dependence, not as the
+>    dependence itself. On that reading 35 (belief) applies, not 33.
+
 - **Gilbert.** Shared activity starts "only when each individual openly expresses a readiness to be
   jointly committed" (SEP "Shared Agency" **[REF✓ via SEP]**). The phrase "in conditions of common
-  knowledge" was **not** found there [REF?].
+  knowledge" was **not** found there [REF?]. *(33.REV5: the NDPR review of Gilbert's* Joint Commitment
+  *(2013) reports that she holds "the offering of these expressions, in conditions of common knowledge"
+  suffices for joint commitment, with common knowledge read loosely as "out in the open" **[REF✓ via
+  review]**. "Out in the open" is the public-event reading of 33.ARG2.)*
 - **Velleman** (as reported in SEP "Shared Agency"): with interdependent conditional intentions, "If
   each intention is conditioned on the other, it's just as reasonable to refrain from acting." The
   original was not read.
@@ -229,4 +255,4 @@ claimed.**
   intentions still generate common belief, and do they still coincide?
 - **33.OPEN2** With probabilistic conditioning (Monderer & Samet's common p-belief), does THM4's
   multiplicity persist, and does the e-mail game (Rubinstein) select the empty solution?
-- **33.OPEN3** Read Bratman 1993 and Gilbert in the original to settle the two [REF?] items of §1.
+- *(Partly answered: Bratman 2008 draft read, 33.REV4; Gilbert via review, 33.REV5.)* **33.OPEN3** Read Bratman 1993 and Gilbert in the original to settle the two [REF?] items of §1.
