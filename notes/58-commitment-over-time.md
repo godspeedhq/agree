@@ -23,10 +23,12 @@ Five things follow or are shown:
      acts the same.
    - Agreement can last without anyone being committed in this sense: both may keep one agreed
      outcome while dropping others.
-5. **Agreement can be secured without any fixed anchor.** Two parties can each limit themselves to a
-   few possible wills so that any will of one overlaps any will of the other. Agreement then lasts,
-   however each changes, without coordinating. Yet there is no single outcome that stays acceptable
-   throughout.
+5. **Agreement can be secured without a fixed common outcome.** Two parties can each limit themselves
+   to a few possible wills so that any will of one overlaps any will of the other. Agreement then
+   lasts, however each changes, without coordinating. Yet no outcome is **guaranteed in advance** to
+   stay acceptable. *(Corrected in 64.REV1: an earlier wording said "no single outcome stays
+   acceptable", which is false for particular trajectories. "Anchor" in this stage is renamed
+   "fixed common outcome", since 08 uses "anchor" in another sense.)*
 
    A single **act** relied on by another is different. To be safe in every case, it must fall in
    every will the other might hold, so it needs a common point (05.THM1).
@@ -82,7 +84,8 @@ is not committed (05.REM1).
   neither is non-narrowing.
 
 So:
-- the covenant (Rel₂, read as K3a) gives lasting agreement **of wills** (THM1);
+- the covenant (Rel₂, read as K3a, a **stipulated** reading, as with K3b in 56.REV1) gives lasting
+  agreement **of wills** (THM1);
 - it does not give agreement of acts (M7);
 - lasting agreement does not need it (new row).
 
@@ -107,8 +110,9 @@ Anchoring is necessary when something must be **done** on the strength of the ag
 wills are known: a deferrer's act, a booking (05.THM1). It is not necessary for the wills to keep
 agreeing.
 
-This refines 05.ARG1 ("commitment or disclosure"). For agreement of wills, a third route exists: a
-mutual restriction of possible futures, with no fixed point.
+This refines 05.ARG1 ("commitment or disclosure"). For agreement **of wills** (not for a deferrer's
+act, which 05.ARG1 concerned), a third route exists: a mutual restriction of possible futures, with
+no fixed point. It is itself a form of self-restriction (05.DEF6). *(Scope added in 64.REV1.)*
 
 **58.ARG2 (relation to 08.THM1).** 08.THM1 says pure mutual reference leaves content undetermined, so
 content needs an anchor. THM5 is about something else: **persistence** of overlap, not

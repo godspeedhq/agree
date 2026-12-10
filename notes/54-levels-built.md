@@ -93,7 +93,7 @@ normative and is built in 58.)*
 | Table | Stage | Outcome |
 |---|---|---|
 | 06.CEX1–2 | 52 | built; strengthened (rational agents) |
-| 06.CEX3 | 54 | **argued, not built**; Rel₂ read as K3b is a stipulation (56.REV1) |
+| 06.CEX3 | 54 | **argued, not built**; Rel₂ read as K3b is a stipulation (56.REV1). *[REV] built over time in 58 (Rel₂ read as K3a, also a stipulation)* |
 | 08.CEX1 | 53 | corrected: execution without origin is overdetermination |
 | 08.CEX2 | 39 | withdrawn (G4 ⇒ G1); no model needed |
 | 09.CEX2 | 48 | corrected and built |

@@ -12,11 +12,13 @@ forever (50). Now allow a moment **after** infinitely many steps: a "limit momen
 **The question (32.OPEN3):** can limit moments create branching that no one chooses, even when no
 chance move was put in?
 
-**The answer: yes, but only in one situation.** That situation is when two histories go on together
+**The answer: yes, in one situation** *(proved on paper and refereed, for well-ordered histories;
+64.REV4)*. That situation is when two histories go on together
 through infinitely many steps and then part with **no last moment in common**. Then the rule "no one
 can choose between histories that haven't yet parted" (NC) forbids every agent from separating them,
 so the split is made by no one. This is exactly the kind of "nature" stage 32 found makes planning
-fragile. Where every infinite run has a single limit after it, nothing changes.
+fragile. For well-ordered histories where every infinite run has a single limit after it, nothing changes
+(62.COR1). In dense time other failures remain, as with the busy chooser below.
 
 *Example.* Two travellers walk together along an endless path and arrive at one of two towns that
 lie "beyond" the path. There was never a last fork where anyone chose the town. If each town has its own
@@ -48,7 +50,7 @@ arrangements, plans that work in one town may fail in the other, and no one coul
 - If h, h′ are a limit split, then NC forces every agent's cells to agree on h and h′ at every common
   moment.
 - If h ∩ h′ has a maximum m, NC permits separating them at m: "undivided at m" is an equivalence
-  relation.
+  relation (paper; not in `Limits.lean`).
 - So limit splits are exactly the branchings NC hands to no one. ✓L (both halves of the local facts)
 
 **62.THM2 [general].**
@@ -99,8 +101,9 @@ every moment.
   NC, not THM1.)*
 - So h passes through m and lies in ⋂k = ∅, a contradiction.
 
-Global NoNature = local NoNature + no limit splits. So THM4 says: **without limit splits, 32.THM2
-survives.**
+Global NoNature implies local NoNature and no limit splits. The converse needs moments to have
+immediate successors, e.g. well-ordered histories. In dense time local NoNature can be vacuous
+(64.REV4). So THM4 says: **for well-ordered histories without limit splits, 32.THM2 survives.**
 
 **62.COR1.** For well-ordered histories with global NoNature: every profile realised ⇔ every profile
 robustly realised ⇔ IA at every moment. This is the exact analogue of 32.THM2 / 38.THM1. The **only**

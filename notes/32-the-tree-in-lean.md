@@ -216,5 +216,6 @@ is the act-level counterpart of 27.THM4 (distributed knowledge exceeds every mem
 - *(Answered in 38.THM1.)* **32.OPEN2** Is there a **robust** realisability, one that holds whatever nature does, and does IA
   at every node characterise it exactly when nature is present? (Conjecture: yes, if robust means
   that every history that follows the profile's cells stays inside them. Not checked.)
-- **32.OPEN3** *([REV] answered in 62: yes, exactly when limit splits exist)* With limit moments (14.OPEN1), does NC force the nature case, and so separate
+- **32.OPEN3** *([REV] answered in 62, on paper and refereed: limit moments produce uncontrolled branching exactly
+when limit splits exist; calling that branching "nature" extends 32's definition)* With limit moments (14.OPEN1), does NC force the nature case, and so separate
   alternative action from logical possibility even in trees with no explicit nature?

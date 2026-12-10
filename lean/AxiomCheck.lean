@@ -164,6 +164,10 @@ import Agree
 #print axioms Agree.Normative.breach_changes_relationship
 #print axioms Agree.Normative.expectation_needs_knowledge
 #print axioms Agree.Normative.breach_consequences
+#print axioms Agree.Normative.ring_const
+#print axioms Agree.Normative.ring_all_or_nothing
+#print axioms Agree.Normative.breach_unravels
+#print axioms Agree.Normative.ring_unconditional
 #print axioms Agree.Outcome.sel_exec
 #print axioms Agree.Outcome.fac_exec
 #print axioms Agree.Outcome.five_combinations

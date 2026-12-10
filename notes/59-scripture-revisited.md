@@ -23,7 +23,8 @@ fits** ([PHIL]). Nothing is a theological claim. No passage is a premise.
   of my Father."
 - The Spirit "shall not speak of himself; but whatsoever he shall hear" (16:13), and "shall testify"
   (15:26). This has the shape of testimony (27).
-- Glory is "given" without being lost (17:22, 24). This has the shape of a non-exclusive good (02.THM4).
+- Glory is "given" (17:22, 24). Read as given **without being lost**, which is an inference the
+  verse does not state (64.REV2), it has the shape of a non-exclusive good (02.THM4).
 
 **What the framework lost or never had:**
 - **Love.** The texts name it constantly. They present it as the **ground** of giving ("loveth the
@@ -68,7 +69,7 @@ justified, is another. This is the distinction between trustworthiness and justi
 the user asked us to keep apart.
 
 *A word that must not be over-read.* Hebrews 6:19 calls hope "an anchor of the soul". Stage 58 used
-"anchor" as a technical term for a fixed common outcome. The coincidence is in English (our word was
+"anchor" as a technical term for a fixed common outcome (renamed in 64). The coincidence is in English (our word was
 chosen before this verse was read). Nothing is drawn from it.
 
 ---
@@ -102,11 +103,18 @@ God and people (Heb 6:13–20, Titus 1:2, 2 Tim 2:13, 1 John 4:9–16, Matt 11:2
 
 **59.LING2 (the Spirit's knowing).**
 - 1 Cor 2:10 ἐραυνᾷ ("searcheth", present active): an activity.
-- 2:11 contrasts οἶδεν (perfect of εἴδω, of the human spirit) with ἔγνωκεν (perfect of γινώσκω, of
-  the Spirit of God).
+- 2:11 *(corrected in 64.REV2)*: in both clauses the verb's subject is "who/no one" (τίς, οὐδείς),
+  and the spirits stand in the "except" clauses.
+  - The verbs depend on the **edition**. Nestle 1904, Westcott–Hort and Tischendorf read οἶδεν …
+    ἔγνωκεν.
+  - The Textus Receptus (Stephanus 1550, Scrivener 1894), behind the KJV, and the Byzantine and
+    Greek Orthodox texts read οἶδεν in **both** clauses (biblehub.com/text/1_corinthians/2-11.htm).
+  - So no contrast is drawn from the verbs. The interlinear pages used in this stage do not name
+    their base text.
 - Rom 8:27: "knoweth (οἶδεν) what is the mind (φρόνημα) of the Spirit, **because** (ὅτι) he maketh
   intercession… according to God (κατὰ Θεόν)". **The Greek has no word for "will" here**; the KJV
-  supplies "the will of". ὅτι can mean "because" or "that". The KJV takes "because"; the choice is
+  supplies "the will of". ὅτι can mean "because" or "that" (general lexicography, not from the fetched pages). The KJV
+  takes "because"; the choice is
   not examined here.
 
 **59.LING3 (love: two verbs, and stated grounds).**
@@ -153,8 +161,10 @@ So the text keeps apart:
 - authorising (commandment received).
 
 This is the three-way distinction of 08.DEF2, as corrected in 53. By 53.THM1, executing without
-originating needs overdetermination. The verse's "no man taketh it" excludes the other party as
-co-guarantor. This is a fit of **shape**. It says nothing about the relationship itself.
+originating needs overdetermination. *(64.REV2: "no man" (οὐδείς) in context refers to others
+generally. Reading it as excluding the Father as co-guarantor is an [PHIL] interpretation, not a
+fit established by the text.)* This is at most a fit of **shape**. It says nothing about the
+relationship itself.
 
 **59.PHIL2 (testimony and disclosure).**
 - 16:13–14 ("whatsoever he shall hear, that shall he speak… he shall receive of mine") and 15:26
@@ -286,8 +296,9 @@ possession (04.LING10). The framework's later stages dropped giving. See §4.
   - (ii) is disclosure (05.ARG1);
   - (iii) matches the anchor list of 09.REV2: an external convention or fact, or one party.
 - "An end of all strife" describes an exit from disagreement by appeal to a guarantor, as in 26.THM6.
-- The structural point that bears on step 2: **reliance is justified only if constancy is made
-  known**. Trustworthiness (i) and justified trust (i + ii) are different.
+- What bears on step 2: the text **distinguishes** constancy from making it known. In 60 "justified
+  reliance requires knowledge" is a **definition** (60.DEF1), not a result drawn from here. It is
+  also arguable: justification might come from evidence without disclosure (64.REV2).
 
 ## 6. Question 4: new questions [OPEN]
 

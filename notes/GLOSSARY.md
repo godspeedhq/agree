@@ -318,9 +318,10 @@ the parties actually land in it. Acting separately is safe only when the agreeab
 **Non-narrowing commitment** [05, 58] — Never withdrawing an outcome one has accepted. If every party
 keeps it, agreement once reached lasts; if agreement ends, someone narrowed.
 
-**Anchor; cross-intersecting covenant** [58] — An anchor is an outcome that stays acceptable to all
-throughout. Agreement of wills can last without one, if each party's possible wills always meet the
-other's. An act relied on in advance needs one.
+**Fixed common outcome; cross-intersecting covenant** [58] — A fixed common outcome is one guaranteed in
+advance to stay acceptable to all. Agreement of wills can last without one, if each party's possible
+wills always meet the other's. An act relied on in advance needs one. (Called "anchor" in 58 before
+64; renamed because **Anchor** [08] means something else.)
 
 **Knowledge of a person** [59] — Knowing someone, as opposed to knowing that something is true. Not
 expressible in the framework, which knows only facts; partly expressible as knowing answers to

@@ -231,7 +231,8 @@ Recorded so that reductions are not over-claimed:
 
 ## 7. Open questions
 
-- *(Answered for ω-histories in 50.THM2; limit moments open.)* **14.OPEN1** *(Sharpened in 32 §5 and 32.OPEN3.)* THM2 assumes finite height and discrete time. For infinite histories, does dependent
+- *(Answered for ω-histories in 50.THM2; for well-ordered histories in 62.THM3, on paper, refereed;
+  fails with limit splits (62.CEX1) and for busy choosers (62.CEX2).)* **14.OPEN1** *(Sharpened in 32 §5 and 32.OPEN3.)* THM2 assumes finite height and discrete time. For infinite histories, does dependent
   choice suffice, or can realisability fail at the limit?
 - **14.OPEN2** Act types: must they be shared between agents (so that "the same act by two agents" makes
   sense, needed for 01's sameness), or only within each agent?

@@ -45,7 +45,8 @@ the committees are locally consistent. But adding the four equations gives 3 × 
 
 ## 1. Statement
 
-**41.THM0 (28.CONJ1 proved) [theorem; gadgets machine-checked (`Cyclic.lean`); embedding argued
+**41.THM0 (28.CONJ1 proved)** *([REV] 61: embedding machine-checked; 61.REV1 adds the ≥ 2-member
+hypothesis and other omissions)* **[theorem; gadgets machine-checked (`Cyclic.lean`); embedding argued
 below; one imported equivalence].** Let H be a hypergraph (a finite set of parties, with groups as
 hyperedges) in which every party lies in some group. If H is not α-acyclic, there is a family of
 finite, non-empty group wills over H that is **locally consistent** (28.DEF1 LK: any two have equal

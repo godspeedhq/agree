@@ -10,7 +10,8 @@ group and still have no outcome acceptable to all. Two small patterns were machi
 of groups, and a ring. The step that **plants** these small patterns inside any larger cyclic arrangement
 was argued in words. That step is now machine-checked, with yes/no choices only.
 
-**So the full statement is now proved in Lean, except for one imported fact.** For any arrangement of
+**So the "only if" direction is now proved in Lean, modulo one imported fact.** Lean has no
+definition of α-acyclicity; the imported fact is stated for finite hypergraphs (64.REV4). For any arrangement of
 overlapping groups that is not tree-like, there are yes/no wills that pass every local check and admit
 no common outcome. The imported fact is the classical theorem (Beeri, Fagin, Maier and Yannakakis)
 that every non-tree-like arrangement contains a chordless cycle or a clique gap.

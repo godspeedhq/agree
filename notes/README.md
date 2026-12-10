@@ -108,6 +108,8 @@ refer back precisely.
 - [61 — The cyclic-pattern embedding, built](61-cyclic-embedding-built.md)
 - [62 — Limit moments](62-limit-moments.md)
 - [63 — Trust from a history of interactions](63-trust-from-history.md)
+- [64 — Seventh audit (stages 58–62)](64-seventh-audit.md)
+- [65 — Rings of conditional covenants](65-rings-of-covenants.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

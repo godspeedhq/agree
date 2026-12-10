@@ -159,9 +159,11 @@ def expectationChanged (sees responsive : Bool) : Bool :=
 releases it, whether or not `j` knows (60.THM3). -/
 def obligationChanged (conditional : Bool) : Bool := conditional && ! actual.1
 
-/-- Agreement of wills (09.DEF1). `j` admits {true}. `i` admitted {false, true}; a breach that also
-**narrows** `i`'s will leaves {false}. -/
-def iWill (narrows : Bool) : Finset Bool := if narrows then {false} else {false, true}
+/-- Agreement of wills (09.DEF1) over the matter "does `i` perform?". Both willed performance
+({true}) before the breach. After an **act-only** breach `i` still wills performance (it failed to
+act on its will); a breach that also changes `i`'s will leaves {false}. *(Repaired in 64: the wills
+are now about performance, and `i` was committed to it.)* -/
+def iWill (narrows : Bool) : Finset Bool := if narrows then {false} else {true}
 def jWill : Finset Bool := {true}
 
 def agreementChanged (narrows : Bool) : Bool :=
@@ -185,7 +187,9 @@ theorem expectation_needs_knowledge (sees responsive : Bool) :
   cases sees <;> cases responsive <;> decide
 
 /-- 60.THM8 (the consequences of a breach come apart): every combination of changes to agreement,
-knowledge, obligation and expectation occurs, subject only to "expectation ⇒ knowledge" (12 of 16). -/
+knowledge, obligation and expectation occurs, subject only to "expectation ⇒ knowledge" (12 of 16).
+*As 64.REV1 records, each consequence is governed by one free parameter, so this independence holds
+by construction; the only derived link is THM7.* -/
 theorem breach_consequences :
     ∀ a k o x : Bool, (x = true → k = true) →
       ∃ narrows sees conditional responsive : Bool,
@@ -196,5 +200,57 @@ theorem breach_consequences :
     cases a <;> cases k <;> cases o <;> cases x <;> simp_all <;> decide
 
 end Breach
+
+
+/-! ### Rings of conditional covenants (60.OPEN2) -/
+
+section Ring
+
+/-- Parties `0, …, n-1` in a ring. Party `i+1` is bound iff party `i` performs, and each party
+performs exactly when bound (faithful). Party `0` is bound iff party `n-1` performs (conditional),
+or is bound regardless (`unconditional`). `p i` records whether party `i` performs. -/
+def RingConsistent (n : ℕ) (unconditional : Bool) (p : ℕ → Bool) : Prop :=
+  (∀ i, i + 1 < n → p (i + 1) = p i) ∧ (if unconditional then p 0 = true else p 0 = p (n - 1))
+
+theorem ring_const {n : ℕ} {u : Bool} {p : ℕ → Bool} (h : RingConsistent n u p) :
+    ∀ i, i < n → p i = p 0 := by
+  intro i hi
+  induction i with
+  | zero => rfl
+  | succ k ih => rw [h.1 k hi, ih (by omega)]
+
+/-- 64.THM1 (all or nothing). In a ring of purely conditional covenants, the consistent states are
+exactly "everyone performs" and "no one performs"; both are consistent. -/
+theorem ring_all_or_nothing (n : ℕ) :
+    (∀ p, RingConsistent n false p → (∀ i, i < n → p i = true) ∨ (∀ i, i < n → p i = false)) ∧
+      RingConsistent n false (fun _ => true) ∧ RingConsistent n false (fun _ => false) := by
+  refine ⟨fun p h => ?_, ⟨fun _ _ => rfl, rfl⟩, ⟨fun _ _ => rfl, rfl⟩⟩
+  cases h0 : p 0
+  · exact Or.inr fun i hi => (ring_const h i hi).trans h0
+  · exact Or.inl fun i hi => (ring_const h i hi).trans h0
+
+/-- 64.THM2 (unravelling). If party `j` fails to perform and everyone after it acts only as bound,
+then every later party in the ring is released and does not perform. -/
+theorem breach_unravels {n : ℕ} {p : ℕ → Bool} (hstep : ∀ i, i + 1 < n → p (i + 1) = p i)
+    {j : ℕ} (hj : p j = false) : ∀ i, j ≤ i → i < n → p i = false := by
+  intro i hji hi
+  induction i with
+  | zero => have : j = 0 := by omega
+            subst this; exact hj
+  | succ k ih =>
+      rcases Nat.lt_or_ge k j with hk | hk
+      · have : j = k + 1 := by omega
+        subst this; exact hj
+      · rw [hstep k hi, ih hk (by omega)]
+
+/-- 64.THM3 (one unconditional member fixes the ring). If party `0` is bound regardless, the only
+consistent state is "everyone performs". -/
+theorem ring_unconditional (n : ℕ) (p : ℕ → Bool) (h : RingConsistent n true p) :
+    ∀ i, i < n → p i = true := by
+  intro i hi
+  rw [ring_const h i hi]
+  simpa [RingConsistent] using h.2
+
+end Ring
 
 end Agree.Normative
