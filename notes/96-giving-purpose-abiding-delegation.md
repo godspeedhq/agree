@@ -132,3 +132,5 @@ acceptance. ✓L
   - entrusting persons (17:6) is argued only.
 
 *[REV pointers added at 59 (PHIL8–9), 73 and 92.OPEN1.]*
+
+*[REV 102 (98.REV1): THM2's "agreement abides" reads "joint consistency abides".]*

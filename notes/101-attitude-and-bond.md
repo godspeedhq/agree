@@ -148,3 +148,7 @@ models].** ✓L Exact characterisation of the possible (intention, bond) histori
   - the bridge to 97 covers only creation and persistence (92 has no release);
   - all models are over Bool;
   - the resolve-to-persist variant (M) is argued only.
+
+*[REV 102: reconciliation of 29.THM3, 95.PHIL2 and THM7. Commitment's content is not definable from
+first-order wills (29.THM3); it is free attitude data at the second level (K, within P4a reflexively,
+95.PHIL2); so "no commitment primitive" means no new *kind* of primitive, not no new data.]*

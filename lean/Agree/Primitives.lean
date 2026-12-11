@@ -59,7 +59,7 @@ theorem le_iff_thresholds (u : X → α) (x y : X) :
 /-! ### Neither role determines the other (Padoa pairs) -/
 
 /-- The same evaluation is compatible with two different wills: the will is not definable from the
-evaluation, even when wills are required to be upward closed. -/
+evaluation. (The witness uses a constant evaluation; upward closure is not imposed here; see 91, F5a.) -/
 theorem will_not_from_evaluation :
     ¬ ∃ F : (Bool → ℕ) → Set Bool,
       ∀ m : (Bool → ℕ) × Set Bool, m.2 = F m.1 := by

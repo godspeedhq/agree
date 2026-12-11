@@ -38,7 +38,8 @@ theorem covenant_endures_core (L : ι → ℕ → Finset α) (h : ∀ i, Commitm
   exact Commitment.covenant_endures L h ha t hst
 
 /-- T_S composes with the covenant networks: with no independent obligations, 67.THM5 reduces to
-66.THM1 with unconditional commitments only. -/
+66.THM1 with unconditional commitments only. Immediate (`or_false`); a restatement, not a
+substantive bridge (lean-audit F7). -/
 theorem ts_network {V : Type*} (pred : V → Set V) (uncondCommit : V → Prop) :
     (∀ X, Normative.NetConsistent pred (fun v => uncondCommit v ∨ False) X → X = Set.univ) ↔
       (∀ X, Normative.NetConsistent pred uncondCommit X → X = Set.univ) := by

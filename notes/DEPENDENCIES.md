@@ -1,6 +1,6 @@
 # Dependency map
 
-*Maintained alongside the stages. Last updated: stage 94 (2026-12-11); open questions classified in 79, 93, reopened in 94. This map records the current
+*Maintained alongside the stages. Last updated: stage 101 (2026-12-11); open questions classified in 79, 93, reopened in 94. This map records the current
 state. It does not declare a stable core.*
 
 This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
@@ -24,7 +24,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | P4b | **evaluation**: the preference role (a chain of sets) | preference, cost of restraint | basic |
 | P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
 | P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6). Sufficient for agreement of wills; agreement-that on necessary matters needs an optional description layer (85.PHIL2) |
-| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach and keeping ✓L in a toy model; entitlement and records argued); after full disclosure not fixed by memory or causal links (83.REV1; toy model, criterion c′); **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) |
+| P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach and keeping ✓L in a toy model; entitlement and records argued); after full disclosure not fixed by memory or causal links (83.REV1; toy model, criterion c′); **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) [REV 94.REV2: "idle for agreement" holds for whole-group joint consistency in a fixed population only] |
 | P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from acts and promises (by construction, 67.THM2, 74.REV2); a reductive T_N could define it; existence not addressed |
 
 ## 2. Primitive assumptions and standing conditions
@@ -37,7 +37,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
 | A5 | **party-neutral outcomes**, where identity gives alignment | 23.THM1 | no: fails otherwise (24.REV3) |
 | A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available (35); p-belief (49). S5's introspection not argued for |
-| A7 | wills are **sets** (no degrees) | 09 onward | WLOG for conditional wills via the graph enrichment (82, bijective); covenants lossy only in agreement-irrelevant ways; priorities and reasons argued; operative condition is a uniform encoding (83.REV6–7); wills about arbitrary wills need a hierarchy (82.OPEN1); bags change 28; at each level a will is a set, and the second level is in use (95.CEX3); degrees are WLOG via graph enrichment at the cost of a common-scale datum (95.CEX2) and of the material will/evaluation distinction (95.THM2) |
+| A7 | wills are **sets** (no degrees) | 09 onward | WLOG for conditional wills via the graph enrichment (82, bijective); covenants lossy only in agreement-irrelevant ways; priorities and reasons argued; operative condition is a uniform encoding (83.REV6–7); wills about arbitrary wills need a hierarchy (82.OPEN1); bags change 28; at each level a will is a set, and the second level is in use (95.CEX3); degrees are WLOG via graph enrichment at the cost of a common-scale datum (95.CEX2) and of the material will/evaluation distinction (95.THM2) [REV 99.REV1: the common scale is needed only for interpersonal comparison and is not part of being a will; binary wills need no scale] |
 | A8 | **finitely many relations**, where gluing is used | 28.COR1 | **weakened**: infinite paths by dependent choice (50.THM1); join trees argued (50.COR1) |
 | A9 | the T_S / T_N fork | 08, 29 | kept open |
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
@@ -97,7 +97,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 84.THM0–1, CEX1–4 ✓L | overlap under a uniform encoding generates sameness, coincidence, fit, covenant consistency; sameness and fit do not generate overlap; role wills do not generate a shared will | 00, 01, 09, 12, 82 |
 | 81 disclosure_breaks_criteria ✓L (83.REV1) | after disclosure, memory and causal links admit both identifications; without it, only one | 81 |
 | 82.THM1–5, CEX1–4 ✓L | conditional wills are exactly sets over condition × outcome; 66's consistent states are an agreement set; uniqueness notions are never overlap under a uniform encoding; will vs evaluation by act law (argued) | 09, 20, 25, 66 |
-| 81.THM1–5, CEX1–2 ✓L | persistence idle for agreement and its endurance; after disclosure, breach and keeping are not fixed by memory or causal links (83.REV1); plurality not fixed by the choice structure | 25, 58, 60, 08 |
+| 81.THM1–5, CEX1–2 ✓L | persistence idle for whole-group joint consistency in a fixed population (94.REV2); after disclosure, breach and keeping are not fixed by memory or causal links (83.REV1); plurality not fixed by the choice structure | 25, 58, 60, 08 |
 | 80.THM1–5 ✓L | among necessarily linked wills no one alone makes a difference; the whole group (83.REV9) does iff the rule varies on the possible profiles; who makes it is mechanism-relative (same generator, different surgery verdicts) | 12, 09.DEF3, 39, 30 |
 | 78.THM3 ✓L | robust realisation ⇔ IA everywhere ∧ escapability (no NoNature needed); a viability family suffices for plain realisation | 71, 62.CEX2 |
 | 77.THM1–4 ✓L | finite inductive trees are partial-order trees; histories = maximal chains (no dead ends); NC, IA, realisation agree; 14.THM2 from 71.THM2 | 32, 71, 14.DEF1 |
@@ -217,7 +217,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Directed | 87.THM1–3, 87.CEX1–5 |
 | JointWill | 88.THM1–9, 88.CEX1–5 |
 | Collective | 89.THM1–15, 89.CEX1–6 |
-| Hohfeld | 90.THM1–15, 90.CEX1–5 |
+| Hohfeld | 90.THM1–4, 90.THM7–15, 90.CEX1–5 (no THM5–6; 91.REV3) |
 | Powers | 92.THM1–9, 92.CEX1–5 |
 | Consolidate | 94 Padoa pairs for P1a, P1b, P2, P3, P5 (by construction); bridges Limits/Infinite↔Chains, Reconceive↔Trust, Powers↔Hohfeld |
 | Unify | 94 three T_S notions reconciled; vows; accP fork; time transport and gluing; Belief↔Common; ov = agreementSet |
@@ -304,3 +304,8 @@ are in 68.DEF1. `lean/scripts/layer_check.py` checks that no module imports from
 Since 32, the discrete, finite-history tree (P1a) is machine-checked at the level of choices and
 strategies. Time-dependent notions (commitment, breach, restoration, attitudes on moments) and
 14.DEF1's order-theoretic trees are still unformalised (32 §5).
+
+*[REV 102: this section is superseded by the candidate core in [CORE.md](CORE.md) and the synthesis in
+[SYNTHESIS.md](SYNTHESIS.md). The separating pairs for P1–P5 hold by construction (94.REV3). Time is
+now formalised and partly bridged (Chains, Unify). The core also contains data made explicit in 97
+(binding rule/unconferred element), 100 (frame), 101 (validity record) and 96 (power levels).]*

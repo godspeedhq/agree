@@ -164,3 +164,6 @@ coarsen (100.THM4). A REV marker is added at 98.
   - THM14 assumes well-founded time, whereas under 59's "without beginning" an ungrounded tower is
     consistent;
   - case 6 is treated only through common refinement and coarsening.
+
+*[REV 102: THM14 assumes well-founded ℕ-time; on ℤ-time (59, 97.THM5) an ungrounded tower of frames is
+consistent, so the no-regress result is relative to a first moment.]*

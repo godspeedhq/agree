@@ -106,3 +106,6 @@ questions (outcome space; binding norm), and three answers here rest on foundati
 
 *[REV 98.REV1: the headline "agreement is overlap; overlap is the root sense" should read "**joint
 consistency** is the root of the thin senses, conditional on 84.OPEN1; thick forms are conjunctions".]*
+
+*[REV 102: the T_S summary relies on the binding rule: `ts_reachable_iff` (⇐) fails when no one may bind
+themselves (97, `witnesses_need_rule`).]*

@@ -146,6 +146,7 @@ refer back precisely.
 - [99 — Does graded agreement need a common scale? Will vs evaluation from the act law](99-scales-and-the-role-of-will.md) (report in [consolidation/scales.md](consolidation/scales.md))
 - [100 — The outcome space and its grain](100-the-outcome-space.md) (report in [consolidation/outcome-space.md](consolidation/outcome-space.md))
 - [101 — Commitment as attitude and as bond](101-attitude-and-bond.md) (report in [consolidation/attitude-bond.md](consolidation/attitude-bond.md))
+- [102 — Synthesis and candidate core (draft)](102-synthesis-and-core-draft.md): [SYNTHESIS.md](SYNTHESIS.md), [CORE.md](CORE.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
