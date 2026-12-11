@@ -320,4 +320,4 @@ only jointly.
 
 *[REV 88: F-S and F-I are kept as separately identifiable models and placed in one structure: an
 emergent joint will W that persists between joint revisions. F-I is the case of revision at every
-moment (88.THM5). 12.THM4 is machine-checked as 88's `rect_iff_product`.]*
+moment (88.THM5). The emergent W never links under role wills (91.REV1): linking F-S stays static. 12.THM4 is machine-checked as 88's `rect_iff_product`.]*

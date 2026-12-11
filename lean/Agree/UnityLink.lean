@@ -245,8 +245,9 @@ theorem regard_conflict : ¬ ∃ v, ValuesWill id v ∧ ValuesWill not v := by
   omega
 
 /-- (f) When the standard is the will itself, both hold (`track`). -/
-theorem regard_agree (W : Bool → Bool) : ValuesWill W (track W) ∧ ValuesWill W (track W) :=
-  ⟨track_tracks W, track_tracks W⟩
+theorem regard_agree (W g : Bool → Bool) (hg : g = W) :
+    ValuesWill W (track W) ∧ ValuesWill g (track W) :=
+  ⟨track_tracks W, hg ▸ track_tracks W⟩
 
 /-- Padoa: same will, same evaluation; regard for "the good" depends on the standard g, which is
 not fixed by the will or the evaluation. By construction. -/

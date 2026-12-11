@@ -207,8 +207,8 @@ theorem ent_dissolves (E : EntModel Ag H) (hsub : ∀ j φ, Owed E.toDirModel j 
     | false => exact hb.1
 
 /-- Conversely, the hypothesis is necessary: a duty of i to j that j is not entitled to cannot be
-represented with correlativity while keeping its direction. This is the only residue of
-non-correlativity, and it is 87.CEX5 (`priority_gap`), handled in F below. -/
+represented with correlativity while keeping its direction. That this is the only residue of
+non-correlativity (91.REV17: argued, not proved) is suggested by 87.CEX5 (`priority_gap`), handled in F below. -/
 theorem dissolve_needs_sub (E : EntModel Ag H)
     (D : Bool → Option Ag → Set H → Prop)
     (hkeep : ∀ j φ, D true (some j) φ ↔ Owed E.toDirModel j φ)
@@ -472,7 +472,7 @@ theorem override_eq_extinguish_iff :
     by_contra hns
     exact h hO.1.2 s t hs hst hns hO.2
 
-/-- Exactly one of primary-active and secondary-inform holds after inception (by construction). -/
+/-- At least one of primary-active and secondary-inform holds (excluded middle; 91.REV2) after inception (by construction). -/
 theorem primary_or_secondary (Act : ℕ → Prop) (t : ℕ) (ht : P.t0 ≤ t) :
     Act t ∨ SecInform P Act t := by
   by_cases h : Act t

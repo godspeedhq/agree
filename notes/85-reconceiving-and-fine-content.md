@@ -23,12 +23,13 @@ possibilities. Work by an independent research agent; I scrutinised it before ad
   - So reconceiving needs **no new kind of material**: it is still a set of points. It does need a
     **new law of change**: awareness growing, which is not conditioning (85.CEX1–2). Being unaware of
     something and having ruled it out look identical at a moment, and come apart over time.
-- **Earlier results.** They survive when read relative to what the agent is aware of. The exception
+- **Earlier results.** *[REV 91.REV12: only 63.THM1 checked (THM4); 60 and 70 argued.]* They survive when read relative to what the agent is aware of. The exception
   is "expectation changes only if knowledge does" (60), which holds only if awareness itself changes
   only with observation.
 
 **2. Contents finer than possibilities (25.OPEN3).**
-- **Agreement on what to do never needs finer content.** Overlap of wills depends only on which
+- **Agreement on what to do never needs finer content.** *[REV 91.REV12: given wills as sets of
+  points (A7); willing under a description is not excluded.]* Overlap of wills depends only on which
   possibilities are acceptable (85.THM5).
 - **Agreement *that* something is so sometimes does.** Ann and Ben may both believe every truth of
   arithmetic, yet Ben accepts a proof under one description and not under another. Their beliefs as

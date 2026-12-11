@@ -33,7 +33,11 @@ When a **claim** seemed to have no duty behind it (87.CEX4), the duty was borne 
 - an obligor under a **condition** not yet met (90.THM8).
 
 So the missing ingredient was a **bearer**, not a new kind of thing, and 87's free entitlement
-component dissolves (90.THM4, THM6). The only true residue is an **orphan claim**: an entitlement no
+component dissolves (90.THM4, THM6). *[REV 91.REV3: overstated. THM4's
+construction relabels every surplus entitlement as a duty of a **placeholder** bearer, which equally
+absorbs orphan claims. So the model cannot tell "another bearer" from "no bearer". The correct claim
+is that it can be re-expressed with a placeholder bearer; whether that bearer is real is the orphan
+question. There is no THM6 in this note (it was 87's `cex4_dissolves`, inside THM4).]* The only true residue is an **orphan claim**: an entitlement no
 one at all owes. That can be expressed only by keeping entitlement as a free component, and it is
 kept as the non-correlative model.
 
@@ -60,11 +64,15 @@ Overriding and extinguishing give the same answers **unless an obstacle later di
 they differ (90.THM12, CEX5). Stage 67's one-moment model could not tell them apart (90.THM13).
 
 After a blocked promise, a **secondary** duty, such as telling the other party, replaces the duty to
-perform. It never requires the prohibited content (90.THM14). This stays informational and
+perform. It never requires the prohibited content (90.THM14). *[REV 91.REV2: not in the Lean.
+`primary_or_secondary` is excluded middle on a free predicate; `SecInform` has no content field and no
+end condition. The content claim is argued. Substitution or remedy is deferred with restoration
+(91.REV16).]* This stays informational and
 structural only; forgiveness and restoration remain deferred.
 
 **The gap found in 87 (bound but not entitling) was a mixture of two readings.** Each reading on its
-own is correlative (90.THM15). Matching the user's inclination: under the void and extinction
+own is correlative (90.THM15). *[REV 91.REV4: by definition (immediate);
+shown for the void, dilemma and override readings; no claim layer is defined for extinction.]* Matching the user's inclination: under the void and extinction
 readings an invalid promise gives no enforceable duty to perform. Under override, the duty is not
 enforceable while blocked, but revives.
 

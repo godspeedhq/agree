@@ -24,7 +24,9 @@ Is one of them the root?
    suitable way, the same way for everyone, or a property of what everyone accepts (84.THM1).
    "Agreeing on" a value is overlap of singletons. Fit at x is overlap after restricting to x.
    Settledness is "the common set has exactly one point".
-2. **The reverse fails.** Sameness in a respect can never produce overlap, in any respect and with
+2. **The reverse fails.** *[REV 91.REV11: under uniform-encoding generation (G_enc/G_set),
+   for two parties and at least two outcomes; under first-order generation with test parties everything
+   collapses (THM0).]* Sameness in a respect can never produce overlap, in any respect and with
    any test on the common values (84.CEX1).
    - Overlap between two parties is not transitive: {a} meets {a,b}, which meets {b}, but {a} does
      not meet {b}.

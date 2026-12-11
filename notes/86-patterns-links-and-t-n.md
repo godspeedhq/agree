@@ -26,7 +26,7 @@ So the "linking will" (T-JC) is needed **relative to the information structure**
 choices, not for sequential ones.
 
 **2. Do unity, love and covenant need obligations not made by commitment (T_N) (08.OPEN6)?**
-- **Covenant: T_S suffices.** Its existence, endurance, breach and network determinacy are all T_S.
+- **Covenant: T_S suffices.** *[REV 91.REV9: argued; 86.THM4 is tautological.]* Its existence, endurance, breach and network determinacy are all T_S.
   A T_N network behaves exactly like a T_S network in which each independent obligation is replaced
   by an unconditional promise (86.THM4). T_N changes only how a breach is **classified**. Breaking a
   promise in order to meet an independent obligation counts as "breach" in one sense and not in
@@ -78,7 +78,8 @@ satisfies the promise. ✓L So the act record names no breacher.
 **86.CEX3 (`covenant_not_from_acts`) [model; by construction, variant of 58.CEX2].** Same acts, one
 will trajectory non-narrowing, the other narrowing. ✓L
 
-**86.THM4 (`tn_network_ts_equivalent`) [general; immediate].** Replacing independent obligations by
+**86.THM4 (`tn_network_ts_equivalent`) [general; immediate].** *[REV 91.REV9: tautological, proved
+by `Iff.rfl` for every property; T_S/T_N never enters. "Covenant: T_S" is argued, not proved.]* Replacing independent obligations by
 unconditional promises preserves consistent states. ✓L
 
 **86.THM5 (`breach_ts`, `regard_conflict`, `regard_agree`) [general; regard_conflict is a model].**

@@ -31,7 +31,9 @@ All models are two-party with Bool acts, except the three-party majority example
 Four things are kept apart: whether an obligation **exists**, whether it is **recognised**, whether
 it is **accepted**, and where its **authority** comes from. All eight combinations of existing,
 recognised and accepted occur (89.THM10).
-- **Others' shared will alone never binds anyone,** under either theory. Pressing it on someone is
+- **Others' shared will alone never binds anyone,** under either theory. *[REV 91.REV5: by
+  stipulation of which sources count (the `Legit` table omits it), not a finding. Recognition and
+  acceptance are not inputs to `Binding`, so THM10's "all eight combinations" cannot fail.]* Pressing it on someone is
   imposition, even when they recognise it (89.THM12).
 - **Under T_S** (obligations only from one's own commitments), binding needs some prior act of one's
   own, though not acceptance of **this** obligation (89.THM11). That act can be a promise, joining a
@@ -46,10 +48,13 @@ recognised and accepted occur (89.THM10).
 - **Coercion is relative to the theory.** It is pressure with no source the theory counts as
   legitimate. The same enforced independent duty is coercion under T_S and legitimate under T_N
   (89.CEX6).
-- **Unity does not need T_N.** Every member is bound by every in-scope decision iff every member
+- **Unity does not need T_N.***[REV 91.REV6–7: conditional on accepting a procedure
+  being a committing act (89.OPEN1), which the model stipulates; and given that all accepted. THM15 is
+  immediate.]*  Every member is bound by every in-scope decision iff every member
   accepted the procedure (89.THM15).
 
-The two halves meet. The individual duties of (a) bind individuals under T_S exactly when the
+*[REV 91.REV8: "exactly when" overstated; the Lean does
+not connect part (a)'s duties to (b)'s sources; read "for example when", argued.]* The two halves meet. The individual duties of (a) bind individuals under T_S exactly when the
 procedure of (a) was accepted: the "procedure" source of (b).
 
 ---

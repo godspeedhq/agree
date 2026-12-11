@@ -355,12 +355,12 @@ learning, which only rules possibilities out, unless new possibilities come to m
 old ones have failed, in a fixed order.
 
 **Primary sense of agreement** [84] — Overlap: some outcome is acceptable to every party. Agreeing
-on a value, wills coinciding, and a will fitting the world are all special cases. Sameness alone
-cannot produce overlap.
+on a value, wills coinciding, and a will fitting the world are all special cases. Under uniform
+encodings, sameness alone cannot produce overlap.
 
 **Persistence (P6)** [81] — That a party at one time is a particular party later. Not needed to tell
 whether people agree; needed to tell whether anyone broke their word. Once parties have shared all their information,
-memory and causal links no longer fix who is who (81, 83.REV1).
+memory and causal links no longer fix who is who (shown in a toy model; 81, 83.REV1).
 
 **Mutual provenance** [73] — Each party knows through the other's act. It is symmetric and, for two parties
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their

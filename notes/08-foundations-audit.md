@@ -708,7 +708,7 @@ earlier results proved in simpler settings (01–07) must be re-derived there to
 - **08.OPEN4** Re-run 06's independence analysis with genuine agreement in place of compliance.
 - *(08.OPEN5 answered in 20.REV1: both roles are needed, made of one material.)*
 - **08.OPEN5** F-E vs F-W: is there a case only one of them can represent?
-- **08.OPEN6** *([REV] answered in 86: covenant T_S; unity neutral; love splits. 86.ARG1 separates
+- **08.OPEN6** *([REV] answered in 86: covenant T_S (argued; 91.REV9); unity neutral; love splits. 86.ARG1 separates
   T_N(good), as here, from 67's T_N(obl).)* Do the brief's central questions (unity, love, covenant) require T_N, or can they be
   answered in T_S?
 - **08.OPEN7** *([REV] 81.PHIL3: an injective preserved core suffices; origin cannot serve in the tree.)* Must continuity preserve an immutable core beyond origin? What, if anything, is the core?

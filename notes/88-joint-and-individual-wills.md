@@ -8,7 +8,10 @@ admitting it. Lean: `JointWill.lean` (layer 2). Models are two-party with Bool a
 
 ## Plain-language summary
 
-**One structure holds both.** Picture a group with a joint will W (what "we" will) and each member's
+**One structure holds both.** *[REV 91.REV1: only partly. The emergent W is always an intersection of past individual wills, so
+under role-restricted wills (I1/I2) it is a rectangle and can never be a linking will such as "we
+match". The structure contains F-S in its **persistent** (hysteretic) form, not in its **linking**
+form. Linking F-S lives only in the static `Mixed` structure with a free W.]* Picture a group with a joint will W (what "we" will) and each member's
 own will Lᵢ, at every time. The group can **revise** W together. When it does, W is reset to what
 everyone currently accepts. Between revisions, W stays as it was.
 
@@ -21,10 +24,13 @@ everyone currently accepts. Between revisions, W stays as it was.
 - **The two coincide exactly when** the overlap changes only at the moments the group revises
   (88.THM5).
 - **Taking part does not cost a member their agency or identity.**
-  - A member can change their own will. That alters the overlap but not W, and W survives the dissent
+  - *[REV 91.REV15: shown with W = everything, outside
+    the pure-participation case Ident; under Ident a member cannot change without diverging. "Identity" is
+    argued.]* A member can change their own will. That alters the overlap but not W, and W survives the dissent
     (88.THM6).
   - Linking costs a member only **conditional** freedom: what they may do once the other's act is
-    fixed (88.THM3). It costs neither freedom of will nor overall freedom of act.
+    fixed (88.THM3). It costs neither freedom of will nor overall freedom of act. *[REV 91.REV10: overall freedom
+    shown only for "we do the same" (CEX1).]*
   - The joint will needs no account of who is who over time. Saying **who** departed from it does
     (88.THM7; 81).
 - **A caveat on how far this goes.** The joint will is a function of the members' will **history**
@@ -148,7 +154,10 @@ commitment, and breach with one (13.THM3). ✓L
   only at revisions (THM5).
 - **F-S strictly richer:** with role-restricted wills (THM3), with hysteresis (CEX2), and under
   dissent (THM6).
-- F-I does not embed F-S in those cases. Both roots are retained, as the user asked.
+- F-I does not embed F-S in those cases.*[REV 91.REV1: for the emergent W this is
+  false in the role-restricted case, since emergent W never links there. Over time with histories, F-I
+  with a lag recovers emergent W (`Wof_local`). "Does not embed" holds for static `Mixed` with a free
+  W only.]* Both roots are retained, as the user asked.
 
 *Standing check.*
 - **Immediate:** THM2, THM9, `departs_diverges`.
