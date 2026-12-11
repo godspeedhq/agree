@@ -167,3 +167,8 @@ coarsen (100.THM4). A REV marker is added at 98.
 
 *[REV 102: THM14 assumes well-founded ℕ-time; on ℤ-time (59, 97.THM5) an ungrounded tower of frames is
 consistent, so the no-regress result is relative to a first moment.]*
+
+*[REV 103 (audit-102 A7–A9): THM2's "iff q surjective" is `jc_pull_preserves_iff_surjective` (with at
+least one party); `jc_pull_iff` gives only ⇐. THM3a: `inner_eq_push_of_saturated` needs surjective q
+(`saturated_needs_surjective`), and `pull_subset_iff_inner` is immediate. THM8 needs at least one
+party, coherent wills and a shared stance. THM14–16 are immediate (well-foundedness of ℕ).]*

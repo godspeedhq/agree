@@ -1,6 +1,6 @@
 # Dependency map
 
-*Maintained alongside the stages. Last updated: stage 101 (2026-12-11); open questions classified in 79, 93, reopened in 94. This map records the current
+*Maintained alongside the stages. Last updated: stage 102, after the adversarial audit (2026-12-11; consolidation/audit-102.md); open questions classified in 79, 93, reopened in 94. This map records the current
 state. It does not declare a stable core.*
 
 This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
@@ -22,16 +22,20 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | P3 | **information** πᵢ (indistinguishability ~ᵢ) | knowledge, testimony, epistemic possibility, J4 | basic |
 | P4a | **will**: the admissibility role. First-order, and reflexive (commitment) | admissibility, restraint (20, 29.THM3) | basic |
 | P4b | **evaluation**: the preference role (a chain of sets) | preference, cost of restraint | basic |
-| P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 |
+| P4ˢ | **shared wills** W_S | the breach/error classification (22.THM4) | **interpretation-dependent**: needed under I3–I6 with T-DW; absent under I1–I2 [102: since 87–88 the fork is named F-S / F-I; 22 calls I6 "F-S proper", but no theorem bridges the I1–I6 vocabulary to F-S/F-I (audit-102 A14)] |
 | P5 | **propositions** as sets of histories | agreement-that | basic, with a known limit (coarse; 25.THM6). Sufficient for agreement of wills; agreement-that on necessary matters needs an optional description layer (85.PHIL2) |
 | P6 | **persistence and plurality** of agents | identity over time; that there are several parties | **assumed** (01.ASM1, 31.ASM1). Since 81: **primitive for attribution** (breach and keeping ✓L in a toy model; entitlement and records argued); after full disclosure not fixed by memory or causal links (83.REV1; toy model, criterion c′); **idle** for agreement at a time and its endurance; derivable only under a uniquely matching criterion. Plurality belongs with P2 (81.ARG1) [REV 94.REV2: "idle for agreement" holds for whole-group joint consistency in a fixed population only] |
 | P7 | **objective good** | obligations no commitment generates | only under T_N; a fork (08.OPEN6, 29.OPEN1). Since 67: represented as an **independent-obligation component** (optional, conservative extension); not definable from acts and promises (by construction, 67.THM2, 74.REV2); a reductive T_N could define it; existence not addressed |
+| E (97) | **binding rule** E : ℕ → Set ι (who may bind themselves when), or a conferring power, or a bridge `cv`: the **unconferred element** | obligations arising from acts: all of T_S, the act-generated part of T_N (`runR_inert`, `generative_iff`, `witnesses_need_rule`); not T_N's uncreated obligations (`indep_persists_anyRule`) | **explicit law-parameter** (97.DEF1; added at 102 after audit-102). Not derivable from acts and attitudes only by `rule_padoa`, nearly by construction (definitional). "Every grounding ends in one unconferred element" holds within models where every normative change exercises a held power (A13 below), for the routes modelled (`g_inert`, one grounding model; `no_bootstrap` immediate) |
+| Frame (100) | **outcome frame** (X, grain q, reading mode), with admissible readings for comparability | every agreement verdict (`grain_matters`, `push_reflects_iff_injective`) | **explicit parameter** (100.DEF1; added at 102). Evidence definitional: the verdict depends on the grain; no result shows the grain undefinable from other data. "Given, not agreed" only on well-founded time (A14 below). Reading mode a fork (100.Q1 open) |
+| Validity (101) | **validity record** of acts (capacity, uncoerced, understood, genuine) | which acts bind in `AttitudeBond` (`defect_blocks`); sinc as ext with sincerity as validity (`sinc_eq_ext_fold`) | **new free data** in component C (101.DEF1; added at 102). Evidence: a reduction (`sinc_eq_ext_fold`) and a definitional pair (`defect_vs_insincerity`); no genuine separation. 101.Q4 asks whether it derives from freedom and knowledge |
+| Levels (96) | **power levels** (level 0 imposes duties; level n+1 confers level-n powers) | delegation (`dts_grounded`, `delegation_witness`) | **parameter** (96.DEF1; added at 102). No separation evidence: `natural_delegation_ungrounded` shows that groundedness depends on R₀, not that levels are independent |
 
 ## 2. Primitive assumptions and standing conditions
 
 | ID | Assumption | Where used | Can it be weakened? |
 |---|---|---|---|
-| A1 | parties given as a plurality, identified by index (01.ASM1, 31.ASM1) | everywhere | open (P6) |
+| A1 | parties given as a plurality, identified by index (01.ASM1, 31.ASM1) | everywhere | open (P6). [102: the population is fixed in every component (P, J, N, C); fission, fusion, entry, exit and successors are not statable (audit-102 A15)] |
 | A2 | NC: no choice between undivided histories (14) | the tree | standard in stit |
 | A3 | IA as a **condition**, not an assumption (14.REV1) | 15.THM2, 23.THM6 | — |
 | A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
@@ -43,6 +47,8 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
 | A11 | "ought implies can" | — | **not adopted** (29.ARG1) |
 | A12 | **discrete time, finite histories**, where strategies across time are used (32.ASM1) | 14.THM2, 32.THM1–2 | **weakened**: ω-histories (50.THM2); well-ordered histories without limit splits (62.COR1, paper); fails with limit splits (62.CEX1) or busy choosers (62.CEX2) |
+| A13 | **every normative change exercises a held power** (97.PHIL2) | 92, 96, 97, 101 (every N result) | a modelling law; its rival (promises bind intrinsically) is **unmodelled**, so this is a fork with one modelled branch (added at 102 after audit-102) |
+| A14 | **a frame is given** for every verdict (100) | 100 onward | forced only on well-founded ℕ-time (100.THM14–16, the well-foundedness of ℕ); on ℤ-time a beginningless tower of agreed frames is consistent and is kept as a variation (100 [REV 102]; added at 102) |
 
 ## 3. Derived definitions (no new primitive)
 
@@ -80,11 +86,11 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
-| 101.THM1–7 ✓L | six commitment notions independent but for genuine dependencies; ext/sinc/cont models of binding; sinc = ext with sincerity as a validity condition; under sinc private disposition can prevent but not extinguish a claim (cont can); attitude and bond independent over time under ext; no commitment primitive (attitude from 95, bond from 97) | 13, 60, 95, 97 |
-| 100.THM0–19, CEX4–7 ✓L | frame (X, grain, reading mode) explicit; outer coarsening preserves and can create agreement, inner can destroy it; disagreement survives coarsening iff nothing merged; about vs within independent; no circularity (frame given, not agreed); incomparability vs ignorance; origin idle for verdict | 00, 94, 98 |
+| 101.THM1–7 ✓L | six commitment notions independent but for genuine dependencies; ext/sinc/cont models of binding; sinc = ext with sincerity as a validity condition; under sinc private disposition can prevent but not extinguish a claim (cont can); attitude and bond independent over time under ext; no commitment primitive under ext and sinc (attitude from 95, bond from 97; `bridge_ext`, `bridge_sinc` from a clean start without extinguishing events). cont has no bridge, and `six_realise` excludes it: for cont this is argued (audit-102 A2) | 13, 60, 95, 97 |
+| 100.THM0–19, CEX4–7 ✓L | frame (X, grain, reading mode) explicit; outer coarsening preserves and can create agreement, inner can destroy it; disagreement survives coarsening iff nothing merged; about vs within independent; no circularity on well-founded time (frame given, not agreed; on ℤ-time an agreed tower is consistent, 100 [REV 102]); incomparability vs ignorance; origin idle for verdict | 00, 94, 98 |
 | 99.THM1–6 ✓L | a common scale only for interpersonal comparison (levels: degree, maximin; unit: sum, intensity); act law sees only the order; will vs evaluation derivable from the act law on divergence; binary = two-level case; ordinal graded = re-representation; graded + common scale = extension by one datum | 25, 82, 95 |
 | 98.THM0–6 ✓L | root renamed joint consistency (not strengthened); richer agreement = conjunctions of independent components; JC necessary exactly for factive forms; absence of opposition is not agreement; non-coincidence from existing difference-making; no theorem false, terminology corrected | 00, 09, 12, 15, 23, 33, 58, 84, 93 |
-| 97.THM0–9, CEX1–10 ✓L | power, exercise, obligation and source kept apart; binding power not derivable from acts and attitudes; T_S excludes uncreated obligations and powers over others, not a self-binding rule; T_S without first moment = well-foundedness per obligation; every grounding ends in one unconferred element | 67, 69, 92, 94 |
+| 97.THM0–9, CEX1–10 ✓L | power, exercise, obligation and source kept apart; binding power not derivable from acts and attitudes; T_S excludes uncreated obligations and uncreated powers (self-procedure powers included, since `pow` contains self-pairs), not a self-binding rule; the rule is needed for obligations arising from acts, not for T_N's uncreated ones (`indep_persists_anyRule`); T_S without first moment = well-foundedness per obligation; within models where every normative change exercises a held power (97.PHIL2), and for the routes modelled, every grounding ends in one unconferred element (`g_inert` for one grounding model; `no_bootstrap` immediate) | 67, 69, 92, 94 |
 | 96.THM1–9, CEX1–6 ✓L | abiding = a relation stable along time; non-narrowing and love-abiding are instances, indwelling is cross-history; giving is an act; reciprocal purpose = fixed points; delegation by levelled powers, grounded only from an empty start | 58, 59, 73, 81, 92 |
 | 95.THM1–6, CEX1–4 ✓L | graded wills = sets over degree × outcome; graded agreement needs a common scale; grading erases the material will/evaluation distinction; commitment as a second-order will (fork with commitment as bond); Cantor bites only self-inclusively | 25, 28, 58, 60, 82 |
 | 92.THM1–9, CEX1–5 ✓L | powers as state-changing acts; T_S = reachability from no duties and no powers over others; T_N = richer start; exit prospective, past outputs kept; acceptance-as-commitment a further datum; free choice of joint will is irreducible to wills plus revision record and gives a dynamic linking joint will | 13, 17, 58, 88, 89, 90 |
@@ -176,7 +182,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 1198 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 1200 theorems; no unfinished proofs; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -227,7 +233,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | BindingNorm | 97.THM0–9, 97.CEX1–10 |
 | AgreementLayers | 98.THM0–6 |
 | Scales | 99.THM1–6 |
-| OutcomeSpace | 100.THM0–19, 100.CEX4–7 |
+| OutcomeSpace | 100.THM0–19, 100.CEX4–7; after the 102 audit: `jc_pull_preserves_iff_surjective` (A7), `saturated_needs_surjective` (A8) |
 | AttitudeBond | 101.THM1–7 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |

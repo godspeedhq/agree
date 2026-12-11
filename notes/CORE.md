@@ -1,10 +1,16 @@
 # AGREE: the candidate foundational core and its components
 
-*Consolidation document, after stage 101. It is a candidate core, not a declared one: DEPENDENCIES
+*Consolidation document, stage 102 (covers 00–101). It is a candidate core, not a declared one: DEPENDENCIES
 §10 declares no stable core, and 94.REV4 withdrew 93's closure. It builds on the stage-94 core review
 (notes/consolidation/core.md, written at stage 93) and updates it for stages 94–101. Citations follow
 SYNTHESIS.md: note labels such as 97.THM4, Lean names in backticks. Strength tags: [immediate],
 [by construction], [substantive], [argued].*
+
+*Status: the findings A1–A18 of the stage-102 adversarial audit
+([consolidation/audit-102.md](consolidation/audit-102.md)) have been applied to this document. In
+particular, §4.1 now classifies every primitive by the kind of its independence evidence, §4.2 is
+the single list of stipulated laws and explicit assumptions, and §6 states the scope boundaries of
+the core.*
 
 **The aim** is irreducible complexity, not artificial simplicity. A component is kept separate when
 a machine-checked pair (or a stated law) separates it from the others. It is merged only when a
@@ -39,8 +45,8 @@ A component can be U in its primitive and D in most of its theorems.
 | A | Aggregation, neutrality, difference-making | D over W | rules over profiles; mechanisms (O) | `Profiles` (rules), `Roles`, `NeutralRules`, `Deference`, `Intervene`, `Direction` |
 | T | Time and abiding | U for covenant; O for agreement at a time | ℕ/ℤ clock for attitudes, partly bridged to B | `Commitment`, `Abide`, `Unformed`, `Unify` (time) |
 | P | Persistence and attribution | O (C for subgroup endurance) | identification across times (P6) | `Persistence` |
-| N | Normative layer | C (every result relative to T_S/T_N and readings) | R₀; bonds (bearer, owedTo, ben, source, content); powers with levels; entrenchment; **binding rule E**; validity record | `Obligation`, `Directed`, `Hohfeld`, `Powers`, `BindingNorm`, `Normative`, `Threshold`, `ObligationFamilies`, `ReductiveTN`, `Collective` (sources) |
-| C | Commitment (attitude and bond) | C (ext/sinc/cont) | none new: attitude from W reflexively, bond from N | `WillOrders` (§2), `AttitudeBond`, `Restraint` |
+| N | Normative layer | C (every result relative to T_S/T_N and readings) | R₀; bonds (bearer, owedTo, ben, source, content); powers with levels; entrenchment; **binding rule E** (for obligations arising from acts) | `Obligation`, `Directed`, `Hohfeld`, `Powers`, `BindingNorm`, `Normative`, `Threshold`, `ObligationFamilies`, `ReductiveTN`, `Collective` (sources) |
+| C | Commitment (attitude and bond) | C (ext/sinc/cont) | the **validity record** (101); otherwise no new kind: attitude from W reflexively, bond from N (bridged for ext and sinc only) | `WillOrders` (§2), `AttitudeBond`, `Restraint` |
 | J | Joint will and collectives | C (F-S/F-I; accP/ac) | joint will W (P4ˢ) under F-S; choice record; protocol | `JointWill`, `UnityLink`, `Collective`, `Powers` §7–9, `Indwelling` |
 | E | Optional enrichments | O | description layer, awareness growth, mechanisms, entity provenance, standard g | `Reconceive`, `Intervene`, `Persons`, `UnityLink` §B |
 | S | Specialised models | S | probability, discount, rounds, kinds | `Trust`, `Reputation`, `PBelief`, `Senses`, `Levels`, `Perfections`, `Source`, `Freedoms`, `Messenger` |
@@ -56,18 +62,23 @@ A component can be U in its primitive and D in most of its theorems.
   q : X → Y lumping outcomes together), the reading mode for wills finer than the grain (outer,
   inner, or restriction to saturated wills), and, for "incomparable", a class of admissible readings.
 - **Assumptions.**
-  - A frame is **given** for every verdict. It need not be agreed (100.THM14–16, which assume ℕ-time
-    and strict priority).
+  - A frame is **given** for every verdict, **relative to well-founded time**: on ℕ-time with strict
+    priority, requiring agreed frames regresses unless some frame was not agreed (100.THM14–16; the
+    Lean content is the well-foundedness of ℕ, `no_infinite_descent` [immediate]). On ℤ-time a
+    beginningless tower of agreed frames is consistent (100 [REV 102]), and that variant is kept
+    (SYNTHESIS §6).
   - The mechanism that establishes the frame is independent of the foundational mathematics and is
     deferred (100.PHIL1). Its origin is a free label (`Origin`), used only to show it is idle.
 - **Guarantees.**
   - Origin is idle for the verdict; legitimacy can still differ (`origin_idle`, `legitimacy_padoa`,
     100.THM19, CEX7) [by construction].
-  - Pullback along a surjective q preserves and reflects JC (`jc_pull_iff`, 100.THM2).
+  - Pullback reflects JC (`jc_of_jc_pull`). With at least one party it preserves JC for every profile
+    iff q is surjective (`jc_pull_iff`, `jc_pull_preserves_iff_surjective`, 100.THM2).
   - Outer coarsening preserves JC and can create concord (`jc_push`, `coarsening_creates_concord`);
     two-party disagreement survives iff q is injective (`push_reflects_iff_injective`) [substantive].
-  - Inner coarsening can destroy JC (`inner_destroys_jc`). For saturated wills the readings coincide
-    (`inner_eq_push_of_saturated`).
+  - Inner coarsening can destroy JC (`inner_destroys_jc`). For saturated wills and a **surjective** q
+    the readings coincide (`inner_eq_push_of_saturated`); without surjectivity they can differ
+    (`saturated_needs_surjective`).
   - Robust agreement over all candidate grains = agreement at the finest (`robust_agree_iff_finest`).
   - Agreement about the matter and within it are independent (`about_within_independent`).
   - Incomparability is distinct from ignorance (100.CEX4–6), but bare comparability is trivial
@@ -75,8 +86,10 @@ A component can be U in its primitive and D in most of its theorems.
 - **Dependencies.** None on other components. W's profiles are typed over X; I enters only for
   `KnowsVerdict`.
 - **Composition.** Every result of R, W and A is read "at (X, grain, mode)". Most of the log works
-  at one fixed X, where the mode is idle. 98's `AgreeOn` silently uses the outer mode (100.REV1).
-- **Class.** U as a parameter. The mode is a fork (SYNTHESIS §6: outer / inner / saturated).
+  at one fixed X, where the mode is idle. 98's `AgreeOn` silently uses the outer mode (100.REV1), so
+  `trichotomy` is stated for the outer reading.
+- **Class.** U as a parameter. The mode is a fork (SYNTHESIS §6: outer (used by `AgreeOn`, not
+  adopted; 100.Q1 open) / inner / saturated).
 - **Stipulation.** The frame is an explicit assumption, not a derived structure.
 - **Lean.** `OutcomeSpace` (integration layer), over 98's `HProfile`.
 
@@ -127,8 +140,9 @@ A component can be U in its primitive and D in most of its theorems.
   - Graded wills (95.DEF1) are a supported variation. A common scale is a hypothesis used only for
     interpersonal comparison (99.DEF1).
 - **Guarantees.** 82.THM1–4, 82.CEX3; 20.THM1; 29.THM3; 95.THM1–6; 99.THM1–6 (SYNTHESIS §5.3).
-- **Independence.** `will_not_from_evaluation`, `evaluation_not_from_will` [by construction];
-  `graded_will_not_from_evaluation`; `common_graded_not_ordinal`; Cantor (`no_space_records_all_wills`,
+- **Independence.** `will_not_from_evaluation`, `evaluation_not_from_will`,
+  `graded_will_not_from_evaluation` [all by construction]; `common_graded_not_ordinal` [genuine,
+  elementary]; Cantor (`no_space_records_all_wills`,
   `no_universal_profile_space`) bounds the material for self-inclusive wills.
 - **Dependencies.** F (the outcome type). Nothing else.
 - **Composition.** W is the hub. JC (R) is defined on W's profiles; A's rules take W's profiles; T's
@@ -153,8 +167,8 @@ A component can be U in its primitive and D in most of its theorems.
 - **Dependencies.** W, B (feasibility).
 - **Composition.** J3′ (non-coincidence, R) rests on the act law (98). The will/evaluation **role**
   distinction rests on it (99). Evaluation has no formalised law of its own (99 doubts).
-- **Class.** U, but stipulated. This is one of the three places where the core relies on a stipulated
-  law (§5).
+- **Class.** U, but stipulated. It carries two of the six stipulated laws and explicit assumptions
+  listed in §4.2 (L1 and L2).
 - **Lean.** `WillShape` (§5), `Scales`.
 
 ### R. Joint consistency and layered forms
@@ -224,14 +238,23 @@ A component can be U in its primitive and D in most of its theorems.
   positions; powers as state-changing acts (with levels for delegation); exit; networks of
   conditional covenants; why a promise binds.
 - **Assumptions.**
-  - **The binding rule E** (who may bind themselves when), or a conferring power, or a bridge `cv`:
-    one unconferred element (97.PHIL1).
-  - **The modelling law** that every normative change exercises a held power (97.PHIL2).
+  - **The binding rule E** (who may bind themselves when), or a conferring power, or a bridge `cv`.
+    It is needed for obligations to **arise from acts**: every obligation under T_S, and the
+    act-generated obligations under T_N. T_N's uncreated obligations bind without it (an `indep` duty
+    in R₀ persists under every E, the empty rule included: `indep_persists_anyRule`). **Within models
+    where every normative change exercises a held power** (97.PHIL2), and for the conferral and
+    convention routes modelled, every grounding route ends in one unconferred element (97.PHIL1). In
+    Lean this rests on `g_inert` for the one grounding model built (grant, adopt, bridge `cv`) and on
+    `no_bootstrap`, which is immediate because its hypothesis is that modelling law.
+  - **The modelling law** that every normative change exercises a held power (97.PHIL2). This is one
+    branch of a fork whose other branch (promises bind intrinsically) is **unmodelled** (SYNTHESIS
+    §6); every N result is conditional on it.
   - An initial state R₀ (T_S: no duties and no powers; T_N: richer).
   - A fixed act repertoire (92.THM1); power levels (96); the acceptance flags `ac` and `accP`.
   - Bridge principles where named: act-as-bound for networks (74.REV13), compliance and priority
     (67, 68.ARG1), entitlement (60).
-  - The validity record (101) for which acts count.
+  - Which acts count as valid is read from C's validity record only in `AttitudeBond` (101); the 92/97
+    run itself has no validity record, so N does not depend on C.
 - **Guarantees.** 60, 65, 66, 67, 70, 72, 87, 90, 92, 94 (Unify T_S notions, vows), 96.THM6–9, 97
   (SYNTHESIS §5.8). Central: 97.THM4 `tsR_iff_clean` (T_S ⇔ clean start, for every E); 97.THM5
   `tsorig_iff` (T_S on ℤ per obligation); 97.THM7–9 (grounding).
@@ -245,30 +268,36 @@ A component can be U in its primitive and D in most of its theorems.
     extends `Obligation.NormModel`; since 94, Powers ↔ Hohfeld (`toHBond_injective`, `toFrame_laws`,
     losing the content-relativity of powers, `power_content_free`); three T_S notions ordered
     (`ts92_to_ts90`, `ts67_iff_ts90`, `ts67_not_ts92`); `runR_univ` (92's law = 97's with E univ).
-  - Not bridged: `Bridges.ts_network` is a tautology (lean-audit F7, unchanged); release exists in
+  - Not bridged: `Bridges.ts_network` is a tautology (lean-audit F7; the theorem is unchanged, and
+    its docstring now marks it an immediate restatement, 102.REV1); release exists in
     `AttitudeBond` but not in the 92/97 run; acts have no actor and no simultaneity (challenge item 8).
   - Conservativity: N is conservative over W only without bridge principles (68.ARG1, 74.REV9).
-- **Class.** C. Every result is relative to the T_S/T_N start, correlativity, the invalid-promise
-  reading, the acceptance flags and the named bridge principles.
+- **Class.** C. Every result is relative to the power-exercise law (97.PHIL2; its rival, intrinsic
+  binding, is unmodelled), the T_S/T_N start, correlativity, the invalid-promise reading, the
+  acceptance flags and the named bridge principles.
 
 ### C. Commitment: attitude and bond
 
 - **Responsibility.** Commitment as an inner attitude (a will about one's own will) and as a bond (an
   obligation created by a valid promise), and how they are linked.
-- **Assumptions.** W at second (and argued third) order; N's binding rule and validity record; a
-  binding mode ext / sinc / cont; `rv` (revocation permitted); `pre` (initial bond, the T_N case).
+- **Assumptions.** W at second (and argued third) order; N's binding rule; the **validity record**
+  (101: capacity, uncoerced, understood, genuine), which is C's own free data; a binding mode
+  ext / sinc / cont; `rv` (revocation permitted); `pre` (initial bond, the T_N case).
 - **Guarantees.** 95.THM4–5, CEX3–4; 101.THM1–7 (SYNTHESIS §5.9). The attitude needs no hierarchy
-  (95.THM6). Divided wills are level conflicts, not breaches (95.CEX4).
-- **Independence.** `famK_not_principal`; `sinc_private_padoa`; `defect_vs_insincerity`;
-  `Restraint.commitment_not_definable` (from first-order wills).
+  (95.THM6). Divided wills are level conflicts, not breaches (95.CEX4). 101.THM1 (`six_realise`),
+  `no_private_extinction` and `promiser_cannot_exit` assume `m ≠ .cont`.
+- **Independence.** `famK_not_principal`; `sinc_private_padoa`; `defect_vs_insincerity`
+  (definitional); `Restraint.commitment_not_definable` (from first-order wills).
 - **Dependencies.** W (attitude), N (bond), T (trajectories), I (if understanding is private,
   101.Q2).
-- **Composition.** `bridge_ext`, `bridge_sinc`: the bond coincides with 97's run on the record of valid
-  acts, for creation and persistence only. sinc = ext with sincerity folded into validity
-  (`sinc_eq_ext_fold`).
-- **Class.** C (the mode fork). **No commitment primitive** (101.THM7): the attitude is P4a applied
-  reflexively, the bond is N's power used validly. K is free attitude data, not a new kind of
-  structure (95.PHIL2).
+- **Composition.** `bridge_ext`, `bridge_sinc`: under ext and sinc, from a clean start
+  (`hpre : ¬ N.pre`) and with no extinguishing events, the bond coincides with 97's run on the record
+  of valid acts, for creation and persistence only. sinc = ext with sincerity folded into validity
+  (`sinc_eq_ext_fold`, a reduction). **cont has no bridge**: its bond is the run plus an
+  intention-tracking lapse, which 97's run (no release) cannot express.
+- **Class.** C (the mode fork; all three modes kept). **No commitment primitive under ext and sinc**
+  (101.THM7): the attitude is P4a applied reflexively, the bond is N's power used validly. For cont
+  this is argued, not proved. K is free attitude data, not a new kind of structure (95.PHIL2).
 
 ### J. Joint will and collectives
 
@@ -368,7 +397,8 @@ graph TD
   S -.-> N
 ```
 
-**Reading.** The graph is acyclic. The two component-level cycles in core.md §2.2 (N ↔ J through
+**Reading.** The graph is acyclic. The validity record belongs to C (§2 C): it lives only in
+`AttitudeBond`, and N's 92/97 run does not read it, so there is no edge from N to C. The two component-level cycles in core.md §2.2 (N ↔ J through
 `Powers`, W ↔ N through `WillShape` §2) came from modules that mix components; they are not genuine
 dependencies. The Lean layer script places `AgreementLayers`, `OutcomeSpace`, `BindingNorm` and
 `AttitudeBond` in the integration layer because of their imports, although R, F, N's binding rule and
@@ -389,42 +419,63 @@ C carry foundational content (compare 91.ARG1).
 
 ### 4.1 Primitive structures (free parameters)
 
-Each is a free datum of the models that use it. Independence is shown by a Padoa pair: two models
-agreeing on everything else, differing on a notion that reads the datum. **All the pairs for
-P1a–P5 hold by construction** over the free product `Consolidate.Prim` (94.REV3). They show that each
-notion reads its own datum, not that the primitives are independent under further laws.
+Each is a free datum of the models that use it. The column "kind of independence evidence" says what
+the cited result actually shows (stage-102 audit, A4):
+- **definitional**: the datum is a free parameter by construction (for P1a–P5, a field of the free
+  product `Consolidate.Prim`, 94.REV3). The pair shows that a notion reads its own datum, not that
+  the datum is undefinable under further laws;
+- **genuine separation**: a non-definability result that does not hold merely because the datum is a
+  free field;
+- **reduction (not a separation)**: the cited result folds the datum into others;
+- **none**: no separating pair, or the cited result is not a separation pair.
 
-| Primitive | Component | Independence evidence | Free or law |
-|---|---|---|---|
-| P1a branching | B | `Consolidate.p1a_padoa` | free |
-| P1b order of moments; attitude clock | B, T | `p1b_padoa`; `Commitment.strangers_model` | free (clock partly bridged to the order, Unify) |
-| P2 choice partitions; act types | B | `p2_choice_padoa`, `p2_types_padoa`, `Directed.identification_padoa`; `plurality_underdetermined` | free |
-| P3 information partitions | I | `p3_padoa` | free |
-| plausibility (for belief) | I | none in Padoa form (argued: partitions are factive, belief is not) | free; **not listed** as a primitive in DEPENDENCIES §1 |
-| P4a will (each level a set) | W | `will_not_from_evaluation` | free |
-| P4b evaluation | W | `evaluation_not_from_will`; `restraint_not_threshold` | free |
-| P5 propositions | W, R | `p5_padoa` | free (the material itself; core.md §1.3) |
-| frame (X, grain, mode) | F | `grain_matters`; `push_reflects_iff_injective` | free parameter, explicitly assumed (100) |
-| P6 identification over time | P | `kept_not_definable_from_slices`, `disclosure_breaks_criteria`, `pair_endures_not_persistence_free` | free |
-| P4ˢ joint will (F-S only) | J | `shared_padoa`, `hysteresis_padoa`, `wsel_irreducible` | free under F-S; absent under F-I |
-| initial normative state R₀ (incl. P7) | N | `tn_padoa`, `indep_not_determined`, `natural_power_any_rule` | free; fixes T_S vs T_N |
-| direction datum (T_N) | N | `tn_direction_padoa` | free under T_N; under T_S the addressee |
-| validity record | N, C | `defect_vs_insincerity`; `sinc_eq_ext_fold` | **new free data (101)**; 101.Q4 asks whether it is derivable |
-| acceptance flags `ac`, `accP` | N, J | `acceptance_padoa`, `procedure_padoa`, `forks_distinct` | fork parameters |
-| power levels | N | `natural_delegation_ungrounded` | parameter (96) |
-| common scale | W | `common_graded_not_ordinal`, `degree_needs_common_scale` | **hypothesis**, interpersonal comparison only (99) |
+| # | Primitive | Component | Cited evidence | Kind of independence evidence | Free or law |
+|---|---|---|---|---|---|
+| 1 | P1a branching | B | `Consolidate.p1a_padoa` | definitional | free |
+| 2 | P1b order of moments | B | `p1b_padoa` | definitional | free |
+| 3 | attitude clock (ℕ/ℤ) | T | `Commitment.strangers_model` (agreement now, not later) | none (not a separation pair) | free (partly bridged to the order, Unify) |
+| 4 | P2 choice partitions; act types | B | `p2_choice_padoa`, `p2_types_padoa`, `Directed.identification_padoa`; `plurality_underdetermined` | definitional | free |
+| 5 | P3 information partitions | I | `p3_padoa` | definitional | free |
+| 6 | plausibility (for belief) | I | none (argued: partitions are factive, belief is not) | none | free; **not listed** as a primitive in DEPENDENCIES §1 |
+| 7 | P4a will (each level a set; binary or graded) | W | `will_not_from_evaluation`; `graded_will_not_from_evaluation` | definitional (both over the free product `(Bool → ℕ) × _`) | free |
+| 8 | P4b evaluation | W | `evaluation_not_from_will`; `restraint_not_threshold` | definitional (the pair). `restraint_not_threshold` is a hypothesis-relative non-monotonicity, not a separation of the datum | free |
+| 9 | P5 propositions | W, R | `p5_padoa` | definitional, and only for a **naming map**: the pair varies the sentence-to-set map `val`; it does not show that propositions-as-sets (`Set H`) are a separate primitive | free (the material itself; core.md §1.3) |
+| 10 | frame (X, grain, mode) | F | `grain_matters`; `push_reflects_iff_injective` | definitional: they show the verdict **depends on** the grain, not that the grain is undefinable; it is a parameter by fiat | free parameter, explicitly assumed (100) |
+| 11 | P6 identification over time | P | `kept_not_definable_from_slices` (by construction), `disclosure_breaks_criteria`, `pair_endures_not_persistence_free` | **genuine separation** (relative to criterion c′ in a toy model) | free |
+| 12 | P4ˢ joint will (F-S only) | J | `shared_padoa` (by construction), `hysteresis_padoa`, `wsel_irreducible` (near by construction) | **partly genuine**: `hysteresis_padoa` shows history-dependence; the rest definitional | free under F-S; absent under F-I |
+| 13 | initial normative state R₀ (incl. P7) | N | `tn_padoa`, `indep_not_determined`; `natural_power_any_rule` | definitional (by construction: `eff` never produces `.indep`, so unreachability of an `indep` bond is a tag, `reachability_is_tag`). `natural_power_any_rule` is not a separation pair | free; fixes T_S vs T_N |
+| 14 | direction datum (T_N) | N | `tn_direction_padoa` | definitional | free under T_N; under T_S the addressee |
+| 15 | validity record | C | `defect_vs_insincerity`; `sinc_eq_ext_fold` | **reduction (not a separation)**: `sinc_eq_ext_fold` folds sincerity into validity; `defect_vs_insincerity` only separates two free fields (definitional) | **new free data (101)**; 101.Q4 asks whether it is derivable |
+| 16 | acceptance flags `ac`, `accP` | N, J | `acceptance_padoa`, `procedure_padoa`, `forks_distinct` | definitional (the flags are parameters of `eff`) | fork parameters |
+| 17 | power levels | N | `natural_delegation_ungrounded` | none (not a separation pair: it shows that groundedness depends on R₀) | parameter (96) |
+| 18 | common scale | W | `common_graded_not_ordinal`, `degree_needs_common_scale` | **genuine separation**, elementary: orderings do not fix the common graded set | **hypothesis**, interpersonal comparison only (99) |
 
-### 4.2 Laws (stipulated, not derived)
+**The count, stated once.** The table lists **eighteen primitive data**. By kind of evidence:
+eleven definitional (rows 1, 2, 4, 5, 7, 8, 9, 10, 13, 14, 16), two genuine separations (P6, the
+common scale), one partly genuine (P4ˢ), one reduction (the validity record), and three with none
+(the attitude clock, plausibility, power levels). Four of the eighteen are present only on a branch
+or for some targets: P4ˢ (F-S), the direction datum (T_N), the common scale (a hypothesis, for
+interpersonal comparison) and plausibility (belief only). The count does **not** include the
+model-level free parameters that are not proposed as primitives: the response map (J3′), reciprocal
+rules F₁, F₂, rivalry and actor of a transfer, the binding mode and `rv`, `pre`, update laws, the
+revision record, the choice record, the protocol, and the second-order will K (within P4a). Nor does
+it include the stipulated laws and explicit assumptions, which are listed once in §4.2.
 
-| Law | Where | What rests on it | Evidence that it is not derivable |
-|---|---|---|---|
-| **act law**: the will guides choice (82.PHIL2) | L | the will/evaluation role distinction (99.THM5); J3′ (98); 82.THM5's `guided_fulfils` | `role_not_from_material`; `law_padoa`; 83.REV8: CEX4 holds by construction of the laws |
-| **information law**: invariant vs conditioning (82.PHIL2) | L | will vs belief | `law_padoa`; `info_law_blind` |
-| **binding rule E** / one unconferred element (97) | N | every obligation under T_S; `ts_reachable_iff` (⇐), `exit_padoa`, `acceptance_padoa`, the binding half of `procedure_padoa`, `vts_reachable_iff` (⇐) (`witnesses_need_rule`) | `rule_padoa`; `bridge_padoa`; `runR_inert`; `no_bootstrap` |
-| **every normative change exercises a held power** (97.PHIL2) | N | 97's "without some unconferred element nothing binds" | a modelling law; a theory of intrinsically binding promises rejects it |
-| **frame given, not agreed** (100) | F | every verdict | `no_infinite_descent` (ℕ-time); origin idle |
-| bridge principles: act-as-bound, compliance, priority, entitlement | N | 65, 66, 70 networks; 60; 67 | named per result (68.ARG1, 74.REV13) |
-| **binding mode** ext / sinc / cont | C | which facts are public for the promisee's claim | a fork, not a law to choose (101.PHIL1) |
+### 4.2 Laws and explicit assumptions (stipulated, not derived): the single list
+
+There are **six**. Every other section refers to them by number.
+
+| # | Law or assumption | Where | What rests on it | Evidence that it is not derivable |
+|---|---|---|---|---|
+| L1 | **act law**: the will guides choice (82.PHIL2) | L | the will/evaluation role distinction (99.THM5); J3′ (98); 82.THM5's `guided_fulfils` | `role_not_from_material`; `law_padoa`; 83.REV8: CEX4 holds by construction of the laws |
+| L2 | **information law**: invariant vs conditioning (82.PHIL2) | L | will vs belief | `law_padoa`; `info_law_blind` |
+| L3 | **binding rule E** / one unconferred element (97) | N | obligations **arising from acts**: every obligation under T_S, the act-generated ones under T_N (not T_N's uncreated obligations, `indep_persists_anyRule`); `ts_reachable_iff` (⇐), `exit_padoa`, `acceptance_padoa`, the binding half of `procedure_padoa`, `vts_reachable_iff` (⇐) (`witnesses_need_rule`) | `rule_padoa` (nearly by construction); `bridge_padoa`; `runR_inert`; `no_bootstrap` (immediate) |
+| L4 | **every normative change exercises a held power** (97.PHIL2) | N | 97's "without some unconferred element nothing binds", and with it every N result | a modelling law; its rival (promises bind intrinsically) is an **unmodelled** fork branch (SYNTHESIS §6) |
+| L5 | **frame given, not agreed** (100), **on well-founded time** | F | every verdict | `no_infinite_descent` (the well-foundedness of ℕ, immediate); origin idle. On ℤ-time a beginningless tower of agreed frames is consistent and is kept as a variation (SYNTHESIS §6) |
+| L6 | **bridge principles in N**: act-as-bound, compliance, priority, entitlement | N | 65, 66, 70 networks; 60; 67 | named per result (68.ARG1, 74.REV13) |
+
+The **binding mode** ext / sinc / cont (C) is not on this list: it is a fork, not a law to choose
+(101.PHIL1; SYNTHESIS §6).
 
 ### 4.3 What is derived (no new primitive), with the bridge
 
@@ -437,7 +488,7 @@ notion reads its own datum, not that the primitives are independent under furthe
 | Hohfeld's eight positions | one relation | 90.THM2 |
 | non-coincidence | difference-making + response map | 98.THM4 |
 | commitment attitude | P4a reflexively | 95.THM4–5 |
-| commitment bond | N's power used validly | 101.THM7 `bridge_ext`, `bridge_sinc` |
+| commitment bond (ext, sinc) | N's power used validly | 101.THM7 `bridge_ext`, `bridge_sinc` (clean start, no extinguishing events). Under cont: **no bridge** (§6) |
 | abiding (non-narrowing, love-abiding, presence) | closure along time | 96.THM1–2 |
 | reciprocal purpose | fixed points of rules on wills | 96.THM7–8 |
 | delegation | levelled powers | 96.THM9 |
@@ -450,18 +501,29 @@ notion reads its own datum, not that the primitives are independent under furthe
 
 ## 5. Where the core relies on stipulated laws or explicit assumptions
 
-1. **The act law (82.PHIL2).** Without it, will and evaluation are told apart only as free data
-   (`role_not_from_material`), and J3′ loses its meaning. With it, the will is the attitude that
-   guides choice where the two diverge (`role_from_law`). Evaluation is identified only negatively.
-2. **The binding rule (97).** T_S yields no obligations unless some self-directed enabling rule exists
-   (`runR_inert`, `generative_iff`). That rule is unconferred under T_S as much as under T_N. The
-   difference is that T_S excludes uncreated **obligations** and uncreated powers **over others**
-   (97.THM4, CEX1–2). Grounding by conferral or convention moves the question but ends in one
-   unconferred element (97.THM7–9).
-3. **The frame (100).** Every verdict is relative to (X, grain, mode). Its origin is idle for the
-   verdict but not for legitimacy. Who draws the grain can manufacture concord (100.THM8).
-4. **The modelling law that every normative change exercises a held power (97.PHIL2).**
-5. **Bridge principles in N** (act-as-bound, compliance, priority, entitlement), named per result.
+The laws are listed once, in §4.2 (L1–L6). This section says what each costs.
+
+- **L1 (act law).** Without it, will and evaluation are told apart only as free data
+  (`role_not_from_material`), and J3′ loses its meaning. With it, the will is the attitude that
+  guides choice where the two diverge (`role_from_law`). Evaluation is identified only negatively.
+  L2 (information law) separates will from belief in the same way.
+- **L3 (binding rule).** T_S yields no obligations unless some self-directed enabling rule exists
+  (`runR_inert`, `generative_iff`). That rule is unconferred under T_S as much as under T_N. T_N's
+  uncreated obligations do not need it (`indep_persists_anyRule`); obligations that arise from acts
+  do. The difference between the starts is that T_S excludes uncreated **obligations** and uncreated
+  **powers**: `tsR_iff_clean` requires `R0.pow = ∅`, and `pow` includes self-pairs (p, p). So T_S
+  also excludes uncreated self-procedure powers, not only powers over others (97.THM4, CEX1–2). 97's
+  doubts record this: 92's `Traced` treats an unconferred self-power over a procedure as non-T_S, so
+  97.THM4's line falls between self-binding **acts** and **procedure** powers. Grounding by conferral
+  or convention moves the question but, within L4 and for the routes modelled, ends in one
+  unconferred element (97.THM7–9; `g_inert` for the one grounding model built, and the immediate
+  `no_bootstrap`).
+- **L4 (power-exercise law).** It is the condition of every N result and of L3's grounding claim. Its
+  rival, intrinsically binding promises, is unmodelled (SYNTHESIS §6).
+- **L5 (frame).** Every verdict is relative to (X, grain, mode). Its origin is idle for the verdict but
+  not for legitimacy. Who draws the grain can manufacture concord (100.THM8). "Given, not agreed" is
+  forced only on well-founded time.
+- **L6 (bridge principles in N)**: act-as-bound, compliance, priority, entitlement, named per result.
 
 ---
 
@@ -470,8 +532,9 @@ notion reads its own datum, not that the primitives are independent under furthe
 1. **Plausibility.** Belief needs a structure (`Belief.pl`) that is neither partitions nor wills, has
    no Padoa pair, and is not in the primitive list (core.md §1.1, still open).
 2. **The validity record (101).** It is free normative data about acts (capacity, uncoerced,
-   understood, genuine). "Understood" may belong to I, "uncoerced" to B's choice structure, and
-   "capacity" may duplicate E (101 doubts; 101.Q4). It does not yet sit in one component.
+   understood, genuine), placed in C (§2 C). "Understood" may belong to I, "uncoerced" to B's choice
+   structure, and "capacity" may duplicate E (101 doubts; 101.Q4). Its only evidence is a reduction
+   (`sinc_eq_ext_fold`) and a definitional pair.
 3. **"Own act" in N.** Acts in `Powers` and `BindingNorm` have no actor and no simultaneity, so
    T_S-reachability characterises a provenance tag (`Challenge.reachability_is_tag`). N is not yet
    linked to B's choice cells (challenge item 8; 97 doubts).
@@ -491,6 +554,31 @@ notion reads its own datum, not that the primitives are independent under furthe
     component in R (98, open).
 11. **84.OPEN1.** Without a criterion of honest encoding stronger than uniformity, the claim that JC
     generates the thin senses is conditional (`Challenge.disagreement_is_uniform_overlap`).
+12. **cont has no bridge to N.** `bridge_ext` and `bridge_sinc` cover ext and sinc only, from a clean
+    start and with no extinguishing events. Under cont the bond is the run plus an intention-tracking
+    lapse, which 97's run (no release) cannot express; `six_realise`, `no_private_extinction` and
+    `promiser_cannot_exit` exclude cont. "No commitment primitive" is therefore proved for ext and
+    sinc and argued for cont. cont stays a kept fork.
+13. **The power-exercise law (L4) has an unmodelled rival.** Intrinsically binding promises (97.PHIL2)
+    have no model, so every N result sits on one branch of that fork.
+14. **Infinitely many parties.** `JointConsistent` is full intersection for every ι. The alternatives
+    (every finite subgroup consistent; ultrafilter-many parties) were never compared, and the choice
+    is unmade (24.OPEN1; SYNTHESIS §6).
+
+**Scope boundaries (stage-102 audit, A15).** These are limits of what the core can state, recorded
+so that the release is read within them.
+- **Fixed populations.** The index set ι of parties is fixed in every component: persistence is an
+  `Equiv.Perm ι` per time (P), joint wills are `Wof` over a fixed ι (J), bond bearers are elements of
+  ι (N), and commitment is a bond of a fixed bearer (C). Fission, fusion, entry, exit and successors
+  are **not statable**; absent members can only be faked as neutral wills (`abstention_is_neutrality`).
+  Inheritance of bonds by successors, or a covenant with later generations, cannot be written. This
+  limits P, J, N and C, not only P (81.OPEN1; the audit suggests reclassifying it from E to F, which
+  is left to the user).
+- **Agreement of wills only.** "Agreement" in this core is practical agreement of wills. R's
+  components and agreement-that are defined on wills. Agreement **on facts** has no formal object
+  beyond the attitude-blind root (JC of belief sets is statable, and will-equality gives an
+  Aumann-style "same posterior", 09.REM2, a remark). Agreement **about norms** (each party's view of
+  what E or R₀ is) has no formal object: N models norms, not attitudes towards them.
 
 ---
 
@@ -503,11 +591,14 @@ notion reads its own datum, not that the primitives are independent under furthe
   and L for non-coincidence.
 - **Over time:** add T (clock, abiding) and, for subgroups and attribution, P.
 - **For obligation and covenant:** add N, with its explicit binding rule, R₀, and the forks; C for
-  commitment as attitude and bond.
+  commitment as attitude and bond, with its validity record.
 - **For joint will:** add J under F-S, or nothing beyond R under F-I.
 - **Everything else** (E, S) is optional, each separated by a pair, most by construction.
 
 The core is small only for joint consistency at a time. For the investigation's own targets it is a
-layered set of components with about seventeen independent data (§4.1), three stipulated laws or
-explicit assumptions (act law, binding rule, frame), and a dozen kept forks. That is the irreducible
-complexity the notes support.
+layered set of components with **eighteen primitive data** (§4.1; four of them branch- or
+target-conditional), **six stipulated laws or explicit assumptions** (§4.2, L1–L6), and the kept
+forks of SYNTHESIS §6 (eighteen rows, one of them with an unmodelled branch). Of the eighteen data,
+only P6 and the common scale have genuine separation results, and P4ˢ partly (`hysteresis_padoa`);
+the others are free parameters by construction, a reduction, or have no separation evidence (§4.1).
+That is the irreducible complexity the notes support, stated with the strength of its evidence.

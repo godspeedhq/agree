@@ -67,3 +67,8 @@ Forgiveness stays deferred.
 
 *Standing check.* No new results. Synthesis citations were grepped against the Lean by the drafting
 agent. The module and theorem counts come from DEPENDENCIES.
+
+*[REV 103: the adversarial audit's findings are applied (consolidation/audit-102.md). CORE counts
+eighteen primitive data by kind of evidence (only P6 and the common scale are genuine separations,
+and P4ˢ partly) and six stipulated laws or assumptions (L1–L6). Fission and fusion limit P, J, N and C,
+not only persistence. The status is no longer "draft".]*

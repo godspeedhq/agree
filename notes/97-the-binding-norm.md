@@ -155,3 +155,10 @@ power. That is a modelling law, which a theory of intrinsically binding promises
   - the grounding model has no withdrawal of grants and no third-order power;
   - one E covers promise, accept and acceptDec together;
   - "own act" is still a provenance label not yet linked to the choice structure (challenge item 8).
+
+*[REV 103 (audit-102 A3, A11): the binding rule is needed for obligations that **arise from acts** (all of
+T_S; the act-generated part of T_N). T_N's uncreated obligations bind without it
+(`indep_persists_anyRule`, the empty rule included). PHIL1's "every route ends in one unconferred
+element" holds within PHIL2's modelling law and for the conferral and convention routes modelled; in
+Lean it rests on `g_inert` (one grounding model) and on the immediate `no_bootstrap`. THM4: T_S also
+excludes uncreated self-procedure powers.]*

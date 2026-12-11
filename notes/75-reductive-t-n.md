@@ -104,3 +104,5 @@ compliant non-empty wills forces all wills to its outcome. ✓L
 **75.OPEN1.** *([REV] answered in 76.THM3.)* Partial neutrality: rules neutral only among outcomes some party distinguishes. Is the
 residual asymmetry then confined to ties, as 26.THM5's authority was confined to residual
 indeterminacy?
+
+*[REV 103 (audit-102 A5): THM1 is immediate, a restatement of 17.THM1.]*

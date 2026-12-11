@@ -152,3 +152,8 @@ models].** ✓L Exact characterisation of the possible (intention, bond) histori
 *[REV 102: reconciliation of 29.THM3, 95.PHIL2 and THM7. Commitment's content is not definable from
 first-order wills (29.THM3); it is free attitude data at the second level (K, within P4a reflexively,
 95.PHIL2); so "no commitment primitive" means no new *kind* of primitive, not no new data.]*
+
+*[REV 103 (audit-102 A2): THM1 and THM7 are proved for ext and sinc only. `bridge_ext` and `bridge_sinc`
+assume no initial bond (`¬ N.pre`) and no extinguishing events, and `six_realise`,
+`no_private_extinction` and `promiser_cannot_exit` assume m ≠ cont. Under cont, "no commitment
+primitive" is argued, not proved. cont stays a kept fork. The validity record belongs to component C.]*

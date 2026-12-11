@@ -1177,3 +1177,6 @@ None of this is a claim about the texts' meaning, and none of it is a claim abou
 - Carried over without re-fetching: John 1:1 Greek (04.LING11); Deut
   6:4 WLC parse (04.LING5); Matt 11:27 and John 10:15 Greek (59, 69). These are marked in the text
   where used.
+
+*[REV 103 (audit-102 A16): "the passages that name a will name two" holds of the **fetched** passages
+only; unfetched passages such as John 4:34 and 6:39–40 speak of one will.]*

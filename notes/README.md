@@ -44,6 +44,10 @@ refer back precisely.
 
 ## Index
 
+**Start here:** [SYNTHESIS.md](SYNTHESIS.md) (what the log establishes, stages 00–101) and
+[CORE.md](CORE.md) (the candidate foundational core), both written at stage 102 and revised after
+the adversarial audit ([consolidation/audit-102.md](consolidation/audit-102.md)).
+
 - [00 — Foundations: what must be true for "agree" to mean anything](00-foundations.md)
 - [01 — Sameness, compatibility, co-determination; differentiated unity](01-sameness-compatibility-codetermination.md)
 - [02 — Where possibility lives: "one will" vs "compatible wills"](02-locus-of-possibility.md)
@@ -101,7 +105,7 @@ refer back precisely.
 - [54 — The levels of joint agreement, built; the rebuild completed](54-levels-built.md)
 - [55 — A leader inside a partial symmetry](55-leader-in-a-partial-symmetry.md)
 - [56 — Sixth audit (stages 46, 48–54)](56-sixth-audit.md)
-- [57 — Synthesis: what stages 00–56 establish](57-synthesis.md) — **start here**
+- [57 — Synthesis: what stages 00–56 establish](57-synthesis.md) (superseded as a starting point by [SYNTHESIS.md](SYNTHESIS.md) and [CORE.md](CORE.md))
 - [58 — Commitment over time, built](58-commitment-over-time.md)
 - [59 — Scripture revisited in the light of the results](59-scripture-revisited.md)
 - [60 — Trust, reliance, obligation and breach](60-trust-reliance-breach.md)
@@ -147,6 +151,7 @@ refer back precisely.
 - [100 — The outcome space and its grain](100-the-outcome-space.md) (report in [consolidation/outcome-space.md](consolidation/outcome-space.md))
 - [101 — Commitment as attitude and as bond](101-attitude-and-bond.md) (report in [consolidation/attitude-bond.md](consolidation/attitude-bond.md))
 - [102 — Synthesis and candidate core (draft)](102-synthesis-and-core-draft.md): [SYNTHESIS.md](SYNTHESIS.md), [CORE.md](CORE.md)
+- [103 — Adversarial audit of the synthesis; repairs; provisional release 0.1.0](103-audit-repairs-and-release.md) (audit in [consolidation/audit-102.md](consolidation/audit-102.md); [RELEASE.md](../RELEASE.md))
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

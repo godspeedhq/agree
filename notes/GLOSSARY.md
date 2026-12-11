@@ -359,7 +359,8 @@ on a value, wills coinciding, and a will fitting the world are all special cases
 encodings, sameness alone cannot produce overlap.
 
 **Persistence (P6)** [81] — That a party at one time is a particular party later. Not needed to tell
-whether people agree; needed to tell whether anyone broke their word. Once parties have shared all their information,
+whether the whole group agrees, in a fixed population (94.REV2); needed for subgroups, and to tell
+whether anyone broke their word. Once parties have shared all their information,
 memory and causal links no longer fix who is who (shown in a toy model; 81, 83.REV1).
 
 **Mutual provenance** [73] — Each party knows through the other's act. It is symmetric and, for two parties
@@ -390,8 +391,9 @@ consistency plus a shared stance. Commitment preserves joint consistency but not
 **Will-equality vs coincidence** [98] — "Coincide" has meant both *equal wills* (09, 12, 33, 84)
 and an *accidental match* (00.ARG1). Stage 98 keeps "will-equality" for the first.
 
-**Binding norm** [97] — The rule that lets a person bind themselves by promising. Nothing
-binds without it. T_S allows such an unchosen rule, but no unchosen obligations.
+**Binding norm** [97] — The rule that lets a person bind themselves by promising. No obligation
+is *created* without it. Uncreated obligations (T_N) bind without it. T_S allows such an unchosen
+rule, but no unchosen obligations.
 
 **Abides** [96] — A relation that, once it holds, keeps holding from then on. Commitment that
 does not narrow, and remaining in love, are both instances.

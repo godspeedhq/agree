@@ -141,6 +141,17 @@ theorem jc_pull_not_surj :
   have := hx true
   simp [pull] at this
 
+/-- The converse of `jc_pull_iff` (102 audit A7): with at least one party, pullback along q
+preserves joint consistency for every profile exactly when q is surjective. -/
+theorem jc_pull_preserves_iff_surjective [Nonempty ι] (q : X → Y) :
+    (∀ Q : Profile ι Y, JointConsistent Q → JointConsistent (pull q Q)) ↔
+      Function.Surjective q := by
+  refine ⟨fun h y => ?_, fun hq Q hQ => (jc_pull_iff hq Q).2 hQ⟩
+  have hQ : JointConsistent (fun _ : ι => ({y} : Set Y)) :=
+    (jc_iff_exists _).2 ⟨y, fun _ => rfl⟩
+  obtain ⟨x, hx⟩ := (jc_iff_exists _).1 (h _ hQ)
+  exact ⟨x, hx (Classical.arbitrary ι)⟩
+
 theorem shared_pull_iff {q : X → Y} (hq : Function.Surjective q) (Q : Profile ι Y) :
     SharedStance (pull q Q) ↔ SharedStance Q := by
   constructor
@@ -355,6 +366,19 @@ theorem inner_eq_push_of_saturated {q : X → Y} (hq : Function.Surjective q) (P
   refine Set.Subset.antisymm (inner_subset_push hq P i) ?_
   rintro y ⟨x, hx, rfl⟩ x' hx'
   exact (saturated_iff q _).1 (hs i) x x' hx'.symm hx
+
+/-- CEX (102 audit A8): `inner_eq_push_of_saturated` needs surjectivity. Under the non-surjective
+grain `Unit → Bool` the empty will is saturated, but its inner and outer readings differ. -/
+theorem saturated_needs_surjective :
+    Saturated (fun _ : Unit => true) (∅ : Set Unit) ∧
+      inner (fun _ : Unit => true) (fun _ : Bool => (∅ : Set Unit)) true ≠
+        push (fun _ : Unit => true) (fun _ : Bool => (∅ : Set Unit)) true := by
+  refine ⟨by ext x; simp, ?_⟩
+  intro h
+  have hf : false ∈ inner (fun _ : Unit => true) (fun _ : Bool => (∅ : Set Unit)) true := by
+    intro x hx; simp at hx
+  rw [h] at hf
+  simp [push] at hf
 
 variable {A : Type}
 

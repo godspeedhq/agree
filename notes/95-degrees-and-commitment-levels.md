@@ -149,3 +149,6 @@ free", they need none (`binary_scale_free`).]*
 
 *[REV 101: Q2 is now a choice among three models of binding (ext, sinc, cont), all kept; sinc is ext
 with sincerity as a validity condition of the act (`sinc_eq_ext_fold`).]*
+
+*[REV 103 (audit-102 A6): `graded_will_not_from_evaluation` holds by construction (a free product), not in
+general.]*

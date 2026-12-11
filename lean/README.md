@@ -1,7 +1,9 @@
 # Lean 4 prototype
 
 A small formalisation of results from the notes. Its purpose is to **test** the informal definitions,
-not to translate the whole investigation. See `notes/24-third-audit-and-lean.md` for what it changed.
+not to translate the whole investigation. See `notes/24-third-audit-and-lean.md` for what it changed. For what the
+library establishes, start with `notes/SYNTHESIS.md` and `notes/CORE.md` (stage 102), which cite the
+theorems by name.
 
 ## Build
 

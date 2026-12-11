@@ -685,6 +685,7 @@ import Agree
 #print axioms Agree.OutcomeSpace.jc_of_jc_pull
 #print axioms Agree.OutcomeSpace.jc_pull_iff
 #print axioms Agree.OutcomeSpace.jc_pull_not_surj
+#print axioms Agree.OutcomeSpace.jc_pull_preserves_iff_surjective
 #print axioms Agree.OutcomeSpace.shared_pull_iff
 #print axioms Agree.OutcomeSpace.meaningful_pull_iff
 #print axioms Agree.OutcomeSpace.concord_pull_iff
@@ -709,6 +710,7 @@ import Agree
 #print axioms Agree.OutcomeSpace.jc_of_jc_inner
 #print axioms Agree.OutcomeSpace.inner_destroys_jc
 #print axioms Agree.OutcomeSpace.inner_eq_push_of_saturated
+#print axioms Agree.OutcomeSpace.saturated_needs_surjective
 #print axioms Agree.OutcomeSpace.responds_lift
 #print axioms Agree.OutcomeSpace.responds_of_pull
 #print axioms Agree.OutcomeSpace.responsiveness_lost
