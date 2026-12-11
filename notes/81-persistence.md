@@ -138,3 +138,6 @@ The persistence half is what remains, and it is primitive only for attribution.
 
 **81.OPEN1.** Fission and fusion: re-identification by relations rather than bijections. What
 replaces "breach" when one earlier holder has two successors?
+
+*[REV 94.REV2: THM1's "idle for agreement" holds for the whole group in a fixed population only;
+for subgroups it fails (`Challenge.pair_endures_not_persistence_free`).]*

@@ -52,3 +52,6 @@ import Agree.Collective
 import Agree.JointWill
 import Agree.Hohfeld
 import Agree.Powers
+import Agree.Consolidate
+import Agree.Unify
+import Agree.Challenge

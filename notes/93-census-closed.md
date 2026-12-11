@@ -100,3 +100,6 @@ itself has held: 754 theorems, no sorry, standard axioms only.
 - Where an audit revised an answer, the REV is cited.
 - "Answered" includes "both readings kept".
 - The classifications into E or fork are mine, argued, not proved.
+
+*[REV 94.REV4: the closure is withdrawn. The consolidation challenge found two unasked foundational
+questions (outcome space; binding norm), and three answers here rest on foundational conditions. See 94.]*

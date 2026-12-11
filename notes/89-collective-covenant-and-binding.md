@@ -204,3 +204,6 @@ from commitment?
 outputs? Does it affect outputs already made?
 
 *[REV 92: 89.OPEN1 and 89.OPEN2 investigated (92.CEX4, 92.THM5–6, CEX3).]*
+
+*[REV 94.REV1: accepting a procedure as committing is now an explicit fork `accP` (Unify.lean);
+THM15 is its `accP = true` instance.]*
