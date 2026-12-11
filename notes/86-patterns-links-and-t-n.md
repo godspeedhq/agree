@@ -131,3 +131,7 @@ Both remain separately identifiable, as the user asked for T_S and T_N, and neit
 - **(f):** each breach and regard criterion has holding and failing witnesses.
 - **Scope:** all models are Bool, two-party. Strategies as own acts is a modelling choice.
   `committed` is a single flag, so per-party attribution is not modelled.
+
+*[REV 89: 86.Q1 and 86.Q2 investigated conditionally. A linking covenant binds the pair; individual
+duties come from an adopted protocol; binding without acceptance of the particular obligation
+arises under T_S via prior acceptance of a procedure (89.PHIL1–2).]*

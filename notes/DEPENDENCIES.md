@@ -80,6 +80,9 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 90.THM1–15, CEX1–5 ✓L | Hohfeld's eight positions from one relation; standalone entitlement dissolves into liberty/power/immunity or another bearer (orphan claims remain, non-correlative model); one bond structure for direction; override vs extinction differ exactly when obstacles clear | 67, 81, 87 |
+| 89.THM1–15, CEX1–6 ✓L | a linking covenant binds the pair; individual duties come from an adopted protocol, not the covenant; others' will never binds; prior acceptance of a procedure binds dissenters within scope; coercion is theory-relative | 26, 66, 67, 80, 86 |
+| 88.THM1–9, CEX1–5 ✓L | F-I is the always-revising case of an emergent joint will; hysteresis makes it irreducible to current overlap; divergence, error, breach and legitimate revision separate | 12, 13, 17, 58, 81 |
 | 87.THM1–3, CEX1–5 ✓L | agreement invariant under per-agent relabelling of acts; type-sameness needs a fixed identification; direction (owed to) is an addressee under T_S and a further datum under T_N(obl), not recoverable from beneficiaries | 01, 14, 26, 60, 67 |
 | 86.THM1–5, CEX1–5 ✓L | sequential linking covenants reduce to individual strategy commitments; simultaneous ones need a linking will and name no breacher; T_N networks equal T_S networks; T_N(obl) only reclassifies breach; love-as-good needs a supplied standard | 08, 12, 22, 58, 66, 67, 73 |
 | 85.THM1–6, CEX1–4 ✓L | surprise-driven reconceiving is lexicographic learning; unsurprised reconceiving is learning under no fixed rank; awareness not definable from plausibility; overlap of wills is intensional; agreement-that is not | 25, 60, 63, 70 |
@@ -165,7 +168,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 627 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 721 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -204,6 +207,9 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Reconceive | 85.THM1–6, 85.CEX1–4 |
 | UnityLink | 86.THM1–5, 86.CEX1–5 |
 | Directed | 87.THM1–3, 87.CEX1–5 |
+| JointWill | 88.THM1–9, 88.CEX1–5 |
+| Collective | 89.THM1–15, 89.CEX1–6 |
+| Hohfeld | 90.THM1–15, 90.CEX1–5 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

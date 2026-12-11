@@ -366,6 +366,21 @@ memory and causal links no longer fix who is who (81, 83.REV1).
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Hohfeld's positions** [90] — Four pairs: claim/duty (I am owed; you must), liberty/no-claim (I
+may; you cannot stop me by right), power/liability (I can change our arrangement; you are exposed to
+that), immunity/disability (you cannot change my position). Only claims match duties.
+
+**Override vs extinction** [90] — A promise blocked by a higher obligation is overridden if it comes
+back once the obstacle goes, and extinguished if it does not.
+
+**Divergence, error, breach, legitimate revision** [88] — Divergence: my will differs from ours.
+Error: departing from a joint will that has authority or correctness. Breach: failing a commitment.
+Legitimate revision: changing my will without breach.
+
+**Collective covenant** [89] — A covenant whose bearer is the group, such as "we'll match". On its
+own it names no one at fault when it fails. Individual duties come from an agreed way of carrying it
+out.
+
 **Owed to (direction)** [87] — Whom an obligation is owed to. For a promise, the person it was
 made to, who need not be the one who benefits. It cannot be worked out from who benefits.
 

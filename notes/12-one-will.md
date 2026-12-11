@@ -317,3 +317,7 @@ only jointly.
   produce agreement patterns that individual wills cannot (connecting to 11.THM4)?
 - **12.OPEN4** *([REV] answered in 80: coherent, but splits into group, counterpossible and mechanism readings.)* Do interventions on individual wills make sense at all when wills are necessarily
   linked? That is, are the counterfactuals in 12.THM3 well-defined, or counterpossible?
+
+*[REV 88: F-S and F-I are kept as separately identifiable models and placed in one structure: an
+emergent joint will W that persists between joint revisions. F-I is the case of revision at every
+moment (88.THM5). 12.THM4 is machine-checked as 88's `rect_iff_product`.]*

@@ -132,6 +132,9 @@ refer back precisely.
 - [85 — Coming to see a new possibility; contents finer than possibilities](85-reconceiving-and-fine-content.md)
 - [86 — Are patterns in acts enough for covenant? Do unity, love and covenant need T_N?](86-patterns-links-and-t-n.md)
 - [87 — Must act types be shared? Is "owed to" a primitive?](87-act-types-and-direction.md)
+- [88 — One will held jointly, or the overlap of many? Both, in one structure](88-joint-and-individual-wills.md)
+- [89 — Covenants that bind a relationship; binding without acceptance](89-collective-covenant-and-binding.md)
+- [90 — Entitlement, direction and invalid promises (Hohfeld)](90-hohfeld-direction-invalid-promises.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

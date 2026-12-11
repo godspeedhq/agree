@@ -48,3 +48,6 @@ import Agree.PrimarySense
 import Agree.Reconceive
 import Agree.UnityLink
 import Agree.Directed
+import Agree.Collective
+import Agree.JointWill
+import Agree.Hohfeld

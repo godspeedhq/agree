@@ -95,10 +95,12 @@ same act" (the diagonal) into its opposite, while overlap is preserved. ✓L
   third.
 - No rule from (indep, ben) yields direction.
 
-**87.CEX4 (`ent_further_padoa`) [model; by construction].** If entitlement is free, there is an
+**87.CEX4 (`ent_further_padoa`) [model; by construction].** *[REV 90.THM4: dissolves; the stray
+entitlement is a duty of another bearer. Only orphan claims need a free component.]* If entitlement is free, there is an
 entitlement with no matching obligation. ✓L
 
-**87.CEX5 (`priority_gap`) [model].** In 67's priority witness the content is in `obl` and promised,
+**87.CEX5 (`priority_gap`) [model].** *[REV 90.THM15: the gap combines the dilemma reading's
+obligation with the priority reading's entitlement; each reading alone is correlative.]* In 67's priority witness the content is in `obl` and promised,
 yet `¬Valid`: bound without entitling. ✓L
 
 **87.PHIL1 (verdict on 14.OPEN2).**
@@ -135,3 +137,6 @@ yet `¬Valid`: bound without entitling. ✓L
 - **(f):** each held-equal criterion is a free field and could differ.
 - **Substance:** THM1 (first half), CEX1, CEX5.
 - **Scope:** `Option Ag` allows at most one claimant. `ben` is given, not reduced to wills.
+
+*[REV 90: 87.Q1–Q3 investigated; see 90.PHIL1–3. Both correlative and non-correlative models are
+kept.]*
