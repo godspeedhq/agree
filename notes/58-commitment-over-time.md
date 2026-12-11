@@ -186,3 +186,5 @@ no". Commitments "0 chooses yes" and "1 chooses no" are each keepable, and not j
   to all commitments keeps agreement", are not yet modelled in the tree.
 
 *[REV 95.CEX3: THM5's family is a genuine second-order will, not storable as one set.]*
+
+*[REV 98.THM6: THM1 preserves joint consistency, not concord (`committed_breaks_concord`).]*

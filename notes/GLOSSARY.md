@@ -366,6 +366,16 @@ memory and causal links no longer fix who is who (shown in a toy model; 81, 83.R
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Joint consistency** [98] — The accurate name of the log's root "agreement" (since 09): some
+outcome satisfies everyone's will. It is necessary for richer agreement only where that agreement
+says the wills fit, and it is never sufficient.
+
+**Concord; shared stance** [98] — A shared stance is something everyone rules out. Concord is joint
+consistency plus a shared stance. Commitment preserves joint consistency but not concord.
+
+**Will-equality vs coincidence** [98] — "Coincide" has meant both *equal wills* (09, 12, 33, 84)
+and an *accidental match* (00.ARG1). Stage 98 keeps "will-equality" for the first.
+
 **Binding norm** [97] — The rule that lets a person bind themselves by promising. Nothing
 binds without it. T_S allows such an unchosen rule, but no unchosen obligations.
 

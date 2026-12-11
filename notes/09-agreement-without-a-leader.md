@@ -482,3 +482,6 @@ Recorded so that the correction does not overshoot.
 - **09.OPEN6** Is there a notion of agreement that is anonymous but **not** reducible to the
   intersection of individual wills? For example, could the β ("one will") option of 02 be expressed as
   a joint will that is not an intersection? This connects to 08.OPEN2.
+
+*[REV 98.REV1: DEF1/2's "agree" (Agr₀₉) is **joint consistency**; DEF2's "coincide" is **will-equality**,
+not 00.ARG1's accidental match.]*

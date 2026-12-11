@@ -108,3 +108,6 @@ attitude law (82.CEX4). That is a difference of role, not of sense of "agree".
 
 **84.OPEN1.** Formalise an honesty criterion stronger than uniformity, and check which of THM1's
 encodings survive it.
+
+*[REV 98: the root is renamed **joint consistency**; "coincidence" in the thin senses is will-equality.
+There is no single primary sense: richer forms are conjunctions of independent components (98).]*

@@ -97,3 +97,8 @@ not negotiated. *(Reading clarified in 02.REV2.)* *(Split into two questions in 
   second bearer.)* Which reading of "agree" is primary, or does one generate the others?
 - **00.OPEN2** Should identity be grounded in state, role, relation or bare index?
 - **00.OPEN3** How should "the entity's own disposition" (00.ARG2) be made precise?
+
+*[REV 98: CONJ1 is exactly true of the root (joint consistency) and false of every richer form; the
+starting question is answered as a layering (98). §2's "2 participants cannot separate sameness from
+compatibility" is incorrect as worded (84.CEX1); what needs three is pairwise vs joint failure. ARG1's
+snapshot claim is machine-checked (`snapshot_padoa`).]*

@@ -257,3 +257,5 @@ claimed.**
 - *(Answered for the messenger channel in 49.)* **33.OPEN2** With probabilistic conditioning (Monderer & Samet's common p-belief), does THM4's
   multiplicity persist, and does the e-mail game (Rubinstein) select the empty solution?
 - *(Partly answered: Bratman 2008 draft read, 33.REV4; Gilbert via review, 33.REV5.)* **33.OPEN3** Read Bratman 1993 and Gilbert in the original to settle the two [REF?] items of §1.
+
+*[REV 98.REV1: THM3's interdependent intentions are **equal**, not "coincident" in 00.ARG1's sense.]*

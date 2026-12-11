@@ -103,3 +103,6 @@ itself has held: 754 theorems, no sorry, standard axioms only.
 
 *[REV 94.REV4: the closure is withdrawn. The consolidation challenge found two unasked foundational
 questions (outcome space; binding norm), and three answers here rest on foundational conditions. See 94.]*
+
+*[REV 98.REV1: the headline "agreement is overlap; overlap is the root sense" should read "**joint
+consistency** is the root of the thin senses, conditional on 84.OPEN1; thick forms are conjunctions".]*

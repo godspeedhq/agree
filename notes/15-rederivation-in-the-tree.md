@@ -168,3 +168,5 @@ restated (13). What fails are **interpretations** that assumed determinism (H1):
 - **15.OPEN2** Label-equivalence "up to relabelling of the tree": should it count the history (the path
   taken), or only present attitudes? The answer decides whether 07.THM3 (history-defined relationships
   are unrestorable) is a choice or a necessity.
+
+*[REV 98.REV1: THM2's necessary fit is separable, i.e. coincidence-type (16.THM1).]*

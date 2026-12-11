@@ -240,3 +240,6 @@ framework does (22.REM1).
 - **23.OPEN3** DEF4's "admissible profile" (logical possibility) needs a notion of a party's
   **nature**: the attitudes it can have at all. Is that the same as Cap at every moment, or something
   prior? This connects to identity and persistence (P6).
+
+*[REV 98.REV1: DEF2's "aligned" is **joint consistency**; DEF5's Agr₂₃ is JC ∧ distinct, and
+distinctness is not a function of the will profile (`agr23_padoa`). THM6's G2 is coincidence-type.]*
