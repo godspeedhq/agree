@@ -15,7 +15,7 @@ LAYERS = {
                               "Restraint", "Persons", "Indwelling", "ReductiveTN", "Intervene", "Persistence", "WillShape", "PrimarySense", "Reconceive", "UnityLink", "Directed", "Collective", "JointWill", "Hohfeld", "Powers", "WillOrders", "Abide"]),
     3: ("specialised model", ["Messenger", "PBelief", "Perfections", "Levels", "Senses", "Direction",
                               "Source", "Witness", "Freedoms", "Unformed"]),
-    4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges", "TreeBridge", "Consolidate", "Unify", "Challenge", "BindingNorm", "AgreementLayers"]),
+    4: ("integration (Lean only; not the notes' layer 4, which is philosophy)", ["Bridges", "TreeBridge", "Consolidate", "Unify", "Challenge", "BindingNorm", "AgreementLayers", "Scales", "OutcomeSpace"]),
 }
 
 def main() -> int:

@@ -366,6 +366,15 @@ memory and causal links no longer fix who is who (shown in a toy model; 81, 83.R
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Frame; grain; reading mode** [100] — The outcome set an agreement claim is about, how finely it
+is divided, and how a finer will is read at that grain: *outer* (acceptable if some refinement is)
+or *inner* (if every refinement is). Coarsening under the outer reading can turn conflict into
+agreement.
+
+**Common scale; common unit** [99] — Lining up different people's degrees of will. It is needed only
+to compare degrees *between* people. Agreement on what is acceptable, on the ranking or on the
+favourite needs none.
+
 **Joint consistency** [98] — The accurate name of the log's root "agreement" (since 09): some
 outcome satisfies everyone's will. It is necessary for richer agreement only where that agreement
 says the wills fit, and it is never sufficient.

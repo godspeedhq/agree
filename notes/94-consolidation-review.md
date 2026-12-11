@@ -119,3 +119,6 @@ that the primitives are independent under further laws.
 
 *[REV 97: 94.F2 answered: binding power not derivable from acts and attitudes; every grounding route ends
 in one explicit unconferred element.]*
+
+*[REV 100: 94.F1 answered: the frame is an explicit parameter; its origin is idle for the verdict and
+independent of the foundational mathematics, so it is kept as an assumption and deferred.]*

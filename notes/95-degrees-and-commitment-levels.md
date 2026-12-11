@@ -141,3 +141,8 @@ immediate].** ✓L
   - the bag literature is unchecked.
 
 *[REV pointers added at 25 (THM3(c)), 28.ARG3, 58.THM5, 82.OPEN1 and DEPENDENCIES A7.]*
+
+*[REV 99.REV1: (i) a common scale is needed only for comparisons between parties (99.THM1–3);
+(ii) 95.THM2's role laws should not include "a common scale": the act law sees only the ordering
+(99.THM4), so the scale is an interpersonal datum; (iii) yes/no wills do not "get a common scale for
+free", they need none (`binary_scale_free`).]*

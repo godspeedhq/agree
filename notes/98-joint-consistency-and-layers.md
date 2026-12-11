@@ -157,3 +157,7 @@ individual components; they are kept as a separate form, a recorded fork.
 - **(f):** each component fails in some JC model.
 - **(e):** integration layer, by its imports.
 - **(c):** no Greek or Hebrew.
+
+*[REV 100.REV1: `AgreeOn` builds in the outer reading of a fine will at a coarse grain, which biases
+towards "agree" as readings coarsen (100.THM4). Every claim now names its frame (X, grain, mode), and
+"incomparable" is relative to a stated class of admissible readings (100.THM11).]*

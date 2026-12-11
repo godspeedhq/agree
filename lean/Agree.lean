@@ -59,3 +59,5 @@ import Agree.WillOrders
 import Agree.Abide
 import Agree.BindingNorm
 import Agree.AgreementLayers
+import Agree.Scales
+import Agree.OutcomeSpace

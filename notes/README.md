@@ -143,6 +143,8 @@ refer back precisely.
 - [96 — Giving, reciprocal purpose, abiding, and delegation](96-giving-purpose-abiding-delegation.md)
 - [97 — Why a promise binds: the binding norm made explicit](97-the-binding-norm.md)
 - [98 — Joint consistency as the root; richer agreement in layers](98-joint-consistency-and-layers.md) (report in [consolidation/layers.md](consolidation/layers.md))
+- [99 — Does graded agreement need a common scale? Will vs evaluation from the act law](99-scales-and-the-role-of-will.md) (report in [consolidation/scales.md](consolidation/scales.md))
+- [100 — The outcome space and its grain](100-the-outcome-space.md) (report in [consolidation/outcome-space.md](consolidation/outcome-space.md))
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

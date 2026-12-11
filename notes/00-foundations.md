@@ -102,3 +102,6 @@ not negotiated. *(Reading clarified in 02.REV2.)* *(Split into two questions in 
 starting question is answered as a layering (98). §2's "2 participants cannot separate sameness from
 compatibility" is incorrect as worded (84.CEX1); what needs three is pairwise vs joint failure. ARG1's
 snapshot claim is machine-checked (`snapshot_padoa`).]*
+
+*[REV 100: DEF1's comparability is relative to a frame (X, grain, reading mode) and to a class of
+admissible readings; about-the-matter and within-the-matter agreement are independent (100.THM12).]*
