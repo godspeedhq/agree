@@ -366,6 +366,9 @@ memory and causal links no longer fix who is who (shown in a toy model; 81, 83.R
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Binding norm** [97] — The rule that lets a person bind themselves by promising. Nothing
+binds without it. T_S allows such an unchosen rule, but no unchosen obligations.
+
 **Abides** [96] — A relation that, once it holds, keeps holding from then on. Commitment that
 does not narrow, and remaining in love, are both instances.
 

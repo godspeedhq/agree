@@ -141,6 +141,7 @@ refer back precisely.
 - [94 — Consolidation review](94-consolidation-review.md) (reports in [consolidation/](consolidation/))
 - [95 — Wills with degrees; commitment as a will about one's own will](95-degrees-and-commitment-levels.md)
 - [96 — Giving, reciprocal purpose, abiding, and delegation](96-giving-purpose-abiding-delegation.md)
+- [97 — Why a promise binds: the binding norm made explicit](97-the-binding-norm.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

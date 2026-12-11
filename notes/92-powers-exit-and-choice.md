@@ -162,3 +162,6 @@ confer powers).
 
 *[REV 96: received powers cannot be passed on (96.THM6); delegation added by levelled powers
 (96.THM9, CEX6).]*
+
+*[REV 97: 92's law silently gives everyone the self-binding power (97.THM0); with it removed nothing binds
+(97.THM2). T_S = clean start holds for every rule (97.THM4).]*

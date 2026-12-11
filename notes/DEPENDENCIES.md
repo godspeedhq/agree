@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 97.THM0–9, CEX1–10 ✓L | power, exercise, obligation and source kept apart; binding power not derivable from acts and attitudes; T_S excludes uncreated obligations and powers over others, not a self-binding rule; T_S without first moment = well-foundedness per obligation; every grounding ends in one unconferred element | 67, 69, 92, 94 |
 | 96.THM1–9, CEX1–6 ✓L | abiding = a relation stable along time; non-narrowing and love-abiding are instances, indwelling is cross-history; giving is an act; reciprocal purpose = fixed points; delegation by levelled powers, grounded only from an empty start | 58, 59, 73, 81, 92 |
 | 95.THM1–6, CEX1–4 ✓L | graded wills = sets over degree × outcome; graded agreement needs a common scale; grading erases the material will/evaluation distinction; commitment as a second-order will (fork with commitment as bond); Cantor bites only self-inclusively | 25, 28, 58, 60, 82 |
 | 92.THM1–9, CEX1–5 ✓L | powers as state-changing acts; T_S = reachability from no duties and no powers over others; T_N = richer start; exit prospective, past outputs kept; acceptance-as-commitment a further datum; free choice of joint will is irreducible to wills plus revision record and gives a dynamic linking joint will | 13, 17, 58, 88, 89, 90 |
@@ -171,7 +172,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 913 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 958 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -219,6 +220,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Challenge | 94 counterexamples to 93 |
 | WillOrders | 95.THM1–6, 95.CEX1–4 |
 | Abide | 96.THM1–9, 96.CEX1–6 |
+| BindingNorm | 97.THM0–9, 97.CEX1–10 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

@@ -193,3 +193,5 @@ The rule is a bijection, so the endless past forces nothing.
 - **69.OPEN2.** Bounded knowers: do (B), (D) and (Q) come apart when knowledge is not closed under
   conjunction?
 - **59.OPEN1, 2, 4, 5 (love, indwelling, grounds, learning)** remain open.
+
+*[REV 97.THM5: T_S is coherent on ℤ-time as well-foundedness per obligation, not per relationship.]*

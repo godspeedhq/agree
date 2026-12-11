@@ -116,3 +116,6 @@ that the primitives are independent under further laws.
   traceability claims against the build.
 - Results that are by construction are marked as such.
 - Nothing has been declared stable.
+
+*[REV 97: 94.F2 answered: binding power not derivable from acts and attitudes; every grounding route ends
+in one explicit unconferred element.]*

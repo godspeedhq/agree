@@ -203,3 +203,6 @@ differ on whether violation is inevitable, and on whether j was entitled.
 
 *[REV 86.ARG1: "T_N" here means independent obligation, T_N(obl). 08.ARG6's T_N is objective good,
 T_N(good). They are different components; see 86.]*
+
+*[REV 97.PHIL1: the T_S/T_N fork is two questions: which obligations exist uncreated (T_N proper), and
+which enabling rules exist uncreated (T_S needs at least one self-directed rule).]*
