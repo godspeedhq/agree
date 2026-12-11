@@ -80,6 +80,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 101.THM1–7 ✓L | six commitment notions independent but for genuine dependencies; ext/sinc/cont models of binding; sinc = ext with sincerity as a validity condition; under sinc private disposition can prevent but not extinguish a claim (cont can); attitude and bond independent over time under ext; no commitment primitive (attitude from 95, bond from 97) | 13, 60, 95, 97 |
 | 100.THM0–19, CEX4–7 ✓L | frame (X, grain, reading mode) explicit; outer coarsening preserves and can create agreement, inner can destroy it; disagreement survives coarsening iff nothing merged; about vs within independent; no circularity (frame given, not agreed); incomparability vs ignorance; origin idle for verdict | 00, 94, 98 |
 | 99.THM1–6 ✓L | a common scale only for interpersonal comparison (levels: degree, maximin; unit: sum, intensity); act law sees only the order; will vs evaluation derivable from the act law on divergence; binary = two-level case; ordinal graded = re-representation; graded + common scale = extension by one datum | 25, 82, 95 |
 | 98.THM0–6 ✓L | root renamed joint consistency (not strengthened); richer agreement = conjunctions of independent components; JC necessary exactly for factive forms; absence of opposition is not agreement; non-coincidence from existing difference-making; no theorem false, terminology corrected | 00, 09, 12, 15, 23, 33, 58, 84, 93 |
@@ -175,7 +176,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 1152 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 1198 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -227,6 +228,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | AgreementLayers | 98.THM0–6 |
 | Scales | 99.THM1–6 |
 | OutcomeSpace | 100.THM0–19, 100.CEX4–7 |
+| AttitudeBond | 101.THM1–7 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

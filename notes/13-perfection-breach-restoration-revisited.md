@@ -249,3 +249,6 @@ action. Nothing had to be rescued by a new primitive.
 - **13.OPEN3** Forgiveness (07.CONJ1), in its restated form, remains deferred (08.OPEN10).
 - **13.OPEN4** Can perfection be defined level by level (K1–K5, 11.DEF1)? Is "perfect relationship"
   the endurance of all five, or are some levels in tension, such as K4b vs K5 (11.CEX1)?
+
+*[REV 101.REV1: DEF2's "committed" is ambiguous between the attitude (a will about one's own will) and
+the bond (an obligation from a valid promise); 101 separates them.]*

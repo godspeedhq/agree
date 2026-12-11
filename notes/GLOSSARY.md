@@ -366,6 +366,11 @@ memory and causal links no longer fix who is who (shown in a toy model; 81, 83.R
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Attitude vs bond; ext / sinc / cont** [101] — Commitment as an inner state (a will about one's
+own will) vs as an obligation created by a valid promise. In *ext* a valid promise binds whatever
+one privately intends. In *sinc* binding also needs sincere intent when promising. In *cont* the bond
+also lapses when the intent does.
+
 **Frame; grain; reading mode** [100] — The outcome set an agreement claim is about, how finely it
 is divided, and how a finer will is read at that grain: *outer* (acceptable if some refinement is)
 or *inner* (if every refinement is). Coarsening under the outer reading can turn conflict into

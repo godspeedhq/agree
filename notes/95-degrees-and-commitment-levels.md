@@ -146,3 +146,6 @@ immediate].** ✓L
 (ii) 95.THM2's role laws should not include "a common scale": the act law sees only the ordering
 (99.THM4), so the scale is an interpersonal datum; (iii) yes/no wills do not "get a common scale for
 free", they need none (`binary_scale_free`).]*
+
+*[REV 101: Q2 is now a choice among three models of binding (ext, sinc, cont), all kept; sinc is ext
+with sincerity as a validity condition of the act (`sinc_eq_ext_fold`).]*

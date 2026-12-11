@@ -61,3 +61,4 @@ import Agree.BindingNorm
 import Agree.AgreementLayers
 import Agree.Scales
 import Agree.OutcomeSpace
+import Agree.AttitudeBond

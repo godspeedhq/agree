@@ -234,3 +234,6 @@ T_N's entitlements without commitment. That is the existing fork, not a new one.
   this require mutual observation of performance?
 - **60.OPEN3 (T_N).** *([REV] taken up in 67.)* What minimal structure would entitlement without promise need, and does it
   conflict with any established result?
+
+*[REV 101.REV1: REV1's formula describes the *sincere* covenant (attitude ∧ bond); the bond alone is
+101's ext model.]*
