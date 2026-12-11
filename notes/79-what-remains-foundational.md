@@ -288,3 +288,5 @@ Status, over all 177 labels:
 | D | 6 |
 | — (closed) | 76 |
 | **Total** | **177** |
+
+*[REV 93: all 14 F items now answered; see 93's table and the classification of what remains.]*
