@@ -139,3 +139,7 @@ invariant law and is lost under conditioning. ✓L
 
 **82.OPEN1.** Wills about wills: do type-space hierarchies suffice for wills conditioned on others'
 wills, as they do for beliefs?
+
+*[REV 95.THM6: Cantor's limit bites only for self-inclusive wills; commitments about one's own will and
+wills conditioned on others' first-order wills need no hierarchy. 82.OPEN1 is foundational only in its
+self-inclusive part.]*

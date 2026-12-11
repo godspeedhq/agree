@@ -184,3 +184,5 @@ no". Commitments "0 chooses yes" and "1 chooses no" are each keepable, and not j
   or without nature (via 38.THM1). ✓L
 - (c) The first half of 58.OPEN1 is not answered. Wills over histories, and "every history faithful
   to all commitments keeps agreement", are not yet modelled in the tree.
+
+*[REV 95.CEX3: THM5's family is a genuine second-order will, not storable as one set.]*

@@ -55,3 +55,5 @@ import Agree.Powers
 import Agree.Consolidate
 import Agree.Unify
 import Agree.Challenge
+import Agree.WillOrders
+import Agree.Abide

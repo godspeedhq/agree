@@ -252,3 +252,6 @@ order is not the only option.
   definition would be needed and documented.
 - *(Answered for infinite paths in 50.THM1; argued for join trees, 50.COR1.)* **28.OPEN2** With infinitely many groups (24.REV1 again), does LK over an acyclic pattern still
   give GE?
+
+*[REV 95.THM3: ARG3(ii) conflated degrees (ordinal, min) with bags (multiplicities); cuts commute with
+min-join and max-projection, so BFMY applies degree by degree; only bags are a different structure.]*

@@ -331,3 +331,6 @@ already present in the framework:
 
 They are **not** drawn from the texts as premises. The texts are where they were noticed to be
 missing from the log's vocabulary.
+
+*[REV 96: PHIL8 (giving) and PHIL9 (reciprocal purpose), dropped from the census, are investigated in
+96: extensions; giving's irreducible part is "for the other" (73).]*

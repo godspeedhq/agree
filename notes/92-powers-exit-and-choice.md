@@ -159,3 +159,6 @@ room inside the overlap.
 
 **92.OPEN1.** Integrate 89's voting rules and scope with `decide`, and add delegation (powers to
 confer powers).
+
+*[REV 96: received powers cannot be passed on (96.THM6); delegation added by levelled powers
+(96.THM9, CEX6).]*

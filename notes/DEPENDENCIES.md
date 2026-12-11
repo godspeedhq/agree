@@ -37,7 +37,7 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | A4 | **finitely many parties**, where "difference-maker" is used | 09–10, 26 | no: fails for infinitely many (24.REV1) |
 | A5 | **party-neutral outcomes**, where identity gives alignment | 23.THM1 | no: fails otherwise (24.REV3) |
 | A6 | knowledge as partitions (S5) | 16, 27 | belief (KD45) available (35); p-belief (49). S5's introspection not argued for |
-| A7 | wills are **sets** (no degrees) | 09 onward | WLOG for conditional wills via the graph enrichment (82, bijective); covenants lossy only in agreement-irrelevant ways; priorities and reasons argued; operative condition is a uniform encoding (83.REV6–7); wills about arbitrary wills need a hierarchy (82.OPEN1); bags change 28 |
+| A7 | wills are **sets** (no degrees) | 09 onward | WLOG for conditional wills via the graph enrichment (82, bijective); covenants lossy only in agreement-irrelevant ways; priorities and reasons argued; operative condition is a uniform encoding (83.REV6–7); wills about arbitrary wills need a hierarchy (82.OPEN1); bags change 28; at each level a will is a set, and the second level is in use (95.CEX3); degrees are WLOG via graph enrichment at the cost of a common-scale datum (95.CEX2) and of the material will/evaluation distinction (95.THM2) |
 | A8 | **finitely many relations**, where gluing is used | 28.COR1 | **weakened**: infinite paths by dependent choice (50.THM1); join trees argued (50.COR1) |
 | A9 | the T_S / T_N fork | 08, 29 | kept open |
 | A10 | the three "one will" choices JC, JO, DW | 19, 22 | **kept open by instruction**; six interpretations |
@@ -80,6 +80,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 33.THM1–2 ✓L | transparency ⇔ common knowledge; the largest transparent part is common knowledge | P3 (monotone knowledge suffices for THM1) |
 | 37.THM1–2 ✓L | selection, facilitation ⇒ execution; five patterns; execution = selection ∨ facilitation when the outcome fits | P1a, P2 |
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
+| 96.THM1–9, CEX1–6 ✓L | abiding = a relation stable along time; non-narrowing and love-abiding are instances, indwelling is cross-history; giving is an act; reciprocal purpose = fixed points; delegation by levelled powers, grounded only from an empty start | 58, 59, 73, 81, 92 |
+| 95.THM1–6, CEX1–4 ✓L | graded wills = sets over degree × outcome; graded agreement needs a common scale; grading erases the material will/evaluation distinction; commitment as a second-order will (fork with commitment as bond); Cantor bites only self-inclusively | 25, 28, 58, 60, 82 |
 | 92.THM1–9, CEX1–5 ✓L | powers as state-changing acts; T_S = reachability from no duties and no powers over others; T_N = richer start; exit prospective, past outputs kept; acceptance-as-commitment a further datum; free choice of joint will is irreducible to wills plus revision record and gives a dynamic linking joint will | 13, 17, 58, 88, 89, 90 |
 | 90.THM1–4, THM7–15, CEX1–5 ✓L | Hohfeld's eight positions from one relation; apparent standalone entitlements are liberties, powers, immunities, or re-expressible with a placeholder bearer (which may be an orphan; 91.REV3); one bond structure for direction; override vs extinction differ exactly when obstacles clear | 67, 81, 87 |
 | 89.THM1–15, CEX1–6 ✓L | a linking covenant binds the pair; individual duties come from an adopted protocol, not the covenant; others' will never binds (by stipulation, 91.REV5); prior acceptance of a procedure binds dissenters within scope (if accepting a procedure is committing, 89.OPEN1); coercion is theory-relative | 26, 66, 67, 80, 86 |
@@ -169,7 +171,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 856 theorems; no sorry; standard axioms only)
+## 6. Machine-checked results (lean/, 913 theorems; no sorry; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -215,6 +217,8 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Consolidate | 94 Padoa pairs for P1a, P1b, P2, P3, P5 (by construction); bridges Limits/Infinite↔Chains, Reconceive↔Trust, Powers↔Hohfeld |
 | Unify | 94 three T_S notions reconciled; vows; accP fork; time transport and gluing; Belief↔Common; ov = agreementSet |
 | Challenge | 94 counterexamples to 93 |
+| WillOrders | 95.THM1–6, 95.CEX1–4 |
+| Abide | 96.THM1–9, 96.CEX1–6 |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

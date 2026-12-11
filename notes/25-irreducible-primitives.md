@@ -183,3 +183,6 @@ THM3. This is the form of the core the evidence currently supports. It is not de
 
 The Broersen–Herzig–Troquard reference, and the Padoa/Beth statements, are being checked against
 original sources; see stage 26's reference log for the outcome.
+
+*[REV 95.THM2: under graded wills, THM3(c)'s material clause ("one set, not a chain") fails; will and
+evaluation are then separated only by role laws (act law; common scale).]*

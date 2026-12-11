@@ -366,6 +366,14 @@ memory and causal links no longer fix who is who (shown in a toy model; 81, 83.R
 assumed distinct, no one is related to themselves, so it tells them apart without grounding their
 distinctness (83.REV3).
 
+**Abides** [96] — A relation that, once it holds, keeps holding from then on. Commitment that
+does not narrow, and remaining in love, are both instances.
+
+**Graded will** [95] — Willing outcomes to degrees (keen, would accept, refuse). It can be written
+as a set of (degree, outcome) pairs. Comparing degrees across people needs a common scale.
+
+**Divided will** [95] — A will outside one's own commitment about it. It is not a breach.
+
 **Hohfeld's positions** [90] — Four pairs: claim/duty (I am owed; you must), liberty/no-claim (I
 may; you cannot stop me by right), power/liability (I can change our arrangement; you are exposed to
 that), immunity/disability (you cannot change my position). Only claims match duties.

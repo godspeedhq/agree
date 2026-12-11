@@ -219,3 +219,6 @@ learning with a fixed space of dispositions, and changing that space would be re
   suffering as lived.
 
 These are recorded as limits of this framework. They are not claims about what the texts describe.
+
+*[REV 96: indwelling (MutualIn) is closure across histories, not through time; "dwelleth" reads as
+MutualIn that also abides (96.CEX2). Abiding in love is `Abides` of Tracks.]*

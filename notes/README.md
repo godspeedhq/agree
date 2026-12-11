@@ -139,6 +139,8 @@ refer back precisely.
 - [92 — What powers do: promising, accepting, leaving, and choosing a joint will](92-powers-exit-and-choice.md)
 - [93 — The foundational census, closed](93-census-closed.md)
 - [94 — Consolidation review](94-consolidation-review.md) (reports in [consolidation/](consolidation/))
+- [95 — Wills with degrees; commitment as a will about one's own will](95-degrees-and-commitment-levels.md)
+- [96 — Giving, reciprocal purpose, abiding, and delegation](96-giving-purpose-abiding-delegation.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
