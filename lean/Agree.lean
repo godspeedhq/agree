@@ -51,3 +51,4 @@ import Agree.Directed
 import Agree.Collective
 import Agree.JointWill
 import Agree.Hohfeld
+import Agree.Powers

@@ -370,6 +370,10 @@ distinctness (83.REV3).
 may; you cannot stop me by right), power/liability (I can change our arrangement; you are exposed to
 that), immunity/disability (you cannot change my position). Only claims match duties.
 
+**Power (operational)** [92] — An ability to change who owes what. Promising is a power over oneself.
+Accepting a procedure gives it power over you. Withdrawing ends that power for the future, but leaves
+duties already imposed.
+
 **Override vs extinction** [90] — A promise blocked by a higher obligation is overridden if it comes
 back once the obstacle goes, and extinguished if it does not.
 

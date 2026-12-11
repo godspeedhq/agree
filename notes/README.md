@@ -136,6 +136,7 @@ refer back precisely.
 - [89 — Covenants that bind a relationship; binding without acceptance](89-collective-covenant-and-binding.md)
 - [90 — Entitlement, direction and invalid promises (Hohfeld)](90-hohfeld-direction-invalid-promises.md)
 - [91 — Tenth audit (stages 83–90)](91-tenth-audit.md)
+- [92 — What powers do: promising, accepting, leaving, and choosing a joint will](92-powers-exit-and-choice.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

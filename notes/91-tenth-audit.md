@@ -74,3 +74,5 @@ recorded here as the reason. The script assigns by import, so a move would requi
   (except at REV6 and REV9);
 - the literature markers;
 - the REV pointers.
+
+*[REV 92: REV1's gap is partly closed by 92.CEX5 (linking via selection).]*

@@ -204,3 +204,5 @@ procedures and to 13's revision).
 
 **90.OPEN2.** Can collective duties be reduced to members' conditional duties, as in 89's protocol
 duties?
+
+*[REV 92: 90.OPEN1, powers given operational semantics.]*

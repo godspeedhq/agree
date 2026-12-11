@@ -174,3 +174,6 @@ commitment, and breach with one (13.THM3). ✓L
 **88.OPEN1.** Revision rules beyond "reset to the current overlap", such as selecting within it
 (17 M2) or a procedure (89). Under which rules is W genuinely irreducible to the will history and the
 revision record?
+
+*[REV 92.CEX5: a dynamic route to a linking joint will exists when revision is by a chooser's free
+selection within the overlap (a power over joint outcomes); linking enters through the choice.]*
