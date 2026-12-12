@@ -13,7 +13,7 @@
 
 Lean: `StrongAgreement.lean` (integration layer, imports `Scales`, hence `WillOrders` and
 `AgreementLayers`). No new primitive and no axiom. Whether "exceeds" is weak (≥) or strict (>) is
-an explicit parameter `r : Rd` in every definition.*
+an explicit parameter `r : Rd` in every definition. Work by an independent research agent; scrutinised at integration (classification adjusted where marked) and in the stage-108 audit.*
 
 ## Plain-language summary
 

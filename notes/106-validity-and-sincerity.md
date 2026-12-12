@@ -1,6 +1,6 @@
 # 106 — Validity, sincerity and the preferred model of promising
 
-*Stage 106. Draft. This stage carries out the user's decisions on 101.Q1–Q4:*
+*Stage 106. Date: 2026-12-12. This stage carries out the user's decisions on 101.Q1–Q4:*
 - *adopt ext (an otherwise valid promise binds without sincere intent) as the preferred normative
   model, keeping sinc and cont as identified alternatives, and record that the preference is not
   forced by the mathematics;*
@@ -13,7 +13,8 @@
   existing structure, without forcing them into one structure.*
 
 *Lean: `ValidityConditions.lean` (imports `AttitudeBond`, `Knowledge`, `Freedoms`). Forgiveness is
-not entered.*
+not entered. Work by an independent research agent; scrutinised at integration (classification
+adjusted where marked) and in the stage-108 audit.*
 
 ## Plain-language summary
 

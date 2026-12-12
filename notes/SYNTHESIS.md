@@ -10,6 +10,11 @@ Nothing here is declared stable (DEPENDENCIES §10; 94.REV4 withdrew 93's closur
 audit's two scratch lemmas were added to the library as `jc_pull_preserves_iff_surjective` (A7) and
 `saturated_needs_surjective` (A8).*
 
+*Update at stage 108: the bounded investigations 104–107, made after the user's decisions on
+release 0.1.0, are summarised in §11 and entered where they change a section; every such change is
+marked [108]. The five-way classification of every remaining question is in 108. Lean now has 68
+modules and 1379 theorems; the counts in the conventions below are those of stage 102.*
+
 **Conventions.**
 - A citation such as 98.THM2 names a labelled paragraph of a note. Lean names are given in backticks,
   qualified by module where a short name is ambiguous (lean-audit §2c: `all_combinations` exists in
@@ -24,7 +29,9 @@ audit's two scratch lemmas were added to the library as `jc_pull_preserves_iff_s
     shows only that the parameter is free in that model class (94.REV3);
   - **[substantive]**: neither of the above;
   - **[argued]**: prose or paper proof only.
-- **Frame.** After 100.DEF1 every agreement claim is relative to a frame (X, grain, mode). Where a
+- **Frame.** After 100.DEF1 every agreement claim is relative to a frame (X, grain, mode). [108] A
+  claim names its space, grain and reading (lenient, strict or grain-respecting, 105); neither can
+  be dropped (`reading_not_droppable`, `grain_not_droppable`). Where a
   result below does not name one, it holds for a single fixed outcome set X at its own grain, where
   the reading mode is idle.
 
@@ -505,12 +512,16 @@ No fork is resolved here. "Where they differ" names the result that locates the 
 | **Hohfeld correlative / non-correlative** | Frame (correlative) vs free entitlement | only on **orphan claims** (90.PHIL1): `laws_can_fail`, `ent_further_padoa`; the half-correlative model uses a placeholder bearer that cannot be told from an orphan (91.REV3) | THM10–14 and CEX4 hold independently of correlativity |
 | **direction of obligation** | T_S: addressee; T_N: free direction datum; vows (no addressee) | `ts_direction_padoa` vs `tn_direction_padoa`; benefit is separate (`no_benefit_rule_ts`/`_tn`, `fields_distinct`) | one bond field `owedTo : Option` for both (90.PHIL2); vows by `Unify.vts_traced` |
 | **invalid promises** | void / override (revives) / extinction (secondary duty) / dilemma / priority | override vs extinction differ exactly when an obstacle that arose after a valid inception later clears (`override_eq_extinguish_iff`, `revive_vs_extinguish`). 87.CEX5's gap mixed two readings (`priority_gap_closed`) | invalid at inception: identical (`inception_invalid`); at t0 identical (`single_moment_collapse`); each reading correlative (90.THM15, immediate) |
-| **commitment: attitude / bond** | attitude (second-order will, 95); bond (97's power); linked by ext / sinc / cont | 101.THM6 table: (b) bond with no intention ever: ext yes, sinc no, cont no; (c) intention lost, bond persists: ext yes, sinc yes, cont no; (d) intention after the bond: ext yes, sinc no, cont no. Only cont lets private change extinguish another's claim (`cont_private_extinction`); sinc lets private disposition **prevent** but not extinguish (`sinc_private_padoa`, `no_private_extinction`) | (a) intention before the promise, and (e) termination with intention: all three yes. sinc = ext with sincerity as a validity condition (`sinc_eq_ext_fold`). The user's stated inclination is ext; all three are kept. Only ext and sinc are bridged to 97's run (`bridge_ext`, `bridge_sinc`); cont has no bridge, and `six_realise` excludes it |
-| **graded wills** | binary; graded-ordinal; graded with a common scale | only on interpersonal notions: common-d agreement, maximin, the common graded set (common levels: `common_graded_not_ordinal`), sum and intensity (common unit: `sumBest_not_scale`) | binary = Bool-graded (`jc_iff_agreeDeg_top`); ordinal = chain of binary wills (`cuts_chain`); threshold, ordering and common-top agreement are scale-free (99.THM1) |
-| **reading mode** | outer (used by 98's `AgreeOn`; not adopted, 100.Q1 open) / inner / saturated (restrict to wills respecting the grain) | exactly when wills do not respect the grain: outer coarsening can create concord (`coarsening_creates_concord`), inner can destroy JC (`inner_destroys_jc`) | for saturated wills and a surjective grain the readings coincide (`inner_eq_push_of_saturated`, which needs `hq : Surjective q`; `saturated_needs_surjective` shows it fails otherwise) and nothing is lost (100.THM3a) |
+| **commitment: attitude / bond** | attitude (second-order will, 95); bond (97's power); linked by ext / sinc / cont | 101.THM6 table: (b) bond with no intention ever: ext yes, sinc no, cont no; (c) intention lost, bond persists: ext yes, sinc yes, cont no; (d) intention after the bond: ext yes, sinc no, cont no. Only cont lets private change extinguish another's claim (`cont_private_extinction`); sinc lets private disposition **prevent** but not extinguish (`sinc_private_padoa`, `no_private_extinction`) | (a) intention before the promise, and (e) termination with intention: all three yes. sinc = ext with sincerity as a validity condition (`sinc_eq_ext_fold`). [108] ext is the **preferred normative model** (user decision after 103); sinc and cont are kept as named alternatives, and the preference is not a mathematical necessity (`core_selects_no_mode`). Only ext and sinc are bridged to 97's run (`bridge_ext`, `bridge_sinc`); cont has no bridge, and `six_realise` excludes it |
+| **graded wills** | binary; graded-ordinal; graded with a common scale. [108] Strong agreement: S1 (own reference point), S2 (minimum on a common scale), S3 (aggregate), never interchangeable (104) | only on interpersonal notions: common-d agreement, maximin, the common graded set (common levels: `common_graded_not_ordinal`), sum and intensity (common unit: `sumBest_not_scale`) | binary = Bool-graded (`jc_iff_agreeDeg_top`); ordinal = chain of binary wills (`cuts_chain`); threshold, ordering and common-top agreement are scale-free (99.THM1); [108] S1 needs no comparison, S2 needs common levels, S3 a common unit; S3 ⇏ S2 (`sumStrong_not_minStrong`) |
+| **reading mode** | [108] lenient = outer (used by 98's `AgreeOn`) / strict = inner / grain-respecting (defined only on saturated wills); a supported variation, kept as three named constructions by the user's decision (105) | exactly when wills do not respect the grain: outer coarsening can create concord (`coarsening_creates_concord`), inner can destroy JC (`inner_destroys_jc`) | for saturated wills and a surjective grain the readings coincide (`inner_eq_push_of_saturated`, which needs `hq : Surjective q`; `saturated_needs_surjective` shows it fails otherwise) and nothing is lost (100.THM3a) |
 | **power-exercise law vs intrinsic binding** (97.PHIL2) | every normative change exercises a held power / promises bind intrinsically | **only the first branch is modelled.** Every N result, and the claim that every grounding route ends in one unconferred element, is conditional on it | — (the second branch has no model) |
 | **frame given vs agreed frames all the way down** (100.THM14–16) | well-founded (ℕ) time: some frame is given, not agreed / ℤ-time: a beginningless tower of agreed frames | only on the time branch: the no-regress result is the well-foundedness of ℕ (`no_infinite_descent`); on ℤ an ungrounded tower is consistent (100 [REV 102]; compare 59.THM2, 97.THM5) | origin is idle for the verdict on both (`origin_idle`) |
 | **agreement for infinitely many parties** (24.OPEN1) | full intersection (used) / every finite subgroup consistent / ultrafilter-many parties | a definitional choice that is **unmade**: `JointConsistent` is full intersection for any ι, by use, not by decision. The candidates can differ only with infinitely many parties (for instance, every finite subfamily consistent and the whole family not); no result compares them | the first two coincide for finitely many parties |
+| [108] **sincerity variant** (sinc-type modes) | present intention (second-order will) / resolve to keep it (third-order will) | `intent_without_resolve`, `resolve_without_intent`; the two lapse rules give opposite verdicts (`lapse_intent_vs_resolve`) | `boundV_ofMode` recovers ext, sinc, cont |
+| [108] **heir rule at a split** (107) | duplicate / designate one / extinguish | breach differs across the rules (`split_rules`, `breach_needs_rule`) | no rule choice without a split (`heir_unique`, `split_iff_rule_choice`); the bijective case is 81 (`breachH_recovers_81`) |
+| [108] **collective continuity** (107) | chain of overlapping membership / same constitution | each holds where the other fails (`continuity_criteria_differ`); both allow two successors (`collective_fission`) | fixed-set identity fails under gradual replacement for both (`ship_identity`) |
+| [108] **bond read from fact or from assessment** (106) | actual validity (adopted) / the promisee's assessment (`BoundAssess`, named, not adopted) | `assess_variant_diverges` | `warranted_bound`: knowing the bond implies the bond |
 | one-will choices JC / JO / DW, interpretations I1–I6 (A10) | 19, 22 | each idle without its trigger (22.THM1, proof by inspection, 24.REV7) | kept open by instruction |
 
 ---
@@ -570,13 +581,18 @@ Grouped by kind. "F" is 79.ARG3's foundational class; "E" extensible.
 
 | Item | Status |
 |---|---|
-| 94.F1 outcome space and grain | **answered as an explicit parameter** (100; REV at 94). The mechanism of establishment is deferred. User questions 100.Q1–Q3 open |
+| 94.F1 outcome space and grain | **answered as an explicit parameter** (100; REV at 94). The mechanism of establishment is deferred. User questions 100.Q1–Q3 open. [108: decided; 105] |
 | 94.F2 binding norm | **answered** (97; REV at 94): not derivable from acts and attitudes (`rule_padoa`, nearly by construction); needed for obligations to **arise from acts** (all of T_S; the act-generated part of T_N), not for T_N's uncreated obligations, which bind without it (`indep_persists_anyRule`). **Within models where every normative change exercises a held power** (97.PHIL2), and for the conferral and convention routes modelled, every grounding ends in one unconferred element; in Lean this rests on `g_inert` for the one grounding model built and on the immediate `no_bootstrap`. No ultimate justification attempted |
 | 84.OPEN1 honesty criterion stronger than uniformity | **open (F)**. The root's status as "root of the thin senses" is conditional on it (93 [REV 98.REV1]) |
-| A7 degrees | investigated (95, 99). User questions 95.Q1, 99.Q1–Q3 open |
+| A7 degrees | investigated (95, 99). User questions 95.Q1, 99.Q1–Q3 open. [108: decided; 104] |
+| [108] 81.OPEN1 changing parties | investigated as a potential foundational question (107): joining, leaving and absence derived over a presence record; splitting and merging an extension; **no foundational correction**, scope text corrected (108.ARG1) |
 | 82.OPEN1 wills about wills | foundational only in its **self-inclusive** part (95.PHIL2); open there |
 
 ### 8.2 Recorded user questions (both or all readings kept meanwhile)
+
+*[108: all of the questions below were decided by the user after release 0.1.0. They are kept here
+as asked; the answers are in 104 (95.Q1, 99.Q1–Q3), 105 (100.Q1–Q3) and 106 (95.Q2, 101.Q1–Q4), and
+the class of each answer is in 108.THM1.]*
 
 - **95.Q1.** Is accepting an outcome binary by nature, or can one will to a degree? If degrees, are
   they comparable across parties?
@@ -628,7 +644,8 @@ Grouped by kind. "F" is 79.ARG3's foundational class; "E" extensible.
 
 80.OPEN1 (mechanisms as structural equations); 81.OPEN1 (fission and fusion); 85.OPEN1
 (surprise-specific reconceiving); 85.OPEN2 (logic of the description layer; a fork deferred);
-90.OPEN2 (collective duties reduced to members' conditional duties); 92.OPEN1 (voting rules and scope
+90.OPEN2 (collective duties reduced to members' conditional duties); [108: 81.OPEN1 investigated in
+107, see §8.1]; 92.OPEN1 (voting rules and scope
 in the powers model; delegation now added by 96); 77.OPEN1; 78.OPEN1; 70.OPEN1–3; 73.OPEN1
 (a symmetric reflexive "in" that discerns); 58.OPEN1 (wills over histories: partly answered by the
 Unify transport; future-dependent attitudes open); 24.OPEN1 (definition of agreement for infinitely
@@ -698,13 +715,22 @@ argued, not proved.
 |---|---|---|
 | **Wills about wills (self-inclusive part)** | Cantor bites only when a will must range over the whole attitude, itself included, in one space (95.THM6; 82.THM4). Commitment (95.THM4–5), wills conditioned on others' first-order wills (`conditioned_on_other_is_graph`) and reciprocal purpose at depth 1 closed by a fixed point (96.THM7–8) need no hierarchy | **No for current targets; yes in principle.** No current target needs a self-inclusive will. A target that does (a will about the whole profile including itself) would need a hierarchy, i.e. an extension of W's material, not a new kind of attitude (82.OPEN1, argued) |
 | **Type hierarchies** | the analogue for beliefs is Brandenburger–Keisler (REF?) | the same as above: an extension of W; the core's JC operation applies level by level (95.PHIL1: "at each level a will is a set") |
-| **Fission and fusion** (81.OPEN1) | persistence is a bijective `Perm ι` per time; ι is fixed in every component (T, P, J, N, C); absent members can only be faked as neutral wills (`abstention_is_neutrality`) | **A real expressive limit of P, J, N and C, not of the root alone.** Whole-group JC in a fixed population is persistence-free (81.THM1), but subgroup endurance (94.REV2), breach attribution, departure (88.THM7) and orphan or successor claims (90.CEX3) all read the identification. J's `Wof` is over a fixed ι and N's bearers are elements of ι, so inheritance of bonds by successors, or a covenant with later generations, cannot be written. Replacing bijections by relations changes those, and probably the "same parties later" precondition of abiding (96.THM4). The audit suggests reclassifying 81.OPEN1 from E to F; that classification is left to the user |
+| **Fission and fusion** (81.OPEN1) [108: superseded by 107; see the paragraph after this table] | persistence is a bijective `Perm ι` per time; ι is fixed in every component (T, P, J, N, C); absent members can only be faked as neutral wills (`abstention_is_neutrality`) | **A real expressive limit of P, J, N and C, not of the root alone.** Whole-group JC in a fixed population is persistence-free (81.THM1), but subgroup endurance (94.REV2), breach attribution, departure (88.THM7) and orphan or successor claims (90.CEX3) all read the identification. J's `Wof` is over a fixed ι and N's bearers are elements of ι, so inheritance of bonds by successors, or a covenant with later generations, cannot be written. Replacing bijections by relations changes those, and probably the "same parties later" precondition of abiding (96.THM4). The audit suggests reclassifying 81.OPEN1 from E to F; that classification is left to the user |
 | **Collective duties** (90.OPEN2) | collective bearers are already expressible (`Hohfeld.collective_padoa`); individual duties need a protocol (89) | **Low.** If irreducible, collectives become bearers, which the bond structure already allows. The gap is that P2 has no collective chooser except group agency (14.THM6), and 97's E is indexed by individuals |
 | **Voting** (92.OPEN1) | `Collective` has a majority procedure with scope; `Powers.decide` is single-holder | **Low for the core; real for A ↔ N composition.** Voting rules are aggregation (component A), where 17.THM1 applies. Integration with powers is missing in Lean |
 | **Delegation** | levelled powers (96.THM9, CEX6); grounding is 97's question | **None found.** Levels are a parameter; delegation is grounded from a clean start and ungrounded with a natural level-1 power |
 
+**[108] Changing parties after 107.** Entry, exit and absence are statable over a presence record
+(the root on the present parties, `jcon_iff_subtype`); bonds need no change. Fission and fusion need a
+succession relation and, at splits only, an heir rule: an extension, with 81's bijections as the
+special case. So the row above is a limit of the fixed-universe core, met by a stated extension, not a
+threat to sufficiency. Still not formalised: joint wills (J) over a variable population, and heir
+rules over 101's multi-step `Bound` (107.OPEN1).
+
 **Scope boundaries of this release (audit A15).** Two boundaries are stated, not resolved:
-- **Fixed populations.** Every component fixes the index set ι of parties. Fission, fusion, entry,
+- **Fixed populations.** *[108: corrected for entry, exit and absence, which are statable (107); see
+  the paragraph above. What remains a boundary is fission and fusion without the succession
+  extension.]* Every component fixes the index set ι of parties. Fission, fusion, entry,
   exit and successors are not statable. This limits P, J, N and C (row above), not only P.
 - **Agreement of wills only.** "Agreement" here is practical agreement: R's components and
   agreement-that are defined on wills. Agreement **on facts** (doxastic) is reached only through the
@@ -719,7 +745,9 @@ Two further pressure points, not frontiers in the brief's list:
   Without it, will and evaluation differ only as free data. The core is sufficient only **relative
   to** that law.
 - **The validity record** (101) is new free data. If 101.Q4 is answered by derivation from freedom
-  and knowledge, it leaves the primitive list; if not, it stays a normative datum.
+  and knowledge, it leaves the primitive list; if not, it stays a normative datum. [108: answered in
+  part by 106. Understanding derives from knowledge; capacity as power is redundant with E; coercion
+  and genuineness stay free. The record stays in the list, with mixed evidence (CORE §4.1 row 15).]
 
 ---
 
@@ -790,6 +818,95 @@ determinism, which removes free choice); love as more than a ranking rule; prese
 
 **The number three.** Nothing in the mathematics forces it. n ≥ 3 is where pairwise overlap can hold
 while joint overlap fails (00.CEX1, 84.CEX1), and the same holds for every larger n.
+
+---
+
+## 11. [108] Stages 104–107: the bounded investigations after release 0.1.0
+
+The user decided the recorded questions of §8.2 and asked for four bounded investigations. Each kept
+every reading it was told to keep. None changed a component or a law of CORE (108.ARG1).
+
+### 11.1 Degrees: three strong agreements (104; `StrongAgreement`)
+
+- **Definitions.** S1 `RefStrong`/`AnchorStrong` (each party above its own reference level or
+  outcome); S2 `MinStrong` (minimum above c on a common scale); S3 `SumStrong` (sum above c, on ℚ).
+  "Exceeds" is weak or strict, an explicit parameter `Rd`. An alignment is a family of maps into a
+  common scale.
+- **What each needs.** S1 is invariant under independent per-party strictly monotone rescaling
+  (`refStrong_rescale`, by construction for levels) and, with anchors, is ordinal
+  (`anchorStrong_ordinal`) [substantive, small]. S2 survives a common monotone rescaling and fails
+  under per-party shifts (`minStrong_common_rescale`, `minStrong_not_perParty_translation`). S3
+  survives per-party shifts with one common factor and fails under a common non-affine rescaling
+  (`sumStrong_translation`, `sumStrong_not_common_monotone`). So S2 needs common levels without a
+  common unit, and S3 a common unit without common levels.
+- **Relations.** S1 ⇔ S2 when each party's reference maps to c (`minStrong_iff_refStrong_calibrated`).
+  S2 ⇒ S3 at n·c always and at c when c ≥ 0 (`sumStrong_of_minStrong`, `_nonneg`), not otherwise
+  (`minStrong_not_sumStrong_neg`). S3 ⇏ S2 and S3 ⇏ S1 (`sumStrong_not_minStrong`): a high total does
+  not make everyone keen.
+- **Source of the scale.** Supplied, established by a calibrating case
+  (`minStrong_iff_anchorStrong_common_anchor`), or agreed: agreement on an alignment is JC over a
+  second outcome space (`agreedMin_iff_jc` [immediate]). A supplied alignment gives verdicts with no
+  agreement on it (`external_without_agreement`, close to by construction). Agreed (∃) and robust (∀)
+  readings differ (`agreed_not_robust`). "No regress forced" is argued (104.ARG1).
+- **Binary case.** On yes/no wills strict S1 above "reject" is JC (`exists_refStrong_bool_iff_jc`).
+
+### 11.2 Outcome space: three readings, incomparability, purpose (105; `Readings`)
+
+- **Readings.** Lenient (`push`), strict (`inner`), grain-respecting (`respecting`, Option-valued).
+  Respecting is defined iff strict = lenient (surjective grain; `respects_iff_inner_eq_push`); where
+  defined its verdict is the fine verdict, otherwise "incomparable"
+  (`respecting_fine_or_incomparable`). Strict agreement implies lenient (surjective). All three
+  coincide iff the wills respect the grain (`readings_coincide_iff`, surjective, ≥ 1 party). One frame
+  can give agree, disagree and incomparable (`three_readings_diverge`).
+- **Claims.** `Claim` records space, grain, will and reading; neither reading nor grain can be dropped.
+- **Incomparability.** Under a reading; under every admissible reading; insufficient knowledge
+  (`ComparabilityUndetermined`). (b) ⇒ (a) for a non-empty admissible set [immediate]; (c) is
+  independent of both (`undetermined_independent`, using 100's single-reading models).
+- **Purpose.** `Adequate q p` (ker q ⊆ ker p). Adequate grains preserve verdicts for p-saturated wills
+  (`adequate_preserves_verdict`); manufactured concord then merges a purpose-required distinction
+  (`manufacture_merges_required`); adequacy is exactly the absence of false lenient agreement relative
+  to p (`adequate_iff_no_false_agree`, two-party ⇐). Inadequate without change, and adequate with
+  change, both occur (105.CEX5–6).
+
+### 11.3 Commitment: validity, sincerity, the preferred model (106; `ValidityConditions`)
+
+- **Preferred model.** ext, by the user's decision. The core laws hold in every mode (`coreLaws_hold`,
+  a repackaging of 101), so nothing in the core selects ext (`core_selects_no_mode` [immediate]); all
+  three modes are realisable and pairwise distinct (`modes_realisable`, `modes_differ`).
+- **Three conditions.** Understanding, genuineness and sincerity are independent (`ugs_realise` [by
+  construction]). The lying borrower: genuine, understood, insincere; bound under ext only
+  (`genuine_understood_insincere`).
+- **Fact vs assessment.** `fact_vs_knowledge`, `assessment_errs`, `validity_unobservable`; the
+  assessment-tracking bond `BoundAssess` is named, not adopted.
+- **Intention vs resolve.** `SVar` with `BoundV` recovers the three modes (`boundV_ofMode`); intention
+  without resolve and resolve without intention both occur; the two lapse rules give opposite verdicts.
+- **Derivation of the validity fields.** Understanding derives from knowledge (`und_derived`); it is
+  then private to the promiser, so ext's bond is not fully public (`und_private`). Capacity as power
+  duplicates E (`cap_power_idle`); as ability it needs a minimal `Ability` structure. Coercion is not
+  derivable from 34's freedoms (`coerced_with_all_freedoms`); `CoGround` (baseline plus attribution)
+  is an extension. Genuineness stays free (`gen_free`; 106.ARG1 argues the reduction to intent to
+  undertake is circular).
+
+### 11.4 Changing parties (107; `Membership`)
+
+- **Join, leave, absence.** Presence record; `JCon S` is JC on the subtype (`jcon_iff_subtype`).
+  Leaving never ends agreement among those who remain (`jcon_anti`); joining can end it and leaving
+  create it (`join_ends_leave_creates`). 58.THM1 with joiners (`covenant_endures_pop`); if agreement
+  ends, someone narrowed or joined (`end_needs_narrowing_or_joining`).
+- **Absence, death.** Absence vs leaving is not fixed by the record so far (`absence_vs_leaving_padoa`).
+  A bond whose promisee never acts again lasts for ever under ext and sinc (`orphan_bond`).
+- **Departure and inheritance.** Personal bonds survive departure; membership duties end
+  (`departure_two_ways`). No bond without one's own act from a clean start
+  (`no_inheritance_without_act`); joining with assumption binds (`inheritance_needs_assumption`).
+- **Split, merge.** Partial injections are exactly the successions with no split and no merge
+  (`pInj_iff`); join/leave is the succession inside the identity (`sub_id_eq_stay`). A rule choice
+  exists iff there is a split (`split_iff_rule_choice`); four rules give different breach verdicts
+  (`split_rules`, `breach_needs_rule`); the bijective case is 81 (`breachH_recovers_81`). A merger can
+  make one holder's duties jointly impossible (`merge_conflict`).
+- **Collectives, roles.** `ship_identity`, `continuity_criteria_differ`, `collective_fission`;
+  `role_change`, `bond_role_invariant` [by construction].
+- **Limits.** Heir rules are a one-step toy, not linked to 101's multi-step `Bound` (107.OPEN1);
+  knowledge and attitude under splits are argued; all models have two or three parties.
 
 ---
 

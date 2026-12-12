@@ -9,7 +9,7 @@
 
 Lean: `Readings.lean` (integration layer over `OutcomeSpace` and `AgreementLayers`). It reuses
 `push`, `inner`, `pull`, `Saturated`, `verdict`, `HProfile`, `KnowsComparable`, `Hk`, `Hg`, `Hm`,
-`meetGrain` and `noonOne` from 100; nothing is duplicated.*
+`meetGrain` and `noonOne` from 100; nothing is duplicated. Work by an independent research agent; scrutinised at integration (classification adjusted where marked) and in the stage-108 audit.*
 
 ## Plain-language summary
 

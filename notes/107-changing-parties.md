@@ -5,7 +5,7 @@ the "fixed populations" scope boundary (CORE §6, A15), treated as a possible fo
 Seven cases are kept apart: (1) joining; (2) leaving; (3) temporary absence; (4) ceasing to exist;
 (5) splitting; (6) merging; (7) role change without identity change. Lean: `Membership.lean`
 (integration layer; imports `AgreementLayers`, `Persistence`, `AttitudeBond`). Work by an
-independent research agent, to be scrutinised before acceptance.*
+independent research agent; scrutinised at integration and in the stage-108 audit.*
 
 ## Plain-language summary
 
