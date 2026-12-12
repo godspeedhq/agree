@@ -390,7 +390,8 @@ agreement, about alignments).
 **Lenient / strict / grain-respecting reading** [105] — Three ways of reading a fine will at a coarser
 grain. *Lenient*: a coarse outcome is acceptable if some fine outcome in it is (the outer reading).
 *Strict*: if every fine outcome in it is (the inner reading). *Grain-respecting*: defined only when
-the will draws no distinction finer than the grain, and then all three agree; otherwise it answers
+the will draws no distinction finer than the grain, and then (if every coarse outcome has a fine one,
+and there is at least one party) all three agree; otherwise it answers
 "incomparable" rather than manufacture a verdict.
 
 **Adequate grain (for a purpose)** [105] — A grain that merges no distinction the stated purpose
@@ -407,14 +408,15 @@ can promise genuinely, understanding the terms, and not intend to repay. Under t
 the promise) vs of the third-order will (willing to keep that intention). They can come apart both ways.
 
 **Presence record; joining; leaving; absence** [107] — Who is present at each time, over a fixed
-universe of possible parties. Agreement at a time concerns present parties only. Joining can end
+universe of possible parties. It is a datum in its own right (not derived from the wills). Agreement at a time concerns present parties only. Joining can end
 agreement and leaving can create it, with no one changing their will. Absence and leaving look the
 same in the record up to that time.
 
 **Succession relation; heir rule** [107] — Which later holders continue which earlier ones. When one
 splits into two, a rule must say what happens to its obligations: duplicate, designate one heir, or
-extinguish. Breach after a split is relative to that rule. A merger needs no rule but can make one
-holder's duties jointly impossible.
+extinguish. Breach after a split is relative to that rule. Among rules that pass every obligation on,
+only a split forces a choice; if extinction is allowed, carry-or-extinguish is a choice at every
+succession. A merger can make one holder's duties jointly impossible.
 
 **Common scale; common unit** [99] — Lining up different people's degrees of will. It is needed only
 to compare degrees *between* people. Agreement on what is acceptable, on the ranking or on the

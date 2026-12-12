@@ -15,6 +15,11 @@ release 0.1.0, are summarised in §11 and entered where they change a section; e
 marked [108]. The five-way classification of every remaining question is in 108. Lean now has 68
 modules and 1379 theorems; the counts in the conventions below are those of stage 102.*
 
+*[109] Lean after 109: 70 modules, 1423 theorems. The stage-108 audit (109) corrected several [108] passages; corrections are marked [109]. In
+particular, changing parties needed one minimal necessary foundational correction (the presence
+record), understanding is a reading of the `und` field set by construction, and the independence of
+coercion from 34's freedoms holds by construction.*
+
 **Conventions.**
 - A citation such as 98.THM2 names a labelled paragraph of a note. Lean names are given in backticks,
   qualified by module where a short name is ambiguous (lean-audit §2c: `all_combinations` exists in
@@ -519,9 +524,9 @@ No fork is resolved here. "Where they differ" names the result that locates the 
 | **frame given vs agreed frames all the way down** (100.THM14–16) | well-founded (ℕ) time: some frame is given, not agreed / ℤ-time: a beginningless tower of agreed frames | only on the time branch: the no-regress result is the well-foundedness of ℕ (`no_infinite_descent`); on ℤ an ungrounded tower is consistent (100 [REV 102]; compare 59.THM2, 97.THM5) | origin is idle for the verdict on both (`origin_idle`) |
 | **agreement for infinitely many parties** (24.OPEN1) | full intersection (used) / every finite subgroup consistent / ultrafilter-many parties | a definitional choice that is **unmade**: `JointConsistent` is full intersection for any ι, by use, not by decision. The candidates can differ only with infinitely many parties (for instance, every finite subfamily consistent and the whole family not); no result compares them | the first two coincide for finitely many parties |
 | [108] **sincerity variant** (sinc-type modes) | present intention (second-order will) / resolve to keep it (third-order will) | `intent_without_resolve`, `resolve_without_intent`; the two lapse rules give opposite verdicts (`lapse_intent_vs_resolve`) | `boundV_ofMode` recovers ext, sinc, cont |
-| [108] **heir rule at a split** (107) | duplicate / designate one / extinguish | breach differs across the rules (`split_rules`, `breach_needs_rule`) | no rule choice without a split (`heir_unique`, `split_iff_rule_choice`); the bijective case is 81 (`breachH_recovers_81`) |
-| [108] **collective continuity** (107) | chain of overlapping membership / same constitution | each holds where the other fails (`continuity_criteria_differ`); both allow two successors (`collective_fission`) | fixed-set identity fails under gradual replacement for both (`ship_identity`) |
-| [108] **bond read from fact or from assessment** (106) | actual validity (adopted) / the promisee's assessment (`BoundAssess`, named, not adopted) | `assess_variant_diverges` | `warranted_bound`: knowing the bond implies the bond |
+| [108] **heir rule at a split** (107) | duplicate / designate one / extinguish | breach differs across the rules (`split_rules`, `breach_needs_rule`) | among **total** rules, no choice without a split (`heir_unique`, `split_iff_rule_choice`); [109] extinction is not total, and admitting it makes carry vs extinguish a choice at every non-empty succession, merges and bijections included (109); the bijective case is 81 (`breachH_recovers_81`) |
+| [108] **collective continuity** (107) | chain of overlapping membership / same constitution | each holds where the other fails (`continuity_criteria_differ`); chain continuity allows two successors (`collective_fission`; [109] constitution is not tested there) | [109] fixed-set identity fails under gradual replacement while chain continuity holds (`ship_identity`; constitution not involved) |
+| [108] **bond read from fact or from assessment** (106) | actual validity (adopted) / the promisee's assessment (`BoundAssess`, named, not adopted) | `assess_variant_diverges` | [109] they agree where the promisee's information decides validity (`assess_variant_cellwise` is constant on its cells); `warranted_bound` concerns the actual bond only |
 | one-will choices JC / JO / DW, interpretations I1–I6 (A10) | 19, 22 | each idle without its trigger (22.THM1, proof by inspection, 24.REV7) | kept open by instruction |
 
 ---
@@ -579,14 +584,21 @@ Grouped by kind. "F" is 79.ARG3's foundational class; "E" extensible.
 
 ### 8.1 Foundational (F) items opened in 94 and their status
 
+*[109] Every recorded open label (214) and every item of this section is classified one by one in
+[consolidation/open-classification.md](consolidation/open-classification.md), with the five codes
+of 108.DEF1. That table also lists the items whose resolution could force a change to CORE
+(challenge item 8, breach semantics, release in N, 84.OPEN1, the self-inclusive part of 82.OPEN1,
+plausibility, coercion's baseline, a law for evaluation, 24.OPEN1) and the mis-recordings below,
+which are corrected here by [109] notes rather than by rewriting.*
+
 | Item | Status |
 |---|---|
 | 94.F1 outcome space and grain | **answered as an explicit parameter** (100; REV at 94). The mechanism of establishment is deferred. User questions 100.Q1–Q3 open. [108: decided; 105] |
 | 94.F2 binding norm | **answered** (97; REV at 94): not derivable from acts and attitudes (`rule_padoa`, nearly by construction); needed for obligations to **arise from acts** (all of T_S; the act-generated part of T_N), not for T_N's uncreated obligations, which bind without it (`indep_persists_anyRule`). **Within models where every normative change exercises a held power** (97.PHIL2), and for the conferral and convention routes modelled, every grounding ends in one unconferred element; in Lean this rests on `g_inert` for the one grounding model built and on the immediate `no_bootstrap`. No ultimate justification attempted |
-| 84.OPEN1 honesty criterion stronger than uniformity | **open (F)**. The root's status as "root of the thin senses" is conditional on it (93 [REV 98.REV1]) |
+| 84.OPEN1 honesty criterion stronger than uniformity | **open (F)**; [109] classed UPC in 108.THM2. The root's status as "root of the thin senses" is conditional on it (93 [REV 98.REV1]) |
 | A7 degrees | investigated (95, 99). User questions 95.Q1, 99.Q1–Q3 open. [108: decided; 104] |
-| [108] 81.OPEN1 changing parties | investigated as a potential foundational question (107): joining, leaving and absence derived over a presence record; splitting and merging an extension; **no foundational correction**, scope text corrected (108.ARG1) |
-| 82.OPEN1 wills about wills | foundational only in its **self-inclusive** part (95.PHIL2); open there |
+| [108] 81.OPEN1 changing parties | investigated as a potential foundational question (107): joining, leaving and absence derived over a presence record; splitting and merging an extension; ~~no foundational correction, scope text corrected (108.ARG1)~~ [109] one **minimal necessary foundational correction** (the presence record, a conditional datum, CORE §4.1 row 19); the 7 × 7 matrix of cases and consequences is in 109 |
+| 82.OPEN1 wills about wills | foundational only in its **self-inclusive** part (95.PHIL2); open there; [109] classed IE in 108.THM2 |
 
 ### 8.2 Recorded user questions (both or all readings kept meanwhile)
 
@@ -632,7 +644,11 @@ the class of each answer is in 108.THM1.]*
   disguise; evaluation has no formalised law; the social-choice attribution is REF?.
 - 100 doubts: a fair "fix the grain before the wills" restriction is not formalised; the meta level
   is JC only; 100.THM14 assumes well-founded time, whereas under 59's "without beginning" an
-  ungrounded tower is consistent; case 6 (different spaces) only through common refinement.
+  ungrounded tower is consistent; case 6 (different spaces) only through common refinement
+  ([109] now 105.OPEN4).
+- [109] Of the 101 doubts below, "capacity may duplicate E" is answered by 106.THM5a (as power, yes) and
+  109 (as ability, derived from B), and "the resolve-to-persist variant M argued only" by 106.THM4.
+  The OPEN items of 104–108 are listed in the classification table, not here.
 - 101 doubts: whether an intention really is a second-order will (not linked to choice); breach and
   due dates not modelled; one act per time; capacity may duplicate E; the bridge to 97 covers only
   creation and persistence (92 has no release); all models over Bool; the resolve-to-persist variant
@@ -643,13 +659,16 @@ the class of each answer is in 108.THM1.]*
 ### 8.4 Extensible (E) items carried from 93 and earlier
 
 80.OPEN1 (mechanisms as structural equations); 81.OPEN1 (fission and fusion); 85.OPEN1
-(surprise-specific reconceiving); 85.OPEN2 (logic of the description layer; a fork deferred);
+(surprise-specific reconceiving); 85.OPEN2 (logic of the description layer; a fork deferred; [109]
+a philosophical choice per 85, UPC);
 90.OPEN2 (collective duties reduced to members' conditional duties); [108: 81.OPEN1 investigated in
-107, see §8.1]; 92.OPEN1 (voting rules and scope
-in the powers model; delegation now added by 96); 77.OPEN1; 78.OPEN1; 70.OPEN1–3; 73.OPEN1
+107, see §8.1; [109] reclassified NFC (minimal), no longer E]; 92.OPEN1 (voting rules and scope
+in the powers model; delegation now added by 96); 77.OPEN1; 78.OPEN1; 70.OPEN1–3 ([109] 70.OPEN3 is a definitional decision, UPC); 73.OPEN1
 (a symmetric reflexive "in" that discerns); 58.OPEN1 (wills over histories: partly answered by the
 Unify transport; future-dependent attitudes open); 24.OPEN1 (definition of agreement for infinitely
-many parties); 03.OPEN4 (constituted vs continual dependence); 10.OPEN1–4; and the remaining E items of
+many parties; [109] UPC in 108.THM2); 03.OPEN4 (constituted vs continual dependence; [109] also L8 in
+§8.6: classed IE in the table); 10.OPEN1–4 ([109] 10.OPEN1 closed by 17.THM1, 10.OPEN2 UPC, 10.OPEN4
+partly answered by 48); and the remaining E items of
 79's census (66 at stage 75, less those closed since; 83.REV14).
 
 ### 8.5 From the consolidation reviews (94): what is still open
@@ -834,14 +853,15 @@ every reading it was told to keep. None changed a component or a law of CORE (10
   common scale.
 - **What each needs.** S1 is invariant under independent per-party strictly monotone rescaling
   (`refStrong_rescale`, by construction for levels) and, with anchors, is ordinal
-  (`anchorStrong_ordinal`) [substantive, small]. S2 survives a common monotone rescaling and fails
+  (`anchorStrong_ordinal`) ~~[substantive, small]~~ [109: near-immediate]. S2 survives a common monotone rescaling and fails
   under per-party shifts (`minStrong_common_rescale`, `minStrong_not_perParty_translation`). S3
   survives per-party shifts with one common factor and fails under a common non-affine rescaling
   (`sumStrong_translation`, `sumStrong_not_common_monotone`). So S2 needs common levels without a
   common unit, and S3 a common unit without common levels.
 - **Relations.** S1 ⇔ S2 when each party's reference maps to c (`minStrong_iff_refStrong_calibrated`).
-  S2 ⇒ S3 at n·c always and at c when c ≥ 0 (`sumStrong_of_minStrong`, `_nonneg`), not otherwise
-  (`minStrong_not_sumStrong_neg`). S3 ⇏ S2 and S3 ⇏ S1 (`sumStrong_not_minStrong`): a high total does
+  S2 ⇒ S3 at n·c always and at c when c ≥ 0 (`sumStrong_of_minStrong`, `_nonneg`); [109] for every
+  c < 0 it fails when there are at least two parties (`minStrong_not_sumStrong_neg`), while with one
+  party S2 and S3 coincide. S3 ⇏ S2 and S3 ⇏ S1 (`sumStrong_not_minStrong`): a high total does
   not make everyone keen.
 - **Source of the scale.** Supplied, established by a calibrating case
   (`minStrong_iff_anchorStrong_common_anchor`), or agreed: agreement on an alignment is JC over a
@@ -863,7 +883,7 @@ every reading it was told to keep. None changed a component or a law of CORE (10
   (`ComparabilityUndetermined`). (b) ⇒ (a) for a non-empty admissible set [immediate]; (c) is
   independent of both (`undetermined_independent`, using 100's single-reading models).
 - **Purpose.** `Adequate q p` (ker q ⊆ ker p). Adequate grains preserve verdicts for p-saturated wills
-  (`adequate_preserves_verdict`); manufactured concord then merges a purpose-required distinction
+  (`adequate_preserves_verdict`; [109] surjective grain, at least one party); manufactured concord then merges a purpose-required distinction
   (`manufacture_merges_required`); adequacy is exactly the absence of false lenient agreement relative
   to p (`adequate_iff_no_false_agree`, two-party ⇐). Inadequate without change, and adequate with
   change, both occur (105.CEX5–6).
@@ -880,16 +900,16 @@ every reading it was told to keep. None changed a component or a law of CORE (10
   assessment-tracking bond `BoundAssess` is named, not adopted.
 - **Intention vs resolve.** `SVar` with `BoundV` recovers the three modes (`boundV_ofMode`); intention
   without resolve and resolve without intention both occur; the two lapse rules give opposite verdicts.
-- **Derivation of the validity fields.** Understanding derives from knowledge (`und_derived`); it is
-  then private to the promiser, so ext's bond is not fully public (`und_private`). Capacity as power
+- **Derivation of the validity fields.** Understanding ~~derives from~~ [109] can be read as knowledge
+  (`und_derived`, set by construction; adoption UPC); under that reading it is private to the promiser, so ext's bond is not fully public (`und_private`). Capacity as power
   duplicates E (`cap_power_idle`); as ability it needs a minimal `Ability` structure. Coercion is not
-  derivable from 34's freedoms (`coerced_with_all_freedoms`); `CoGround` (baseline plus attribution)
+  derivable from 34's freedoms (`coerced_with_all_freedoms`, [109] by construction); `CoGround` (baseline plus attribution)
   is an extension. Genuineness stays free (`gen_free`; 106.ARG1 argues the reduction to intent to
   undertake is circular).
 
 ### 11.4 Changing parties (107; `Membership`)
 
-- **Join, leave, absence.** Presence record; `JCon S` is JC on the subtype (`jcon_iff_subtype`).
+- **Join, leave, absence.** Presence record ([109] a new datum); `JCon S` is JC on the subtype (`jcon_iff_subtype`).
   Leaving never ends agreement among those who remain (`jcon_anti`); joining can end it and leaving
   create it (`join_ends_leave_creates`). 58.THM1 with joiners (`covenant_endures_pop`); if agreement
   ends, someone narrowed or joined (`end_needs_narrowing_or_joining`).
@@ -899,8 +919,10 @@ every reading it was told to keep. None changed a component or a law of CORE (10
   (`departure_two_ways`). No bond without one's own act from a clean start
   (`no_inheritance_without_act`); joining with assumption binds (`inheritance_needs_assumption`).
 - **Split, merge.** Partial injections are exactly the successions with no split and no merge
-  (`pInj_iff`); join/leave is the succession inside the identity (`sub_id_eq_stay`). A rule choice
-  exists iff there is a split (`split_iff_rule_choice`); four rules give different breach verdicts
+  (`pInj_iff`); join/leave is the succession inside the identity (`sub_id_eq_stay`; [109] the relation
+  records only the stayers, `stay S T = stay (S ∩ T) (S ∩ T)`, so joiners and leavers are read from the
+  presence record). Among total heir rules a rule choice exists iff there is a split
+  (`split_iff_rule_choice`; [109] with extinction admitted, at every non-empty succession); four rules give different breach verdicts
   (`split_rules`, `breach_needs_rule`); the bijective case is 81 (`breachH_recovers_81`). A merger can
   make one holder's duties jointly impossible (`merge_conflict`).
 - **Collectives, roles.** `ship_identity`, `continuity_criteria_differ`, `collective_fission`;

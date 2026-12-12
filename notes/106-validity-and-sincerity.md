@@ -21,7 +21,7 @@ adjusted where marked) and in the stage-108 audit.*
 Take one running example. Ade promises Bola to repay a loan.
 
 **The preferred model is a choice, not a theorem (106.THM1).** Every law of the shared core holds in
-each of ext, sinc and cont, and each is a consistent model in which some promises bind and some do
+each of ext, sinc and cont *[REV 109.REV13: "every law of the shared core" means the five laws collected in `CoreLaws`, not CORE's L1–L6]*, and each is a consistent model in which some promises bind and some do
 not. So no core theorem picks ext. The three really are different: if Ade promises with no
 intention to repay, ext binds him and sinc and cont do not; if Ade's intention lapses later, sinc
 keeps the bond and cont drops it. Preferring ext is a normative decision, recorded as such.
@@ -60,12 +60,12 @@ the bond lapses under one lapse rule and not the other.
 **Which validity conditions come from existing structure (106.THM5).**
 - **Capacity as power** duplicates the self-binding rule E exactly: reading it that way changes
   nothing. **Capacity as ability** (Ade can actually bring about repayment) is a real further
-  condition, but it needs a small new structure (options and their results).
+  condition, but it needs a small new structure (options and their results). *[REV 109.REV4: not so. Ability is B's choice structure in another form: a real cell of the promiser's partition guaranteeing the content, given the map from histories to outcomes (`canSee_abilityOf`, `ability_representable_iff`, 109). Capacity as ability is derived from B.]*
 - **Freedom from coercion** is not fixed by the five freedoms of 34. The gunman's victim has every
-  freedom; he could refuse. Coercion needs two further data: what would have been acceptable
+  freedom; he could refuse. Coercion needs two further data *[REV 109.REV3: three Boolean data in `CoGround`: `refuseOk0`, `refuseOk1`, `byOther`; and "not fixed by the five freedoms" holds by construction, since `Coerced` does not read 34's data]*: what would have been acceptable
   without the other's intervention, and whether the change was caused by another. A needy borrower
-  facing no loan, a flood, and an idle threat are each one datum short of coercion.
-- **Understanding** derives cleanly from knowledge (27): Ade knows which content his act commits
+  facing no loan, a flood, and an idle threat are each one datum short of coercion *[REV 109.REV3: the needy borrower fails two conditions (`byOther`, `refuseOk0`)]*.
+- **Understanding** derives cleanly from knowledge (27) *[REV 109.REV2: overstated. Understanding **can be read** as knowledge of the content; the model sets the `und` field to that reading by construction (`und_derived`). Adopting the reading is an unresolved choice (106.OPEN1)]*: Ade knows which content his act commits
   him to. Two surprises follow. Ade always knows whether he understands (an artefact of the
   partition model). And Bola may not know it: so even under ext the bond depends on something
   private to Ade, namely his information, though not his intention.
@@ -168,7 +168,7 @@ resolve variant: resolve sincerity is a further private fact, beyond sinc's.
   resolve-lapse variant.
 - Resolve lapses while intention stays: the reverse.
 
-**106.THM5a (`cap_power_idle`) [general].** ✓L Reading capacity at a promise as holding the
+**106.THM5a (`cap_power_idle`) [general]** *[REV 109.REV12: [immediate]: `Creates` already contains `x ∈ N.E t`]*. ✓L Reading capacity at a promise as holding the
 self-binding power (`x ∈ E t`) creates exactly the same bonds as setting capacity true. This
 confirms 101's doubt: capacity so read duplicates E. It covers promising only; release and
 revocation would need their own power.
@@ -178,21 +178,21 @@ With capacity read as ability:
 - the bond follows ability exactly ("bound only if able at the act");
 - the reading is non-trivial;
 - it differs from the power reading: an unable holder is bound on the power reading and not on
-  the ability reading.
+  the ability reading. *[REV 109.REV13: the Lean conjunct for the power reading does not mention an `Ability`; the combined claim is now `cap_power_vs_ability` (109).]*
 
-**106.THM5c (`free_reading`, `coercion_not_from_freedoms`) [model, for every freedom model].** ✓L
+**106.THM5c (`free_reading`, `coercion_not_from_freedoms`) [model, for every freedom model]** *[REV 109.REV3: [by construction]: `Coerced` never reads the freedom data, so the result shows coercion is a free field relative to 34's data; that it cannot be derived from them is argued. "No single further datum decides it" is trivial for a conjunction of three Booleans.]*. ✓L
 - With 34's freedom data fixed, coercion varies, and so does the bond.
 - No single further datum decides it. "Refusing is unacceptable" holds for the borrower and the
   flood, who are not coerced. "Another intervened" holds for the idle threat, also not coercion.
   The baseline alone does not decide either (flood).
 
-**106.CEX6 (`coerced_with_all_freedoms`) [model].** ✓L A coerced promise with all five freedoms of 34.
+**106.CEX6 (`coerced_with_all_freedoms`) [model]** *[REV 109.REV3: [by construction]; the all-true freedom model is a toy, not a model of the gunman case]*. ✓L A coerced promise with all five freedoms of 34.
 
 **106.THM5d (`undK_cell`, `undK_introspect`) [general].** ✓L Understanding derived from knowledge is
 constant on the promiser's cells. The promiser always knows whether it understands. This is an
 artefact of the partition (S5) model; a non-introspective model would lose it.
 
-**106.THM5e (`undK_read`, `und_derived`) [model; matching by construction].** ✓L In the loan example
+**106.THM5e (`undK_read`, `und_derived`) [model; matching by construction]** *[REV 109.REV2: a definable reading, not a derivation]*. ✓L In the loan example
 (currency unknown unless the document was read), the derived understanding sits in the `und` field.
 It is non-trivial, and the bond follows it in every mode.
 
@@ -232,7 +232,7 @@ private.
   - the matching halves of `cap_ability_bound`, `free_reading` and `und_derived`.
   In each, the claimed distinction appears in the statement: different fields or attitudes with
   different bond verdicts.
-- **Substantive (small):** `cap_power_idle`, `assessment_errs`, `validity_unobservable`,
+- **Substantive (small):** `cap_power_idle` *[REV 109.REV12: immediate]*, `assessment_errs`, `validity_unobservable`,
   `assess_variant_cellwise` (uses 101's attitude-invariance), `boundV_ofMode`, `wIM_boundV`,
   `undK_cell`, `und_private`.
 - **(f) "every criterion holds" checks:**
@@ -244,7 +244,7 @@ private.
   time.
 - **Doubts:**
   - all models are over Bool, with one act;
-  - `Ability` and `CoGround` are new minimal structures, not reused ones;
+  - `Ability` and `CoGround` are new minimal structures, not reused ones; *[REV 109.REV4: `Ability` is B's choice structure in another form; `CoGround`'s fields are computed from B and W except the baseline, which stays free (`coerced_toCoGround`, `baseline_free`, 109)]*
   - the coercion baseline is a counterfactual, taken as data;
   - understanding inherits S5 introspection;
   - THM4 covers only lapse at one later time.
@@ -260,9 +260,9 @@ private.
 | `BoundAssess` | supported model variation (named, not adopted) |
 | THM4: intention vs resolve sincerity, lapse forms | supported model variation (conservative extension of 101's modes) |
 | THM5a: capacity as power duplicates E | derived mathematical property: under the power reading, `cap` is redundant with E; so if `cap` is to do work it must be read otherwise (e.g. ability, THM5b). Nothing in the foundation is false. *[Adjusted on review: the draft said "necessary foundational correction (minor)".]* |
-| THM5b: capacity as ability | independent extension (new minimal structure); which reading is right is an unresolved philosophical choice |
-| THM5c / CEX6: coercion not from 34's freedoms | derived mathematical property (independence); the baseline-and-attribution derivation is an independent extension |
-| THM5d–f: understanding from knowledge | derived mathematical property; whether to adopt the subjective reading is an unresolved philosophical choice |
+| THM5b: capacity as ability | independent extension (new minimal structure); which reading is right is an unresolved philosophical choice *[REV 109.REV4: capacity as ability is DP from B (109.THM1); which reading of capacity is right remains UPC]* |
+| THM5c / CEX6: coercion not from 34's freedoms | derived mathematical property (independence); the baseline-and-attribution derivation is an independent extension *[REV 109.REV3/REV4: the independence from 34 is by construction (free field). Against B and W, coercion is DP given a baseline; the baseline is free (`baseline_free`): adding it is IE, choosing it UPC (109.THM2)]* |
+| THM5d–f: understanding from knowledge | derived mathematical property; whether to adopt the subjective reading is an unresolved philosophical choice *[REV 109.REV2: the reading itself is by construction; its consequences are DP; its adoption UPC]* |
 | THM5g–h, ARG1: genuineness | unresolved philosophical choice; stays free data |
 
 ## Open items
@@ -273,7 +273,7 @@ private.
 - **106.OPEN2.** Should capacity be dropped for promising (it duplicates E as power), or kept as
   ability, or as something else (legal status independent of both)?
 - **106.OPEN3.** Coercion needs a counterfactual baseline and an attribution to another agent.
-  Neither exists in the core. Should the core gain a counterfactual (intervention) structure, or
+  Neither exists in the core. *[REV 109.REV4: attribution exists in B (another agent's choice cells) and is redundant given a baseline; the baseline is the one missing datum (`baseline_free`). Decidability in the computability sense is not addressed; in the sense "settled by some party's information" it is observability (`validity_unobservable`) (109.REV13).]* Should the core gain a counterfactual (intervention) structure, or
   should coercion stay free data?
 - **106.OPEN4.** Lapse of resolve over longer stretches, and whether cont with a resolve condition
   can make a bond survive intention lapses that the promiser itself regrets.

@@ -28,7 +28,7 @@ On the noon/one example the three readings give **three different verdicts** (10
 says agree, strict says disagree, grain-respecting says incomparable. So the choice of reading is
 not cosmetic.
 
-**How they relate (105.THM1–4).**
+**How they relate (105.THM1–4).** *[REV 109.REV10: read 105.THM1–3; there is no 105.THM4. REV 109.REV6: every "exactly when" and "always coincide" below assumes a surjective grain and at least one party (`strict_respecting_needs_surjective`).]*
 - The strict reading of a will is always contained in its lenient reading, if every coarse outcome
   has a fine realisation (surjective grain).
 - The grain-respecting reading is defined **exactly when** strict and lenient coincide.
@@ -60,6 +60,7 @@ one" matters and "do we meet?" is inadequate; if the purpose is to decide whethe
 meet?" is adequate.
 - An adequate grain preserves the verdict, under every reading, when the wills draw only
   distinctions the purpose requires.
+  *[REV 109.REV6: with a surjective grain and at least one party (`adequate_preserves_verdict`); without surjectivity it fails, e.g. one coarse outcome with no fine realisation.]*
 - Manufactured agreement always merges a distinction some will draws. If every will draws only
   purpose-required distinctions, that merged distinction is purpose-required, so the grain is
   inadequate.
@@ -145,6 +146,7 @@ without (a); (b) without (c); neither. ✓L
 **105.CEX4 (`undetermined_by_wills`).** (c) arising from not knowing the wills rather than the
 identification: the observer does not know whether the parties named exact times or only "meet".
 ✓L
+*[REV 109.REV13: with one admissible reading (a) and (b) coincide, so this does not exhibit (c) together with (a)-without-(b).]*
 
 **105.DEF4.** `Adequate q p` : q x = q x' → p x = p x' (ker q ⊆ ker p). The purpose p is stated
 data. ✓L
@@ -213,8 +215,10 @@ coarser than the wills.
 | DEF3, THM6, CEX2–3 (relative incomparability) | derived mathematical property: formalises CORE's existing clause "for 'incomparable', a class of admissible readings" (from 100.THM11). *[Adjusted on review, as above.]* |
 | THM7, CEX4 (epistemic independence) | derived mathematical property |
 | DEF4, THM8–11, CEX5–6 (adequacy to purpose) | independent extension; supported variation |
+| *[REV 109.REV13: split per 108.DEF1: the purpose map is IE; the relations THM8–11 are DP over it.]* | |
 | PHIL1 (purpose as stated data) | unresolved philosophical choice |
 | ARG1 (grain-respecting resists manipulation) | derived property; choosing that reading remains a supported variation |
+| *[REV 109.REV13: split: the fact (`respecting_fine_or_incomparable`) is DP; the choice of reading is SV.]* | |
 
 ## OPEN
 

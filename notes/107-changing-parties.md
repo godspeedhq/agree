@@ -9,7 +9,7 @@ independent research agent; scrutinised at integration and in the stage-108 audi
 
 ## Plain-language summary
 
-**Joining and leaving need no new primitive.** Take a fixed universe of possible parties and record,
+**Joining and leaving need no new primitive.** *[REV 109.REV1: this overstates. The presence record is a new datum (conditional: variable populations only), counted as CORE §4.1 row 19. What needs no new structure is the agreement notion over it (the root on the present parties). See 109.]* Take a fixed universe of possible parties and record,
 at each time, who is present. Agreement at a time is then ordinary joint consistency of the
 present parties. That is exactly 98's root applied to a smaller index set, or to the whole universe
 with absent parties given the neutral will (107.THM1). What changes is behaviour over time:
@@ -113,6 +113,7 @@ elementary].** ✓L
 - Present-set agreement is persistence-free if the re-identification carries presence with it.
 
 *Status:* derived; **no new primitive** for agreement at a time.
+*[REV 109.REV1: derived **given the presence record**, which is a new datum.]*
 
 **107.THM2a (`jcon_anti`) [elementary].** Leaving never destroys agreement among those who remain. ✓L
 
@@ -150,7 +151,8 @@ absence) or a status. Compare `branching_not_glued` (future-dependent notions).
 - the promisee performs no act from t on;
 - the content is not realised.
 
-Then the bond persists for ever. Ceasing to exist is not an extinguishing event. In the bond
+Then the bond persists for ever. Ceasing to exist is not an extinguishing event.
+*[REV 109.REV12: [by construction] for this clause: the model has no representation of death, so it cannot be an extinguishing event.]* In the bond
 calculus it cannot be told apart from **permanent silence**. Ending a dead party's claims needs a
 succession rule (an heir who may release). *Caveat:* under cont, a promiser's lapse of intention
 still ends its own bond; that is unaffected.
@@ -189,6 +191,7 @@ was held before joining.
 **107.THM5 (`pInj_iff`, `stay_pInj`, `sub_id_eq_stay`, `permGraph_pInj`) [immediate / elementary].** ✓L
 - A partial injection is exactly a succession relation with no split and no merge.
 - `stay S T` is a partial injection. Its leavers are S \ T and its joiners T \ S.
+  *[REV 109.REV13: overread. `stay S T` equals `stay (S ∩ T) (S ∩ T)`, so the relation records only the stayers; joiners and leavers are read from the presence record, not from R (109).]*
 - Every succession relation inside the identity is a `stay` relation (**decomposition**: join/leave
   = succession inside "same name").
 - A permutation graph is a total, surjective partial injection (81's case).
@@ -198,6 +201,7 @@ was held before joining.
 **107.THM6b (`split_iff_rule_choice`) [elementary].** R has a split iff two different total heir
 rules lie within it. ✓L The choice of succession rule arises **exactly** at splits, never at
 merges, joins or leaves.
+*[REV 109.REV5: among **total** heir rules only. Extinction (CEX5) is not total; once non-total rules are admitted, a choice between carrying and extinguishing exists at every non-empty succession relation, merges and bijections included (109).]*
 
 **107.CEX5 (`split_rules`, `toOne_no_breach`) [model].** ✓L Holder 0 splits into 1 and 2.
 - Four heir rules: duplication, designation of 1, designation of 2, extinction.
@@ -231,6 +235,7 @@ narrow. Then joint consistency carries over.
 - Splits and merges are allowed.
 - A joiner (no predecessor) is exactly what the hypothesis excludes.
 - The permutation case is 81.THM-B's step.
+*[REV 109.REV13: the Lean statement also assumes every predecessor was present earlier (`hR : ∀ i j, R i j → i ∈ S`).]*
 
 ### E. Collective identity
 
@@ -331,10 +336,12 @@ heir rule. *Argued.*
 | collective | identity | THM9, CEX7, CEX8 | unresolved philosophical choice (non-unique continuity criteria) |
 | 7 role | authority vs bond | THM10, CEX9 | derived (by construction); roles a separate time-indexed datum |
 | all | CORE | — | **no necessary foundational correction**; CORE's scope text needs revising (entry/exit statable) |
+| *[REV 109.REV1: superseded. Adding the presence record to CORE's primitive list is a minimal necessary foundational correction (conditional datum; no law changed; no earlier result false). Role assignment and membership duty are data too. "THM8′" (row above) is not a label here: read the Lean docstring of `covenant_step_permGraph` (109.REV10). Full 7 × 7 matrix in 109.]* | | | |
 
 **Verdict on the foundational question.**
 - Joining, leaving and absence: derived. They need a presence record over the fixed universe, which
-  is a datum of the same kind as the wills, not new structure. Agreement over it is the existing root.
+  is a datum of the same kind as the wills, not new structure.
+  *[REV 109.REV1: "derived" only given that new datum; see the row above.]* Agreement over it is the existing root.
 - Splitting and merging: an extension. It needs a succession relation (new identity structure) and,
   only where splits occur, an heir rule. Both restrict to the existing structure in the bijective
   case.

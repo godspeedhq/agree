@@ -13,7 +13,9 @@ Setting.
   continues holder i at t"), which is new identity structure. 81's re-identifications are the
   case where `R` is the graph of a permutation; join/leave without renaming is the case where `R`
   lies inside the identity. Which successors carry an obligation is a further choice, an *heir
-  rule* `H ⊆ R`. That choice is forced exactly when `R` has no splits.
+  rule* `H ⊆ R`. Among total heir rules that choice is forced exactly when `R` has no splits;
+  once extinction (a non-total rule) is allowed, carry vs extinguish is a choice at every
+  nonempty `R` (stage 109, `heir_choice_iff_nonempty`).
 * Role change: a time-indexed role assignment kept separate from the bond record.
 
 Tags in docstrings follow the notes: [immediate], [by construction], [elementary], [general],
@@ -271,15 +273,18 @@ def wAssume : World (Fin 3) Bool where
 /-- Newcomer 1 present from time 1. -/
 def presNew : ℕ → Set (Fin 3) := fun t => if t = 0 then {0} else {0, 1}
 
-/-- M.CEX4 [model]. Inheritance needs an act. Same population, same wills, same existing
-commitment of member 0: the newcomer is bound only where it joins with assumption, while a
-membership-attached duty passes to it automatically on joining. -/
+/-- M.CEX4 [model]. Inheritance needs an act. Party 1 joins at time 1 (absent at 0, present at
+1; one presence record `presNew` serves both worlds, since `Pres` is not part of `World`). Same
+wills, same existing commitment of member 0: the newcomer is bound only where it joins with
+assumption, while a membership-attached duty passes to it automatically on joining (that half is
+[by construction]: `MemberDuty` is presence). Stage 109 replaced a tautological first conjunct
+by the joining statement. -/
 theorem inheritance_needs_assumption :
-    presNew 1 = presNew 1 ∧ wPlain.L = wAssume.L ∧
+    ((1 : Fin 3) ∉ presNew 0 ∧ (1 : Fin 3) ∈ presNew 1) ∧ wPlain.L = wAssume.L ∧
     MemberDuty presNew 1 1 ∧
     (∀ t, ¬ Bound .ext nE wPlain 1 2 {true} t) ∧
     (∀ k, Bound .ext nE wAssume 1 2 {true} (2 + k)) := by
-  refine ⟨rfl, rfl, by simp [MemberDuty, presNew], ?_, fun k => ?_⟩
+  refine ⟨by simp [presNew], rfl, by simp [MemberDuty, presNew], ?_, fun k => ?_⟩
   · refine no_inheritance_without_act .ext nE (fun h => h) wPlain 1 2 {true} fun s => ?_
     by_cases hs : s = 0 <;> simp [wPlain, hs]
   · have h2 : Bound .ext nE wAssume 1 2 {true} 2 :=
@@ -340,6 +345,28 @@ theorem sub_id_eq_stay (R : ι → ι → Prop) (hR : ∀ i j, R i j → i = j) 
     obtain rfl := hR i j h
     exact ⟨rfl, h, h⟩
   · rintro ⟨rfl, h, -⟩; exact h
+
+/-- M.THM5e [immediate] (stage 109, audit N18). The succession relation of a join/leave step
+forgets the movers: `stay S T` depends only on the stayers `S ∩ T`. So the relation does not
+record who joined or who left; joiners and leavers are read from the presence record, not from
+the succession relation. -/
+theorem stay_forgets_movers (S T : Set ι) : stay S T = stay (S ∩ T) (S ∩ T) := by
+  funext i j
+  apply propext
+  constructor
+  · rintro ⟨rfl, h1, h2⟩; exact ⟨rfl, ⟨h1, h2⟩, ⟨h1, h2⟩⟩
+  · rintro ⟨rfl, ⟨h1, -⟩, ⟨-, h2⟩⟩; exact ⟨rfl, h1, h2⟩
+
+/-- M.CEX5e [model] (stage 109). Two join/leave steps with different joiners have the same
+succession relation: on two parties, "0 stays and 1 joins" and "0 stays, nobody joins" give one
+relation. -/
+theorem stay_movers_not_recoverable :
+    stay ({0} : Set (Fin 2)) univ = stay {0} {0} ∧
+      (univ \ ({0} : Set (Fin 2))) ≠ ({0} : Set (Fin 2)) \ {0} := by
+  refine ⟨by rw [stay_forgets_movers, stay_forgets_movers]; simp, fun h => ?_⟩
+  have : (1 : Fin 2) ∈ (univ \ ({0} : Set (Fin 2))) := by simp
+  rw [h] at this
+  simp at this
 
 /-- 81's re-identification as a succession relation. -/
 def permGraph (σ : Equiv.Perm ι) : ι → ι → Prop := fun i j => j = σ i
@@ -517,6 +544,52 @@ theorem covenant_step_permGraph (σ : Equiv.Perm ι) (L0 L1 : ι → Set X)
   rw [← jcon_univ_iff] at ha ⊢
   exact covenant_step_succ univ univ (permGraph σ) L0 L1 (fun _ _ _ => mem_univ _)
     (fun j _ => ⟨σ.symm j, by simp [permGraph], by simpa using hnn (σ.symm j)⟩) ha
+
+/-! ### Stage 109 (audit B5): carry or extinguish, once non-total rules are allowed -/
+
+/-- The extinction rule: no successor carries anything. -/
+def extinct : ι → ι → Prop := fun _ _ => False
+
+/-- M.THM6c [elementary] (stage 109). Among all heir rules (total or not), a choice exists iff the
+succession relation is nonempty: `R` itself ("carry") and extinction are both heir rules within
+`R`, and they differ as soon as `R` relates anything. Contrast `split_iff_rule_choice`: among
+total heir rules a choice exists iff there is a split. -/
+theorem heir_choice_iff_nonempty (R : ι → ι → Prop) :
+    (∃ H H', HeirRule R H ∧ HeirRule R H' ∧ H ≠ H') ↔ ∃ i j, R i j := by
+  constructor
+  · rintro ⟨H, H', hH, hH', hne⟩
+    by_contra h0
+    push Not at h0
+    apply hne
+    funext i j
+    exact propext ⟨fun h => (h0 i j (hH i j h)).elim, fun h => (h0 i j (hH' i j h)).elim⟩
+  · rintro ⟨i, j, hij⟩
+    refine ⟨R, extinct, fun _ _ h => h, fun _ _ h => h.elim, fun heq => ?_⟩
+    have : extinct i j := heq ▸ hij
+    exact this
+
+/-- Extinction is an heir rule within every `R`, and it is total only when `R` is empty. -/
+theorem extinct_total_iff (R : ι → ι → Prop) :
+    HeirRule R extinct ∧ (TotalHeir R extinct ↔ ∀ i j, ¬ R i j) :=
+  ⟨fun _ _ h => h.elim, ⟨fun ht i j h => (ht i j h).elim fun _ h => h,
+    fun h0 i j h => (h0 i j h).elim⟩⟩
+
+/-- M.CEX6b [model] (stage 109). A carry-or-extinguish choice without any split: on a permutation
+graph over a nonempty universe (81's bijective case) and on the merger `mergeR`, there is no split,
+yet carrying (`R` itself) and extinction are two different heir rules within `R`. -/
+theorem choice_without_split [Nonempty ι] (σ : Equiv.Perm ι) :
+    (¬ ∃ i, SplitsAt (permGraph σ) i) ∧ HeirRule (permGraph σ) (permGraph σ) ∧
+      HeirRule (permGraph σ) extinct ∧ permGraph σ ≠ extinct ∧
+    (¬ ∃ i, SplitsAt mergeR i) ∧ HeirRule mergeR extinct ∧ mergeR ≠ extinct := by
+  have hp := (pInj_iff (permGraph σ)).1 (permGraph_pInj σ).1
+  obtain ⟨i⟩ := ‹Nonempty ι›
+  refine ⟨fun ⟨k, hk⟩ => hp.1 k hk, fun _ _ h => h, fun _ _ h => h.elim, fun heq => ?_,
+    fun ⟨k, j, j', h1, h2, hne⟩ => hne (h1.2.trans h2.2.symm), fun _ _ h => h.elim,
+    fun heq => ?_⟩
+  · have : extinct i (σ i) := heq ▸ (rfl : permGraph σ i (σ i))
+    exact this
+  · have : extinct (0 : Fin 3) 2 := heq ▸ (⟨Or.inl rfl, rfl⟩ : mergeR 0 2)
+    exact this
 
 /-! ## 5. Collective identity without a fixed membership set -/
 

@@ -429,16 +429,19 @@ def setVd (w : World ι X) (t : ℕ) (f : Validity → Validity) : World ι X :=
 
 /-! ### 5a. Capacity -/
 
-/-- VC.THM5a (capacity as power is idle) [general]. Reading capacity at a promise as the
-promiser's holding of the self-binding power (`x ∈ E t`) changes no creation: the same acts
-create bonds as with capacity set to true. Capacity so read duplicates E exactly. -/
+/-- VC.THM5a (capacity as power is idle) [general; immediate]. Reading capacity at a promise as
+the promiser's holding of the self-binding power (`x ∈ E t`) changes no creation: the same acts
+create bonds as with capacity set to true. Capacity so read duplicates E exactly. Immediate:
+`Creates` already requires `x ∈ N.E t`, so the proof is case analysis and `simp`. -/
 theorem cap_power_idle (m : Mode) (N : AttitudeBond.Norm ι) (w : World ι X) (x y : ι) (φ : Set X) (t : ℕ) :
     Creates m N (setVd w t fun v => { v with cap := decide (x ∈ N.E t) }) x y φ t ↔
       Creates m N (setVd w t fun v => { v with cap := true }) x y φ t := by
   by_cases hx : x ∈ N.E t <;> simp [Creates, Undertakes, setVd, Validity.ok, Intends, hx]
 
 /-- What the promiser can bring about at the time of the act: available options, each with the
-outcomes it leaves open. -/
+outcomes it leaves open. Stage 109 (`Agree.ValidityAgency`) shows this is B's choice structure
+in another form: `canSee_abilityOf` builds it from a choice partition, and
+`ability_representable_iff` represents every `Ability` whose options all have some result. -/
 structure Ability (A X : Type*) where
   opts : Set A
   res : A → Set X
@@ -459,13 +462,18 @@ theorem canSee_no : ¬ CanSee abNo phi := by
 noncomputable def vAb {A : Type*} (ab : Ability A Bool) : Validity := ⟨decide (CanSee ab phi), true, true, true⟩
 
 /-- VC.THM5b (capacity as ability) [model; matching by construction]. With capacity read as
-ability, the bond follows ability exactly (so "bound implies able at the act"), the reading is
-non-trivial, and it differs from the power reading: the unable holder is bound on the power
-reading and not on the ability reading. -/
+ability, the bond follows ability exactly (so "bound implies able at the act"). The
+non-triviality of the reading and its difference from the power reading are in
+`cap_ability_reading` and `cap_power_vs_ability`. -/
 theorem cap_ability_bound {A : Type*} (m : Mode) (ab : Ability A Bool) :
     Bound m NP (wV (vAb ab) true) false true phi 1 ↔ CanSee ab phi := by
   rw [wV_bound]; simp [Validity.ok, vAb]
 
+/-- VC.THM5b, second part [model]. The ability reading is non-trivial (an able promiser is
+bound, an unable one is not), and a promiser holding the power is bound on the power reading.
+The third conjunct mentions no `Ability`: it shows only the power reading's verdict. The claimed
+difference between the two readings (one unable holder, bound on one reading and not on the
+other) is stated in full in `cap_power_vs_ability`. -/
 theorem cap_ability_reading (m : Mode) :
     Bound m NP (wV (vAb abYes) true) false true phi 1 ∧
     ¬ Bound m NP (wV (vAb abNo) true) false true phi 1 ∧
@@ -473,6 +481,15 @@ theorem cap_ability_reading (m : Mode) :
   refine ⟨(cap_ability_bound m abYes).2 canSee_yes,
     fun h => canSee_no ((cap_ability_bound m abNo).1 h), ?_⟩
   rw [wV_bound]; simp [Validity.ok, NP]
+
+/-- VC.THM5b, the distinction [model]. One promiser, a holder of the self-binding power and
+unable to see to the content (`abNo`): bound when capacity is read as power, not bound when
+capacity is read as ability. -/
+theorem cap_power_vs_ability (m : Mode) :
+    false ∈ NP.E 0 ∧ ¬ CanSee abNo phi ∧
+    Bound m NP (wV ⟨decide (false ∈ NP.E 0), true, true, true⟩ true) false true phi 1 ∧
+    ¬ Bound m NP (wV (vAb abNo) true) false true phi 1 :=
+  ⟨by simp [NP], canSee_no, (cap_ability_reading m).2.2, (cap_ability_reading m).2.1⟩
 
 /-! ### 5b. Freedom from coercion -/
 
@@ -501,10 +518,17 @@ theorem free_reading (m : Mode) (g : CoGround) :
     Bound m NP (wV (vFree g) true) false true phi 1 ↔ ¬ Coerced g := by
   rw [wV_bound]; simp [Validity.ok, vFree]
 
-/-- VC.THM5c (coercion is not fixed by the freedoms) [model, for every one-step freedom model].
-With 34's freedom data fixed, coercion varies, and so does the bond. No single further ground
-fixes it either: refusing being unacceptable (borrower, flood), another's intervention (idle
-threat), or the baseline (flood) alone do not decide. -/
+/-- VC.THM5c (coercion is not fixed by the freedoms) [model, for every one-step freedom model; by
+construction]. With 34's freedom data fixed, coercion varies, and so does the bond. This holds
+because `Coerced` never reads the freedom field `M`: relative to 34's data, coercion is a free
+field, so the non-derivability is definitional, not a separation result; that the gunman's
+victim really has every freedom is argued, not proved. `CoGround` adds three data (`refuseOk0`,
+`refuseOk1`, `byOther`). No single one of them fixes coercion (trivial for a conjunction of three
+Booleans): refusing being unacceptable (borrower, flood), another's intervention (idle threat),
+or the baseline (flood) alone do not decide. The needy borrower fails two conjuncts (`byOther`
+and `refuseOk0`). Stage 109 (`Agree.ValidityAgency`) derives `refuseOk1`, `refuseOk0` and
+`byOther` from B's choice partitions, an outcome map and the promiser's acceptable outcomes,
+given a designated baseline cell of the other agent. -/
 theorem coercion_not_from_freedoms (m : Mode) (M : Freedoms.OneStep) :
     Coerced (gunman M) ∧ ¬ Coerced (needLoan M) ∧ ¬ Coerced (hardship M) ∧
     ¬ Coerced (idleThreat M) ∧
@@ -520,8 +544,10 @@ theorem coercion_not_from_freedoms (m : Mode) (M : Freedoms.OneStep) :
   refine ⟨hg, hn, by simp [Coerced, hardship], by simp [Coerced, idleThreat], rfl, rfl, rfl,
     rfl, rfl, fun h => (free_reading m _).1 h hg, (free_reading m _).2 hn⟩
 
-/-- VC.CEX6 [model]. A coerced promise with all five freedoms of 34 present (the gunman's victim
-could refuse). -/
+/-- VC.CEX6 [model; by construction]. A coerced promise with all five freedoms of 34 present (the
+gunman's victim could refuse). By construction: `Coerced` does not read the freedom data, and
+`Freedoms.model true true true true true` is an arbitrary all-true model, not a model of the
+gunman case; the claim that the victim has every freedom is argued. -/
 theorem coerced_with_all_freedoms :
     Freedoms.FAct (Freedoms.model true true true true true) ∧
     Freedoms.FPref (Freedoms.model true true true true true) ∧
@@ -592,9 +618,10 @@ theorem undK_read (b r : Bool) : UndK readX cur (b, r) ↔ r = true := by
     cases r' <;> simp [readX] at h
     subst h; rfl
 
-/-- VC.THM5e (understanding derived from knowledge) [model; matching by construction]. The
-derived understanding sits in the `und` field, is non-trivial, and the bond follows it in every
-mode. -/
+/-- VC.THM5e (understanding read as knowledge) [model; by construction]. `Wund` sets the `und`
+field to `decide (UndK readX cur ω)`, and this theorem reads it back: the reading is definable,
+non-trivial, and the bond follows it in every mode. It does not show that understanding must be
+knowledge of content; adopting this (subjective) reading is an unresolved choice (106.OPEN1). -/
 theorem und_derived (m : Mode) (b r : Bool) :
     (((Wund (b, r)).vd 0).und = true ↔ r = true) ∧
     (Bound m NP (Wund (b, r)) false true (cur (b, r)) 1 ↔ r = true) := by
@@ -602,7 +629,7 @@ theorem und_derived (m : Mode) (b r : Bool) :
     rw [Wund, wG_bound]; simp [Validity.ok, undK_read]
   exact ⟨by simp [Wund, wG, undK_read], hb⟩
 
-/-- VC.THM5f (derived understanding is private to the promisee) [model]. Two states the promisee
+/-- VC.THM5f (understanding read as knowledge is private to the promiser) [model]. Two states the promisee
 cannot tell apart, with the same act, the same intention (indeed every attitude) and the same
 outcomes, differ in bond under `ext`: the promisee has no warranted reliance even when bound,
 while the promiser knows whether it understood. If understanding is read as knowledge, `ext`

@@ -1,6 +1,6 @@
 # Dependency map
 
-*Maintained alongside the stages. Last updated: stage 107 (2026-12-12; bounded investigations 104–107 after the user's decisions on release 0.1.0); earlier: stage 102, after the adversarial audit (consolidation/audit-102.md); open questions classified in 79, 93, reopened in 94. This map records the current
+*Maintained alongside the stages. Last updated: stage 109 (2026-12-12; audit of 108 and repairs; earlier stage 107, bounded investigations 104–107 after the user's decisions on release 0.1.0); earlier: stage 102, after the adversarial audit (consolidation/audit-102.md); open questions classified in 79, 93, reopened in 94. This map records the current
 state. It does not declare a stable core.*
 
 This map shows what the investigation assumes, what it defines, what it has proved, what it imports from
@@ -30,9 +30,9 @@ sets (25.THM3). They are distinguished by their **roles**: the laws each obeys.
 | Frame (100) | **outcome frame** (X, grain q, reading mode), with admissible readings for comparability | every agreement verdict (`grain_matters`, `push_reflects_iff_injective`) | **explicit parameter** (100.DEF1; added at 102). Evidence definitional: the verdict depends on the grain; no result shows the grain undefinable from other data. "Given, not agreed" only on well-founded time (A14 below). Reading mode a fork (100.Q1 open) |
 | Validity (101) | **validity record** of acts (capacity, uncoerced, understood, genuine) | which acts bind in `AttitudeBond` (`defect_blocks`); sinc as ext with sincerity as validity (`sinc_eq_ext_fold`) | **new free data** in component C (101.DEF1; added at 102). Evidence: a reduction (`sinc_eq_ext_fold`) and a definitional pair (`defect_vs_insincerity`); no genuine separation. 101.Q4 asks whether it derives from freedom and knowledge |
 | Levels (96) | **power levels** (level 0 imposes duties; level n+1 confers level-n powers) | delegation (`dts_grounded`, `delegation_witness`) | **parameter** (96.DEF1; added at 102). No separation evidence: `natural_delegation_ungrounded` shows that groundedness depends on R₀, not that levels are independent |
-| Presence (107) | **presence record** Pres : ℕ → Set ι over a fixed universe of possible parties | joining, leaving, absence (`join_ends_leave_creates`, `covenant_endures_pop`) | **datum** of the same kind as the wills, not new structure (107.DEF1); agreement over it is the root on a subtype. Whether it is derivable: 107.OPEN6 |
-| Succ (107) | **succession relation** between holders at t and t+1, with an **heir rule** at splits | splitting and merging; breach after a split (`breach_needs_rule`, `split_iff_rule_choice`) | **independent extension** (107.DEF3–4); a bijection recovers 81 (`breachH_recovers_81`); join/leave is the partial-injection case inside the identity (`sub_id_eq_stay`) |
-| Ability, CoGround (106) | **ability** to see to the content; **coercion ground** (baseline + attribution to another agent) | reading `cap` as ability (`cap_ability_bound`); coercion (`coerced_with_all_freedoms`) | **independent extensions**, not adopted as primitives (106.THM5b–c); `und` derives from knowledge (106.THM5d–e); `gen` stays free data (106.THM5g) |
+| Presence (107) | **presence record** Pres : ℕ → Set ι over a fixed universe of possible parties | joining, leaving, absence (`join_ends_leave_creates`, `covenant_endures_pop`) | **new conditional datum** (107.DEF1), added to CORE's primitive list by a minimal necessary foundational correction (109.REV1); agreement over it is the root on a subtype. Whether it is derivable: 107.OPEN6 |
+| Succ (107) | **succession relation** between holders at t and t+1, with an **heir rule** at splits | splitting and merging; breach after a split (`breach_needs_rule`, `split_iff_rule_choice`) | **independent extension** (107.DEF3–4); a bijection recovers 81 (`breachH_recovers_81`); join/leave is the partial-injection case inside the identity (`sub_id_eq_stay`; the relation records only stayers, 109.REV13); among total heir rules a choice arises exactly at splits, with extinction at every succession (109.REV5) |
+| Ability, CoGround (106) | **ability** to see to the content; **coercion ground** (baseline + attribution to another agent) | reading `cap` as ability (`cap_ability_bound`); coercion (`coerced_with_all_freedoms`) | **independent extensions**, not adopted as primitives (106.THM5b–c); `und` can be read as knowledge, set by construction (106.THM5d–e; 109.REV2); `gen` stays free data (106.THM5g); ability and coercion re-examined against B in 109 (109.REV4) |
 
 ## 2. Primitive assumptions and standing conditions
 
@@ -91,6 +91,11 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | 41.THM0 (⇒) ✓L modulo BFMY (61) | LK ⇒ joint outcome for every family ⇔ acyclic; (⇐) is 28.COR1, a paper sketch; yes/no suffices | P4ˢ; BFMY (a)⇔(b) imported (finite hypergraphs) |
 | 101.THM1–7 ✓L | six commitment notions independent but for genuine dependencies; ext/sinc/cont models of binding; sinc = ext with sincerity as a validity condition; under sinc private disposition can prevent but not extinguish a claim (cont can); attitude and bond independent over time under ext; no commitment primitive under ext and sinc (attitude from 95, bond from 97; `bridge_ext`, `bridge_sinc` from a clean start without extinguishing events). cont has no bridge, and `six_realise` excludes it: for cont this is argued (audit-102 A2) | 13, 60, 95, 97 |
 | 100.THM0–19, CEX4–7 ✓L | frame (X, grain, reading mode) explicit; outer coarsening preserves and can create agreement, inner can destroy it; disagreement survives coarsening iff nothing merged; about vs within independent; no circularity on well-founded time (frame given, not agreed; on ℤ-time an agreed tower is consistent, 100 [REV 102]); incomparability vs ignorance; origin idle for verdict | 00, 94, 98 |
+| 104.THM1–9, CEX1–4 ✓L | strong agreement as three properties: S1 (own reference; no comparison; ordinal with anchors), S2 (minimum on a common scale; common levels), S3 (aggregate; common unit); S3 ⇏ S2; S2 ⇒ S3 at c guaranteed for c ≥ 0 and failing for every c < 0 with ≥ 2 parties (109.REV11); alignment supplied, established or agreed | 95, 99 |
+| 105.THM0–3, THM5–11, CEX1–6 ✓L | lenient, strict, grain-respecting readings; respecting defined iff strict = lenient, all coincide iff wills respect the grain (surjective grain, ≥ 1 party); claims name the frame; three notions of incomparability; adequacy to a stated purpose (preservation: surjective grain, ≥ 1 party) | 100 |
+| 106.THM1–5, CEX1–6 ✓L | core laws (`CoreLaws`) hold in every mode; understanding, genuineness, sincerity independent (by construction); fact vs assessment; intention vs resolve; capacity as power redundant with E; understanding a reading set by construction; coercion free relative to 34's data by construction (109.REV2–3) | 101, 27, 34 |
+| 107.THM1–10, CEX1–9 ✓L | presence record (new datum); join/leave over it; no inheritance without an act; departure keeps personal bonds; succession relation and heir rules (choice at splits among total rules); merger conflict; collective continuity non-unique; roles | 58, 81, 101 |
+| 109.THM1–14, CEX1–10 ✓L | capacity as ability from B; coercion from B and W but for a free baseline; heir-rule choice at every non-empty succession once extinction is admitted; `stay` records only stayers; the changing-parties matrix (death, authority, knowledge, entitlement, merger) | 14, 27, 101, 106, 107 |
 | 99.THM1–6 ✓L | a common scale only for interpersonal comparison (levels: degree, maximin; unit: sum, intensity); act law sees only the order; will vs evaluation derivable from the act law on divergence; binary = two-level case; ordinal graded = re-representation; graded + common scale = extension by one datum | 25, 82, 95 |
 | 98.THM0–6 ✓L | root renamed joint consistency (not strengthened); richer agreement = conjunctions of independent components; JC necessary exactly for factive forms; absence of opposition is not agreement; non-coincidence from existing difference-making; no theorem false, terminology corrected | 00, 09, 12, 15, 23, 33, 58, 84, 93 |
 | 97.THM0–9, CEX1–10 ✓L | power, exercise, obligation and source kept apart; binding power not derivable from acts and attitudes; T_S excludes uncreated obligations and uncreated powers (self-procedure powers included, since `pow` contains self-pairs), not a self-binding rule; the rule is needed for obligations arising from acts, not for T_N's uncreated ones (`indep_persists_anyRule`); T_S without first moment = well-foundedness per obligation; within models where every normative change exercises a held power (97.PHIL2), and for the routes modelled, every grounding ends in one unconferred element (`g_inert` for one grounding model; `no_bootstrap` immediate) | 67, 69, 92, 94 |
@@ -185,7 +190,7 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | Groenendijk & Stokhof: questions as partitions | original read | 27.PHIL1 |
 | Broersen, Herzig & Troquard: ATL into stit | original read; one-way (28.REV3) | 25.THM4 |
 
-## 6. Machine-checked results (lean/, 1379 theorems; no unfinished proofs; standard axioms only)
+## 6. Machine-checked results (lean/, 1423 theorems; no unfinished proofs; standard axioms only)
 
 | File | Informal results |
 |---|---|
@@ -239,9 +244,11 @@ These are the main results, with the foundations they rest on. "✓L" means mach
 | OutcomeSpace | 100.THM0–19, 100.CEX4–7; after the 102 audit: `jc_pull_preserves_iff_surjective` (A7), `saturated_needs_surjective` (A8) |
 | AttitudeBond | 101.THM1–7 |
 | StrongAgreement | 104.THM1–9, 104.CEX1–4 (three strong agreements S1–S3; ordinal vs cardinal; alignment as data) |
-| Readings | 105.THM0–11, 105.CEX1–6 (lenient, strict, grain-respecting readings; claims name the frame; relative incomparability; adequacy to purpose) |
+| Readings | 105.THM0–3, THM5–11, 105.CEX1–6 (lenient, strict, grain-respecting readings; claims name the frame; relative incomparability; adequacy to purpose) |
 | ValidityConditions | 106.THM1–5, 106.CEX1–6 (core neutral among modes; understanding, genuineness, sincerity; fact vs assessment; intention vs resolve; derivation of validity conditions) |
 | Membership | 107.THM1–10, 107.CEX1–9 (presence record; join/leave derived; succession and heir rules; collective continuity; roles) |
+| ValidityAgency | 109 §A: capacity as ability derived from B (`canSee_abilityOf`, `ability_representable_iff`, `bound_iff_ableB`); coercion derived from B and W given a baseline (`coerced_toCoGround`, `coercedB_iff`); the baseline free (`baseline_free`) |
+| MembershipMatrix | 109 §B: the 7 × 7 matrix of changing parties (death, authority, knowledge, entitlement, merger, split attitudes) |
 | Trust | 63.THM1–3, 63.COR1, 63.CEX1 |
 | Embedding | 41 §3, 47.THM3, 61.THM1 |
 | Limits | 62.THM1, 62.THM2(a), 62.CEX2 (core) |

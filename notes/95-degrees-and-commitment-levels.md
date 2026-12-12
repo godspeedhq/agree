@@ -127,10 +127,10 @@ immediate].** ✓L
 **Questions for the user (recorded; both readings kept meanwhile):**
 - **95.Q1.** Is accepting an outcome binary by nature, or can one will something to a degree? If
   degrees are allowed, are they comparable across parties (a new primitive)?
-  *[REV 104.REV1: decided by the user after 103: binary and graded wills are both kept, neither as the nature of will. "Strong" agreement is split into three named properties S1–S3 in 104.]*
+  *[REV at 104 (label corrected by 109.REV10): decided by the user after 103: binary and graded wills are both kept, neither as the nature of will. "Strong" agreement is split into three named properties S1–S3 in 104.]*
 - **95.Q2.** Does a promise bind without the inner commitment (an insincere promise)? This decides
   whether commitment is the attitude, the bond, or both.
-  *[REV 106.REV1: decided: ext (an otherwise valid promise binds without sincere intent) is the preferred normative model; sinc and cont stay as named alternatives (106.THM1).]*
+  *[REV at 106 (label corrected by 109.REV10): decided: ext (an otherwise valid promise binds without sincere intent) is the preferred normative model; sinc and cont stay as named alternatives (106.THM1).]*
 
 *Standing check.*
 - **Immediate:** `committed_iff`, `nonNarrowing_iff_second`, `agreeDeg_iff_overlap`,

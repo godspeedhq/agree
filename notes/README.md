@@ -157,6 +157,7 @@ the adversarial audit ([consolidation/audit-102.md](consolidation/audit-102.md))
 - [106 — Validity, sincerity and the preferred model of promising](106-validity-and-sincerity.md)
 - [107 — Changing parties: joining, leaving, absence, ending, splitting, merging, role change](107-changing-parties.md)
 - [108 — Classification of every remaining question; re-synthesis after 104–107](108-classification-and-resynthesis.md): [SYNTHESIS.md](SYNTHESIS.md) §11, [CORE.md](CORE.md) (changes marked [108])
+- [109 — Audit of 108; repairs; ability and coercion from agency; the changing-parties matrix](109-audit-repairs-agency-matrix.md) (audit in [consolidation/audit-108.md](consolidation/audit-108.md); [consolidation/open-classification.md](consolidation/open-classification.md))
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following

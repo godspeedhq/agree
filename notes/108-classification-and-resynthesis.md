@@ -12,6 +12,7 @@ change marked [108]. The audit of this stage is recorded in 109.*
 After the first release, the user decided four groups of questions: degrees of will, the outcome
 space, commitment, and changing parties. Stages 104–107 worked each out. This stage asks one thing of
 every question still recorded anywhere in the log: **what kind of answer did it get?**
+*[REV 109.REV7: overstated. 108.THM1–2 classify the questions decided after 103 and the items of SYNTHESIS §8, not every OPEN label in the log (213 distinct labels). The full table is notes/consolidation/open-classification.md (109).]*
 
 There are five kinds.
 1. **A necessary foundational correction**: something in the foundation was wrong or missing, and had
@@ -29,6 +30,12 @@ joining and leaving" as something the theory cannot describe. Stage 107 showed t
 record of who is present at each time and the existing root applied to the present parties. That
 corrects the stated **scope**, not the foundation. Splitting and merging do need new structure (a
 rule of succession), and enter as an extension.
+
+*[REV 109.REV1: the headline is withdrawn in part. The presence record is a new datum added to
+CORE's primitive list (row 19), and changing parties is now a target, so by 108.DEF1's own test this
+is a **minimal necessary foundational correction**: one conditional datum, no new law, and nothing
+proved before becomes false (the fixed population is `Pres t = univ`). The rest of 104–107 needs no
+foundational correction. See 109.]*
 
 **Examples of each kind from these stages.**
 - *Derived:* "a high total does not mean everyone is keen" (104); "the grain-respecting reading never
@@ -63,7 +70,7 @@ among its branches are DP. Each row below gives every class that applies, with t
 | 99.Q1 meaning of "strong agreement" | three named properties S1, S2, S3 | SV | 104.DEF1 |
 | — relations among S1–S3 | S1 ⇔ S2 under calibration; S2 ⇒ S3 only for c ≥ 0; S3 ⇏ S2 | DP | 104.THM4, THM8, CEX1–2 |
 | — which "strong" a given use means | not decided by mathematics | UPC | 104 classification |
-| 99.Q2 degrees beyond ranking | optional cardinal structure; S1 with anchors is ordinal; S2, S3 are not | SV + DP | 104.THM2, CEX3; 99.THM5 (act law sees only the ordering) |
+| 99.Q2 degrees beyond ranking | optional cardinal structure; S1 with anchors is ordinal; S2, S3 are not | SV + DP | 104.THM2, CEX3; 99.THM5 (act law sees only the ordering) *[REV 109.REV10: read 99.THM4, `guidesG_rescale`]* |
 | 99.Q3 where a common scale comes from | supplied, established, or agreed; no universal prior agreement | SV + DP | 104.THM5, THM9, `external_without_agreement` |
 | — agreement about alignments | a second agreement over a second outcome space | IE | `agreedMin_iff_jc` [immediate] |
 | — agreed (∃) vs robust (∀) alignment | kept apart | SV | `agreed_not_robust` |
@@ -81,19 +88,19 @@ among its branches are DP. Each row below gives every class that applies, with t
 | — a bond that tracks assessment | named, not adopted | SV | `BoundAssess`, 106.THM3e, CEX2 |
 | — objective vs subjective understanding | if understanding is the promiser's knowledge, ext's bond is not fully public | UPC | 106.THM5f `und_private` |
 | 101.Q3 present intention vs resolve | two sincerity variants, independent both ways; two lapse rules | SV + DP | 106.THM4, CEX3–5 |
-| 101.Q4 capacity | as power: redundant with E; as ability: a real condition | DP (power) + IE (ability) | 106.THM5a–b |
-| — freedom from coercion | not derivable from 34's freedoms; needs baseline and attribution | DP (non-derivability) + IE (`CoGround`) | 106.THM5c, CEX6 |
-| — understanding | derived from knowledge | DP | 106.THM5d–e |
+| 101.Q4 capacity | as power: redundant with E; as ability: a real condition | DP (power) + IE (ability) | 106.THM5a–b *[REV 109.REV4: see 109; ability is re-examined against B's `Guarantees`]* |
+| — freedom from coercion | not derivable from 34's freedoms; needs baseline and attribution | DP (non-derivability) + IE (`CoGround`) | 106.THM5c, CEX6 *[REV 109.REV3: the non-derivability holds by construction (`Coerced` does not read 34's data); REV 109.REV4: re-examined against B in 109]* |
+| — understanding | derived from knowledge | DP | 106.THM5d–e *[REV 109.REV2: not derived. It **can be read** as the promiser's knowledge of the content, a definable reading set by construction (`und_derived`); its consequences (`undK_cell`, `und_private`) are DP over that reading; adopting it is UPC (106.OPEN1).]* |
 | — genuineness | not derived; free data | UPC | 106.THM5g–h, ARG1 |
-| 81.OPEN1 joining, leaving | a presence record and the root on the present parties | DP; corrects CORE's **scope text** | 107.THM1–2, CEX1 |
-| — inheritance on joining | none without an act; membership duties pass | DP | 107.THM4, CEX4 |
+| 81.OPEN1 joining, leaving | a presence record and the root on the present parties | DP; corrects CORE's **scope text** | 107.THM1–2, CEX1 *[REV 109.REV1: NFC (minimal: the presence record, a conditional datum, added to CORE's list) + DP over it]* |
+| — inheritance on joining | none without an act; membership duties pass | DP | 107.THM4, CEX4 *[REV 109.REV1: DP given the presence record; the membership-duty half is by construction (`MemberDuty` is presence)]* |
 | — departure | ends membership duties; personal bonds persist | DP | 107.CEX3 |
-| — absence vs leaving | not fixed by the record so far | UPC (needs an act or a status datum; IE if added) | 107.CEX2 |
+| — absence vs leaving | not fixed by the record so far | UPC (needs an act or a status datum; IE if added) | 107.CEX2 *[REV 109.REV13: IE: it is missing data, not a philosophical choice]* |
 | — ceasing to exist | bonds orphaned without a succession rule | DP | 107.THM3 |
 | — splitting | succession relation plus heir rule (duplicate, designate, extinguish) | IE + SV | 107.THM5–6, CEX5 |
 | — merging | succession, no rule choice; conflicts become incoherence | IE + DP | 107.THM6a, CEX6 |
 | — collective identity | continuity criteria non-unique | UPC | 107.THM9, CEX7–8 |
-| — role change | bonds follow the person, role authority the role | DP [by construction] | 107.THM10, CEX9 |
+| — role change | bonds follow the person, role authority the role | DP [by construction] | 107.THM10, CEX9 *[REV 109.REV1: role assignment is a datum: IE, with the results DP by construction over it]* |
 
 **108.THM1 is a classification, not a theorem in the mathematical sense.** Each entry rests on the cited
 result. Where that result is [immediate] or [by construction], the class says so.
@@ -107,7 +114,7 @@ answer is available, not that one has been given.
 |---|---|---|
 | 84.OPEN1 honesty criterion stronger than uniformity | UPC (open) | the root's status as root of the thin senses stays conditional on it |
 | J3′ rests on the act law L1 | UPC | L1 is stipulated (CORE §4.2) |
-| cont has no bridge to 97's run | DP (argued, not proved) | "no commitment primitive" stays proved for ext and sinc only |
+| cont has no bridge to 97's run | DP (argued, not proved) *[REV 109.REV13: DP requires proof; read OPEN-M (expected DP)]* | "no commitment primitive" stays proved for ext and sinc only |
 | L4 (power-exercise law) vs intrinsic binding | UPC | the rival branch is unmodelled |
 | frame given (ℕ-time) vs agreed all the way down (ℤ-time) | SV | 100.THM14–16 |
 | 24.OPEN1 agreement for infinitely many parties | UPC | full intersection used, not chosen |
@@ -135,6 +142,8 @@ demonstrated. Stages 104–107 demonstrated none:
   (`jcon_univ_iff`). Splitting and merging enter by an extension of which 81's bijections are the
   special case (`breachH_recovers_81`).
 
+*[REV 109.REV1: this argument does not establish "no necessary foundational correction": the added datum meets 108.DEF1's NFC test. Read: no law and no component changes; one minimal NFC to the primitive list.]*
+
 So the core's components and laws are unchanged. Its primitive list gains one conditional datum (the
 presence record, for variable-population targets only), and its scope statement is corrected.
 
@@ -159,7 +168,7 @@ presence record, for variable-population targets only), and its scope statement 
 - (a) Free vs derived: the presence record is free data (107.OPEN6 asks whether it can be derived).
   The heir rule and the purpose are free data. Understanding is derived; genuineness is free.
 - (b) Hypotheses: surjectivity of the grain (105.THM1–3), c ≥ 0 (104.THM8), clean start (107.THM4),
-  `m ≠ .cont` where 101's results are reused (106.THM1, 107.THM3).
+  `m ≠ .cont` where 101's results are reused (106.THM1, 107.THM3). *[REV 109.REV13: 106.THM1 (`coreLaws_hold`) holds for every mode, with no such hypothesis.]*
 - (c) No Greek or Hebrew is used.
 - (d) Immediate or by construction: `core_selects_no_mode`, `agreedMin_iff_jc`, 106.THM2, 107.THM10,
   `jcon_iff_fill`, 105.THM6.
@@ -175,7 +184,7 @@ presence record, for variable-population targets only), and its scope statement 
   core, not part of it. A stricter reader might call it a foundational correction, because the
   release named it as a limit. Either way, nothing proved before is false.
 - The presence record is counted as a primitive datum, though it generalises an assumption (fixed ι)
-  that was never counted. The count therefore rises by one, while the theory's assumptions do not grow.
+  that was never counted. The count therefore rises by one, while the theory's assumptions do not grow. *[REV 109.REV1: withdrawn: the presence record is a new assumption for variable-population targets.]*
 
 ## OPEN
 

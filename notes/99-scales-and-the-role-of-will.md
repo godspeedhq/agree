@@ -133,7 +133,7 @@ laws).
   evaluative content attached to it?
 - **99.Q3.** Is a calibration between scales itself an agreement the framework should treat, or a
   precondition outside it?
-*[REV 104.REV1: Q1–Q3 decided after 103. Q1: the three readings are kept as separate properties S1 (reference point), S2 (minimum on a common scale), S3 (aggregate), never interchangeable (104). Q2: cardinal degree beyond the ordering is optional structure; S1 with anchors is ordinal (104.THM2). Q3: alignment may be supplied, established or agreed; no prior agreement is required universally (104.THM9, ARG1).]*
+*[REV at 104 (label corrected by 109.REV10): Q1–Q3 decided after 103. Q1: the three readings are kept as separate properties S1 (reference point), S2 (minimum on a common scale), S3 (aggregate), never interchangeable (104). Q2: cardinal degree beyond the ordering is optional structure; S1 with anchors is ordinal (104.THM2). Q3: alignment may be supplied, established or agreed; no prior agreement is required universally (104.THM9, ARG1).]*
 
 *Standing check.*
 - **Immediate:** `thrAgree_const`, `commonTop_iff_jc`, `anchorAgree_const_trivial`,

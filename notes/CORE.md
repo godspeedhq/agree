@@ -14,8 +14,11 @@ the core.*
 
 *Update at stage 108: the results of the bounded investigations 104–107 (user decisions after
 release 0.1.0) are entered here; every change is marked [108]. 108 classifies every remaining
-question. No necessary foundational correction was found; the scope statement for fixed populations
-is corrected (§6).*
+question. ~~No necessary foundational correction was found; the scope statement for fixed populations
+is corrected (§6).~~ [109] The stage-108 audit (109) found that the presence record is a new datum
+added to the primitive list, so changing parties required one **minimal necessary foundational
+correction** (a conditional datum; no law changed; nothing proved before is false). Passages
+corrected by 109 are marked [109].*
 
 **The aim** is irreducible complexity, not artificial simplicity. A component is kept separate when
 a machine-checked pair (or a stated law) separates it from the others. It is merged only when a
@@ -92,7 +95,7 @@ A component can be U in its primitive and D in most of its theorems.
     reading, `inner`) and *grain-respecting* (defined only when every will is saturated for q).
     With a surjective grain the grain-respecting reading is defined exactly when strict equals
     lenient (`respects_iff_inner_eq_push`). Where defined it returns the fine verdict, and otherwise
-    "incomparable" (`respecting_fine_or_incomparable`), so it can never manufacture agreement or
+    "incomparable" (`respecting_fine_or_incomparable`; [109] with at least one party), so it can never manufacture agreement or
     disagreement. With a surjective grain and at least one party, all three coincide iff the wills
     respect the grain (`readings_coincide_iff`). On one frame they can give three different verdicts
     (`three_readings_diverge`).
@@ -105,7 +108,8 @@ A component can be U in its primitive and D in most of its theorems.
   - **[108] Grain relative to purpose (an extension).** A purpose is stated data: the distinctions it
     requires, given as a map p. A grain is *adequate* if it merges none of them (`Adequate`). An
     adequate grain preserves every verdict for wills that draw only purpose-required distinctions
-    (`adequate_preserves_verdict`). Manufactured concord then always merges a purpose-required
+    (`adequate_preserves_verdict`; [109] for a surjective grain and at least one party; without
+    surjectivity it fails). Manufactured concord then always merges a purpose-required
     distinction (`manufacture_merges_required`). Inadequacy and change of verdict come apart both
     ways (105.CEX5–6), so coarsening is not illegitimate as such.
 - **Dependencies.** None on other components. W's profiles are typed over X; I enters only for
@@ -175,8 +179,9 @@ A component can be U in its primitive and D in most of its theorems.
   a function of the orderings alone (`anchorStrong_ordinal`). S2 needs common levels
   (`minStrong_common_rescale`; not `minStrong_not_perParty_translation`). S3 needs a common unit
   (`sumStrong_translation`; not `sumStrong_not_common_monotone`). A high aggregate does not give S2
-  or S1 (`sumStrong_not_minStrong`). S2 gives S3 at the same threshold only for c ≥ 0
-  (`sumStrong_of_minStrong_nonneg`, `minStrong_not_sumStrong_neg`). S2 and S3 verdicts depend on
+  or S1 (`sumStrong_not_minStrong`). S2 gives S3 at the same threshold when c ≥ 0
+  (`sumStrong_of_minStrong_nonneg`), and [109] fails for every c < 0 when there are at least two
+  parties (`minStrong_not_sumStrong_neg`); with one party S2 and S3 coincide. S2 and S3 verdicts depend on
   the alignment with the orderings fixed (`alignment_matters`).
 - **Independence.** `will_not_from_evaluation`, `evaluation_not_from_will`,
   `graded_will_not_from_evaluation` [all by construction]; `common_graded_not_ordinal` [genuine,
@@ -261,7 +266,7 @@ A component can be U in its primitive and D in most of its theorems.
   whose claim.
 - **Assumptions.** A1; identification as a permutation per time (constant population); T.
   [108] For a variable population: a **presence record** Pres : ℕ → Set ι over a fixed universe of
-  possible parties (107.DEF1); the fixed population is `Pres t = univ` (`jcon_univ_iff`). For
+  possible parties (107.DEF1) — [109] a **new datum** (§4.1 row 19), not derived; the fixed population is `Pres t = univ` (`jcon_univ_iff`). For
   splitting and merging: a **succession relation** and, at splits only, an **heir rule** (107.DEF3–4),
   an extension (component E).
 - **Guarantees.** 81.THM1 (whole group, fixed population: `agr_relabel`), 81.THM2, 83.REV1, 88.THM7,
@@ -271,8 +276,9 @@ A component can be U in its primitive and D in most of its theorems.
   (`join_ends_leave_creates`); covenant endures under replacement if each joiner accepts on arrival
   (`covenant_endures_pop`). No bond is inherited without the newcomer's act
   (`no_inheritance_without_act`, `inheritance_needs_assumption`). Departure ends membership duties
-  and leaves personal bonds (`departure_two_ways`). A split is exactly where an heir rule must be
-  chosen (`split_iff_rule_choice`), and breach after it is relative to that rule
+  and leaves personal bonds (`departure_two_ways`). [109] Among **total** heir rules, a split is exactly
+  where a rule must be chosen (`split_iff_rule_choice`); once extinction (a non-total rule) is
+  admitted, carry vs extinguish is a choice at every non-empty succession, merges included (109); and breach after it is relative to that rule
   (`breach_needs_rule`); the bijective case recovers 81 (`breachH_recovers_81`). A merger needs no
   rule but can make one holder's duties jointly impossible (`merge_conflict`). Collective continuity
   criteria are non-unique (`ship_identity`, `continuity_criteria_differ`). Bonds follow the person
@@ -342,14 +348,21 @@ A component can be U in its primitive and D in most of its theorems.
 - **Independence.** `famK_not_principal`; `sinc_private_padoa`; `defect_vs_insincerity`
   (definitional); `Restraint.commitment_not_definable` (from first-order wills).
 - **Dependencies.** W (attitude), N (bond), T (trajectories), I ([108] understanding read as the
-  promiser's knowledge of the content, `und_derived`; then the ext bond is not fully public,
-  `und_private`).
+  promiser's knowledge of the content, `und_derived` — [109] a reading set by construction, whose
+  adoption is unresolved, 106.OPEN1; under it the ext bond is not fully public, `und_private`).
 - **[108] The validity fields, one by one** (106.THM5). They are not forced into one structure.
-  *Understanding* derives from I: the promiser knows which content the act commits it to
-  (`und_derived`). *Capacity* read as a power is redundant with E (`cap_power_idle`); read as ability
-  it is a real condition needing a minimal extension (`cap_ability_bound`). *Freedom from coercion*
-  is not derivable from 34's freedoms (`coerced_with_all_freedoms`); it needs a baseline and an
-  attribution to another agent (`CoGround`, an extension). *Genuineness* stays free data
+  *Understanding* ~~derives from I~~ [109] **can be read** in I: the promiser knows which content the
+  act commits it to (`und_derived`, a definable reading set by construction; adopting it is UPC,
+  106.OPEN1). *Capacity* read as a power is redundant with E (`cap_power_idle`); read as ability
+  it is a real condition ~~needing a minimal extension~~ (`cap_ability_bound`) [109] **derived from
+  B**: a real cell of the promiser's choice partition guaranteeing the content, given the map from
+  histories to outcomes (`canSee_abilityOf`, `ability_representable_iff`, `bound_iff_ableB`). *Freedom from coercion*
+  is not derivable from 34's freedoms (`coerced_with_all_freedoms`; [109] by construction, since
+  `Coerced` does not read 34's data). [109] Against B and W it **derives given a baseline**: "refusing
+  is unacceptable" from B, the outcome map and the will's acceptable set; attribution from the other
+  agent's cells, and redundant given the baseline (`coerced_toCoGround`, `coercedB_iff`,
+  `not_coercedB_of_no_dm`). Which of the other's alternatives is the baseline is **free**
+  (`baseline_free`); adding it is an extension, choosing it an unresolved (normative) choice. *Genuineness* stays free data
   (`gen_free`). Actual validity is fact, not anyone's assessment: the promisee can be wrong about it
   and it can be unobservable to everyone while the bond is fixed (`fact_vs_knowledge`,
   `validity_unobservable`). A bond that tracks the promisee's assessment is a named variant, not
@@ -514,16 +527,17 @@ the cited result actually shows (stage-102 audit, A4):
 | 12 | P4ˢ joint will (F-S only) | J | `shared_padoa` (by construction), `hysteresis_padoa`, `wsel_irreducible` (near by construction) | **partly genuine**: `hysteresis_padoa` shows history-dependence; the rest definitional | free under F-S; absent under F-I |
 | 13 | initial normative state R₀ (incl. P7) | N | `tn_padoa`, `indep_not_determined`; `natural_power_any_rule` | definitional (by construction: `eff` never produces `.indep`, so unreachability of an `indep` bond is a tag, `reachability_is_tag`). `natural_power_any_rule` is not a separation pair | free; fixes T_S vs T_N |
 | 14 | direction datum (T_N) | N | `tn_direction_padoa` | definitional | free under T_N; under T_S the addressee |
-| 15 | validity record | C | `defect_vs_insincerity`; `sinc_eq_ext_fold`; [108] `und_derived`, `cap_power_idle`, `coerced_with_all_freedoms`, `gen_free` | **mixed** [108]: understanding **reduces** to I; capacity-as-power reduces to E; coercion is **separated** from 34's freedoms (in a minimal model); genuineness is definitional | free data (101) for coercion and genuineness; understanding derived; capacity derived as power, an extension as ability (106.THM5) |
+| 15 | validity record | C | `defect_vs_insincerity`; `sinc_eq_ext_fold`; [108] `und_derived`, `cap_power_idle`, `coerced_with_all_freedoms`, `gen_free` | **mixed** [108, corrected 109]: understanding **admits a reading** in I (by construction); capacity-as-power reduces to E; coercion and genuineness are definitional (`coerced_with_all_freedoms` holds by construction) | free data (101) for genuineness; coercion derived from B and W except a free **baseline** (`baseline_free`); understanding a reading whose adoption is UPC; capacity redundant as power and derived from B as ability (109) |
 | 16 | acceptance flags `ac`, `accP` | N, J | `acceptance_padoa`, `procedure_padoa`, `forks_distinct` | definitional (the flags are parameters of `eff`) | fork parameters |
 | 17 | power levels | N | `natural_delegation_ungrounded` | none (not a separation pair: it shows that groundedness depends on R₀) | parameter (96) |
 | 18 | common scale | W | `common_graded_not_ordinal`, `degree_needs_common_scale`; [108] `minStrong_not_ordinal`, `sumStrong_not_ordinal` | **genuine separation**, elementary: orderings do not fix the common graded set | **hypothesis**, interpersonal comparison only (99); [108] an alignment that may be supplied, established or agreed (104) |
-| 19 | [108] presence record Pres | P | `join_ends_leave_creates` (verdict depends on presence with wills fixed) | definitional | free; **conditional**: variable-population targets only; the fixed population is `Pres t = univ` (107; 107.OPEN6 asks whether it derives from B) |
+| 19 | [108] presence record Pres | P | `join_ends_leave_creates` (verdict depends on presence with wills fixed) | definitional | free; [109] added by a minimal **necessary foundational correction**; **conditional**: variable-population targets only; the fixed population is `Pres t = univ` (107; 107.OPEN6 asks whether it derives from B) |
 
 **The count, stated once** [108]. The table lists **nineteen primitive data**. By kind of evidence:
 twelve definitional (rows 1, 2, 4, 5, 7, 8, 9, 10, 13, 14, 16, 19), two genuine separations (P6, the
-common scale), one partly genuine (P4ˢ), one mixed (the validity record: one field reduced to I, one
-reduced to E or extended, one separated, one definitional), and three with none (the attitude clock,
+common scale), one partly genuine (P4ˢ), one mixed (the validity record [109]: understanding read in I by
+construction; capacity reduced to E as power and to B as ability; coercion reduced to B and W but for a
+free baseline (`baseline_free`, a Padoa pair by construction: the baseline is a parameter); genuineness definitional), and three with none (the attitude clock,
 plausibility, power levels). Five of the nineteen are present only on a branch or for some targets:
 P4ˢ (F-S), the direction datum (T_N), the common scale (a hypothesis, for interpersonal comparison),
 plausibility (belief only) and the presence record (variable populations only). At stage 103 the
@@ -572,8 +586,8 @@ The **binding mode** ext / sinc / cont (C) is not on this list: it is a fork, no
 | reconceiving | a new update law, no new material | 85.PHIL1 |
 | [108] S1 strong agreement with anchors | the parties' orderings | 104.THM2 `anchorStrong_ordinal` |
 | [108] grain-respecting verdict | the fine verdict, or "incomparable" | 105 `respecting_fine_or_incomparable` |
-| [108] understanding (validity) | I: knowledge of the content | 106.THM5d–e `und_derived` |
-| [108] joining, leaving, absence at a time | the root on the present parties | 107.THM1 `jcon_iff_subtype`, `jcon_iff_fill` |
+| [108] understanding (validity) | I: knowledge of the content | 106.THM5d–e `und_derived` — [109] **conditional on adopting that reading** (set by construction; UPC, 106.OPEN1) |
+| [108] joining, leaving, absence at a time | the root on the present parties | 107.THM1 `jcon_iff_subtype`, `jcon_iff_fill` — [109] **given the presence record**, a new datum (§4.1 row 19); the agreement notion is derived, the datum is not |
 
 ---
 
@@ -613,7 +627,7 @@ The laws are listed once, in §4.2 (L1–L6). This section says what each costs.
    understood, genuine), placed in C (§2 C). "Understood" may belong to I, "uncoerced" to B's choice
    structure, and "capacity" may duplicate E (101 doubts; 101.Q4). Its only evidence is a reduction
    (`sinc_eq_ext_fold`) and a definitional pair. *[108: partly resolved by 106. "Understood" does
-   belong to I (`und_derived`); capacity as power duplicates E (`cap_power_idle`); "uncoerced" does
+   belong to I (`und_derived`) — [109] can be read in I, by construction; capacity as power duplicates E (`cap_power_idle`); "uncoerced" does
    not reduce to 34's freedoms and needs a baseline-and-attribution extension; genuineness stays free.
    What still does not fit: coercion and genuineness remain free normative data in C.]*
 3. **"Own act" in N.** Acts in `Powers` and `BindingNorm` have no actor and no simultaneity, so
@@ -652,16 +666,19 @@ so that the release is read within them.
   The index set ι of parties is fixed in every component: persistence is an `Equiv.Perm ι` per time
   (P), joint wills are `Wof` over a fixed ι (J), bond bearers are elements of ι (N), and commitment is
   a bond of a fixed bearer (C). ~~Fission, fusion, entry, exit and successors are not statable.~~
-  [108] **Entry, exit and absence are statable** as derived notions: take ι as the universe of
-  possible parties and a presence record (107; `jcon_iff_subtype`; bonds need no change, since
+  [108] **Entry, exit and absence are statable** as derived notions [109: derived given a new datum,
+  the presence record, which is a minimal necessary foundational correction to §4.1]: take ι as the
+  universe of possible parties and a presence record (107; `jcon_iff_subtype`; bonds need no change, since
   `Bound` has no presence argument). At a single time absence is indistinguishable from neutrality
   (`jcon_iff_fill`), but over time it is not, and absence vs leaving is not fixed by the record so far
   (107.CEX2). **Fission, fusion and successors** need a succession relation and an heir rule, an
   extension of which 81's bijections are the special case (107.THM5–6). Inheritance by a successor is
-  statable there and is relative to the heir rule. J's joint wills over a variable population, and a
+  statable there and is relative to the heir rule ([109] not formalised: heir rules are not wired into
+  101's `Bound`, 107.OPEN1). J's joint wills over a variable population, and a
   covenant with later generations, are statable over the presence record but were not formalised in
   107. 81.OPEN1 was investigated as a potential foundational question at the user's request; it
-  forces no correction to the core's content (108.ARG1).
+  forces no correction to the core's content (108.ARG1). [109] Corrected: it forces one minimal
+  correction, the presence record in §4.1; no law or component changes.
 - **Agreement of wills only.** "Agreement" in this core is practical agreement of wills. R's
   components and agreement-that are defined on wills. Agreement **on facts** has no formal object
   beyond the attitude-blind root (JC of belief sets is statable, and will-equality gives an
@@ -689,6 +706,6 @@ layered set of components with **nineteen primitive data** [108] (§4.1; five of
 target-conditional), **six stipulated laws or explicit assumptions** (§4.2, L1–L6), and the kept
 forks of SYNTHESIS §6 (twenty-two rows after [108], one of them with an unmodelled branch). Of the nineteen data,
 only P6 and the common scale have genuine separation results, and P4ˢ partly (`hysteresis_padoa`)
-and, [108], the validity record partly (coercion, in a minimal model: `coerced_with_all_freedoms`);
+([109] the validity record is not among them: `coerced_with_all_freedoms` holds by construction);
 the others are free parameters by construction, a reduction, or have no separation evidence (§4.1).
 That is the irreducible complexity the notes support, stated with the strength of its evidence.

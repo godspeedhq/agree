@@ -66,3 +66,5 @@ import Agree.StrongAgreement
 import Agree.Readings
 import Agree.ValidityConditions
 import Agree.Membership
+import Agree.ValidityAgency
+import Agree.MembershipMatrix

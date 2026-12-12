@@ -39,6 +39,7 @@ three different questions.
   at all (104.CEX2).
 - "Everyone keen" gives a high total only if the bar is not negative. With bars below zero, everyone
   can clear the bar while the total does not (104.CEX1).
+  *[REV 109.REV11: "only if" is too strong. c ≥ 0 is sufficient (`sumStrong_of_minStrong_nonneg`), and the implication fails for every c < 0 when there are at least two parties; with one party S2 and S3 coincide for every c.]*
 - S1 and S2 coincide exactly when each person's own bar is mapped to the shared threshold
   (104.THM4).
 
@@ -61,7 +62,7 @@ common scale. There are three sources.
   "fine". Then S2 at "fine" is just S1 with that dish as everyone's reference, which is ordinal
   (104.THM5).
 - It may be **itself agreed**. Then it is an ordinary agreement on a different outcome space: the
-  space of mappings (104.THM8). That agreement is yes/no joint consistency, which needs no further
+  space of mappings (104.THM8).*[REV 109.REV10: read 104.THM9.]* That agreement is yes/no joint consistency, which needs no further
   common scale, so no regress is forced. Agreeing only on a *set* of mappings can leave the verdict
   open (104.CEX4).
 
@@ -137,11 +138,12 @@ alignment, S2 at c is anchored S1 at a₀. This is an alignment fixed by a fact,
 - `sumStrong_of_minStrong_nonneg`: S2 ⇒ S3 at the *same* threshold when c ≥ 0.
 - Note: this hypothesis refers to the zero, which 104.THM7 says S3's verdicts do not otherwise need.
   So the same-threshold implication holds only on a scale with a fixed zero.
+  *[REV 109.REV11: as above, c ≥ 0 is sufficient, not necessary when there is one party.]*
 
-**104.CEX1 (`minStrong_not_sumStrong_neg`) [model].** Two parties at −½, threshold −1: strict S2
+**104.CEX1 (`minStrong_not_sumStrong_neg`) [model].** ✓L Two parties at −½, threshold −1: strict S2
 holds and strict S3 fails. At −1 each: weak S2 holds and weak S3 fails.
 
-**104.CEX2 (`sumStrong_not_minStrong`) [model; both readings].** Degrees (10, 0): S3 at 2·1 holds,
+**104.CEX2 (`sumStrong_not_minStrong`) [model; both readings].** ✓L Degrees (10, 0): S3 at 2·1 holds,
 i.e. the average exceeds 1. S2 at 1 fails, and S1 with every reference at 1 fails. A high aggregate
 does not make every party strong.
 
@@ -218,6 +220,7 @@ holds and robust S2 fails, so agreeing on a set of alignments may leave the verd
 | THM4, THM5 (S1 ⇔ S2 under calibration) | derived mathematical property |
 | THM6, THM7 (S2 common levels; S3 common unit; incomparable) | derived mathematical property |
 | THM8, CEX1, CEX2 (S2 ⇒ S3 only with c ≥ 0; S3 ⇏ S2) | derived mathematical property |
+| *[REV 109.REV11: "only with c ≥ 0" means "guaranteed with c ≥ 0; fails for every c < 0 with at least two parties".]* | |
 | Graded wills with an alignment | supported model variation (binary remains the base) |
 | CEX3 (alignment matters) | derived mathematical property |
 | Alignment as agreed (THM9, CEX4) | independent extension (a second outcome space) |

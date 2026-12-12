@@ -148,7 +148,7 @@ coarsen (100.THM4). A REV marker is added at 98.
 - **100.Q2.** Should incomparability be relative to an explicit class of admissible readings (for
   example, ones that keep coherent stances meaningful, excluding the trivial one)?
 - **100.Q3.** Should grain manipulation (THM8) be recorded under 89 as a legitimacy item?
-*[REV 105.REV1: Q1–Q3 decided after 103. Lenient, strict and grain-respecting readings are kept as separate constructions with proved relations (105.THM1–3); incomparability is relative to stated admissible readings and kept apart from insufficient knowledge (105.THM6–7); grain manipulation is a potential legitimacy item, assessed relative to a stated purpose (105.DEF4, THM8–11), and coarsening is not illegitimate as such (105.CEX5–6).]*
+*[REV at 105 (label corrected by 109.REV10): Q1–Q3 decided after 103. Lenient, strict and grain-respecting readings are kept as separate constructions with proved relations (105.THM1–3); incomparability is relative to stated admissible readings and kept apart from insufficient knowledge (105.THM6–7); grain manipulation is a potential legitimacy item, assessed relative to a stated purpose (105.DEF4, THM8–11), and coarsening is not illegitimate as such (105.CEX5–6).]*
 
 *Standing check.*
 - **Immediate:** THM0–1, `realised_pull_iff`, `coherent_push_iff`, `push_subset_iff`, `push_comp`,
