@@ -12,7 +12,7 @@ audit's two scratch lemmas were added to the library as `jc_pull_preserves_iff_s
 
 *Update at stage 108: the bounded investigations 104–107, made after the user's decisions on
 release 0.1.0, are summarised in §11 and entered where they change a section; every such change is
-marked [108]. The five-way classification of every remaining question is in 108. Lean now has 68
+marked [108]. The five-way classification of every remaining question is in 108 ([110] of the questions decided after 103 and of §8; every open label: consolidation/open-classification.md and 110). Lean now has 68
 modules and 1379 theorems; the counts in the conventions below are those of stage 102.*
 
 *[109] Lean after 109: 70 modules, 1423 theorems. The stage-108 audit (109) corrected several [108] passages; corrections are marked [109]. In
@@ -647,7 +647,7 @@ the class of each answer is in 108.THM1.]*
   ungrounded tower is consistent; case 6 (different spaces) only through common refinement
   ([109] now 105.OPEN4).
 - [109] Of the 101 doubts below, "capacity may duplicate E" is answered by 106.THM5a (as power, yes) and
-  109 (as ability, derived from B), and "the resolve-to-persist variant M argued only" by 106.THM4.
+  109 (as ability, expressible in B given an outcome map, 110.REV1), and "the resolve-to-persist variant M argued only" by 106.THM4.
   The OPEN items of 104–108 are listed in the classification table, not here.
 - 101 doubts: whether an intention really is a second-order will (not linked to choice); breach and
   due dates not modelled; one act per time; capacity may duplicate E; the bridge to 97 covers only
@@ -741,7 +741,7 @@ argued, not proved.
 
 **[108] Changing parties after 107.** Entry, exit and absence are statable over a presence record
 (the root on the present parties, `jcon_iff_subtype`); bonds need no change. Fission and fusion need a
-succession relation and, at splits only, an heir rule: an extension, with 81's bijections as the
+succession relation and, at splits only ([110] among total rules; with extinction, at every succession), an heir rule: an extension, with 81's bijections as the
 special case. So the row above is a limit of the fixed-universe core, met by a stated extension, not a
 threat to sufficiency. Still not formalised: joint wills (J) over a variable population, and heir
 rules over 101's multi-step `Bound` (107.OPEN1).
@@ -765,7 +765,7 @@ Two further pressure points, not frontiers in the brief's list:
   to** that law.
 - **The validity record** (101) is new free data. If 101.Q4 is answered by derivation from freedom
   and knowledge, it leaves the primitive list; if not, it stays a normative datum. [108: answered in
-  part by 106. Understanding derives from knowledge; capacity as power is redundant with E; coercion
+  part by 106. Understanding derives from knowledge ([110] can be read as knowledge, set by construction; adoption UPC); capacity as power is redundant with E; coercion
   and genuineness stay free. The record stays in the list, with mixed evidence (CORE §4.1 row 15).]
 
 ---
@@ -902,9 +902,9 @@ every reading it was told to keep. None changed a component or a law of CORE (10
   without resolve and resolve without intention both occur; the two lapse rules give opposite verdicts.
 - **Derivation of the validity fields.** Understanding ~~derives from~~ [109] can be read as knowledge
   (`und_derived`, set by construction; adoption UPC); under that reading it is private to the promiser, so ext's bond is not fully public (`und_private`). Capacity as power
-  duplicates E (`cap_power_idle`); as ability it needs a minimal `Ability` structure. Coercion is not
+  duplicates E (`cap_power_idle`); as ability it needs a minimal `Ability` structure ([110] which is B's choice structure given an outcome map: IE + DP, 109 §A). Coercion is not
   derivable from 34's freedoms (`coerced_with_all_freedoms`, [109] by construction); `CoGround` (baseline plus attribution)
-  is an extension. Genuineness stays free (`gen_free`; 106.ARG1 argues the reduction to intent to
+  is an extension ([110] coercion is definable over B given an outcome map, an acceptable set, a refusal cell and a baseline; attribution is then redundant; IE + DP, 109 §A). Genuineness stays free (`gen_free`; 106.ARG1 argues the reduction to intent to
   undertake is circular).
 
 ### 11.4 Changing parties (107; `Membership`)
@@ -928,7 +928,35 @@ every reading it was told to keep. None changed a component or a law of CORE (10
 - **Collectives, roles.** `ship_identity`, `continuity_criteria_differ`, `collective_fission`;
   `role_change`, `bond_role_invariant` [by construction].
 - **Limits.** Heir rules are a one-step toy, not linked to 101's multi-step `Bound` (107.OPEN1);
-  knowledge and attitude under splits are argued; all models have two or three parties.
+  knowledge and attitude under splits are argued; all models have two or three parties. [110] 109
+  proves the attitude half (`split_attitudes_diverge`) and joining/leaving for static knowledge
+  (`ck_subgroup`, `ck_join_fails`); see §12.
+
+---
+
+## 12. [110] Stages 109–110: audit repairs, agency, the changing-parties matrix
+
+- **Changing parties needed one minimal foundational correction** (109.REV1): the presence record
+  is a new datum (CORE §4.1 row 19), conditional on variable-population targets; no law changes,
+  and the fixed population is `Pres t = univ`.
+- **Capacity as ability and coercion against B** (109 §A, as corrected by 110.REV1–2). Both are
+  *expressible* in B's choice structure, but only given data CORE does not have: a map from
+  histories to outcomes and a B moment for the act; for coercion also an acceptable set (a reading of
+  W, not formalised), a refusal cell and a baseline. Given those, 106's attribution datum is
+  redundant (`coercedB_iff`), and there is no coercion where the other agent's choice makes no
+  difference (`not_coercedB_of_no_dm`). The baseline separates the gunman from the non-donor only by
+  an argued normative reading (`baseline_free`, by construction). Class: IE + DP over it.
+- **Heir rules** (109.THM5, CEX3): with extinction admitted, a choice exists at every non-empty
+  succession, merges and bijections included; among total rules only at splits.
+- **The 7 × 7 matrix** (109 §B, recounted by 110.REV6): 27 cells cite a Lean theorem with
+  case-specific content (four of them by construction in their case-specific part), 17 hold by
+  construction, 1 is argued, 4 are open (109.OPEN1–3; 107.OPEN3). Examples: a dead promisee's claim
+  persists (`dead_claim_persists`); a dead promiser's bond can be discharged by an outcome, because
+  fulfilment is an outcome in 101's model (`dead_promiser_discharged`; 109.OPEN5); common knowledge
+  passes to subgroups and can be destroyed by joining (`ck_subgroup`, `ck_join_fails`); a merged
+  holder holds both claims while its duties may conflict.
+- **Classification** of every open label: consolidation/open-classification.md (213 labels, plus
+  SYNTHESIS §8 items; 109.OPEN1–5 in 110).
 
 ---
 

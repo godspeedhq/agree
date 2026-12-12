@@ -5,7 +5,7 @@
 problems. This stage records the repairs as labelled revisions (109.REV1–13), carries out the two
 pieces of missing work the audit identified (capacity and coercion tested against B, audit B4; the
 full 7 × 7 matrix for changing parties, audit B8), and classifies every recorded open question
-(audit B7; [consolidation/open-classification.md](consolidation/open-classification.md)). Lean: new
+(audit B7; [consolidation/open-classification.md](consolidation/open-classification.md)). *[REV 110.REV9: 213 genuine labels (the table's 214 includes the pseudo-label 06.OPEN-note); 109.OPEN1–5 are classified in 110.]* Lean: new
 `ValidityAgency.lean` and `MembershipMatrix.lean`; theorems added to `ValidityConditions.lean` and
 `Membership.lean` (one conjunct of `inheritance_needs_assumption` replaced, name kept). 70 modules,
 1423 theorems, standard axioms only. The two new studies are by independent agents, scrutinised at
@@ -26,11 +26,11 @@ were in what the prose made of it, and in two pieces of work that were asked for
 - **Understanding is a reading, not a derivation.** "Ade understood his promise" *can* be read as "Ade
   knew what it committed him to". The model sets the understanding field to that reading; it does
   not show the field must equal it. Whether to adopt that reading stays an open choice.
-- **Capacity, read as ability, is derived from agency.** Stage 106 built a small new structure for
+- **Capacity, read as ability, is derived from agency.** *[REV 110.REV1: overstated: it is expressible in agency given a map from histories to outcomes, which CORE lacks; an extension, with derived results over it.]* Stage 106 built a small new structure for
   "able to bring it about". It is the existing notion of agency in another form: some option the
   promiser can actually choose guarantees the content. So capacity as ability is derived, not an
   extension.
-- **Coercion is mostly derived, except for one thing.** "Refusing was unacceptable", and "another
+- **Coercion is mostly derived, except for one thing.** *[REV 110.REV2: overstated: it is definable over agency given an outcome map, an acceptable set (not formally tied to the will), a refusal cell and a baseline; an extension, with derived results over it.]* "Refusing was unacceptable", and "another
   party's choice made it so", both follow from agency and the will. What does not follow is the
   **baseline**: what the other party *would otherwise* have done. A gunman who could have held back
   and a passer-by who could have given a gift look the same in the structure. Only a baseline tells
@@ -44,7 +44,7 @@ were in what the prose made of it, and in two pieces of work that were asked for
 - The full matrix of seven cases (join, leave, absence, ceasing to exist, split, merge, role change)
   against seven consequences (identity, agreement, authority, knowledge, entitlement, obligation,
   commitment): 49 cells, of which 28 are proved in Lean, 16 hold by construction, 1 is argued and 4
-  are open.
+  are open. *[REV 110.REV6: recount: 27 cite a Lean theorem with case-specific content, 17 hold by construction (7/obligation moves to [bc]); of the 27, four (2/obligation, 1/entitlement, 5/commitment, 6/entitlement) are by construction in their case-specific part.]*
 - Every recorded open label (214) and every item of SYNTHESIS §8 is classified with the five codes.
 
 **Examples.** A dead promisee's claim persists for ever, because nobody can release it (109.THM9 below).
@@ -106,13 +106,13 @@ and the B2 docstring.
 each leaves open). That structure is already in component B. A promiser's options at the moment
 of the act are the cells of its choice partition. "Able to see to φ" is B's guarantee: some cell
 the promiser can actually choose contains only histories whose outcome is in φ. The two notions
-agree exactly. One thing is needed to connect them: a map from histories to outcomes, because the
+agree exactly *[REV 110.REV11: for abilities whose options all have results, `ability_representable_iff`]*. One thing is needed to connect them: a map from histories to outcomes, because the
 promise's content is a set of outcomes and B speaks of histories. That map is not a validity
-datum. Any check of fulfilment on B's histories needs it. So capacity as ability is derived from B.
+datum. Any check of fulfilment on B's histories needs it. So capacity as ability is derived from B. *[REV 110.REV1: by 108.DEF1, DP needs no new datum of any layer; the map, and a B moment for the act, are not in CORE. Class: IE + DP over it.]*
 
 Coercion goes most of the way. Take the promiser's cells (accept or refuse), another agent's
 cells, the outcome of each history, and the outcomes the promiser finds acceptable (read from its
-will). From these, "refusing is acceptable given what the other chose" is computed. Then:
+will). From these, "refusing is acceptable given what the other chose" is computed *[REV 110.REV2: the acceptable set `ok` is a free argument, not tied to W in Lean; the refusal cell and the outcome map are free too; attribution is defined in `toCoGround` and read back (by construction)]*. Then:
 - 106's datum "refusing is unacceptable as things are" is computed;
 - 106's "refusing would have been acceptable" is computed, once we say what the other agent
   would otherwise have done;
@@ -175,7 +175,7 @@ This is the content of 106's attribution datum, now derived. *Derived mathematic
 **109.THM2d (`coercedE_iff`) [general; immediate].** ✓L The existential reading is coercion under
 some baseline.
 
-**109.CEX1 (`baseline_free`) [model; substantive (small)].** ✓L A Padoa pair for the baseline.
+**109.CEX1 (`baseline_free`) [model; substantive (small)]** *[REV 110.REV5: [by construction]: the baseline is an unconstrained argument; that the two cases are the gunman and the non-donor is argued]*. ✓L A Padoa pair for the baseline.
 One moment, one outcome map, one set of acceptable outcomes and one actual history (the promiser
 accepts; the other chose `false`), with the freedom field fixed. With baseline `true` (the other's
 `false` is a threat), the promiser is coerced and not bound. With baseline `false` (the other's
@@ -225,9 +225,9 @@ if the user meant the computability sense.
 | condition | verdict | class |
 |---|---|---|
 | capacity as power | redundant with E (`cap_power_idle`, immediate) | derived mathematical property |
-| capacity as ability | derived from B's choice partitions; the content link `out : H → X` is needed (not a validity datum) | derived mathematical property (corrects 106's IE) |
-| coercion: "refusing unacceptable now" | derived from B, W and the outcome map | derived mathematical property |
-| coercion: attribution to another | derived; redundant given a baseline cell | derived mathematical property |
+| capacity as ability | derived from B's choice partitions; the content link `out : H → X` is needed (not a validity datum) | derived mathematical property (corrects 106's IE) *[REV 110.REV1: IE (outcome map) + DP]* |
+| coercion: "refusing unacceptable now" | derived from B, W and the outcome map | derived mathematical property *[REV 110.REV2: IE (outcome map, acceptable set, refusal cell) + DP]* |
+| coercion: attribution to another | derived; redundant given a baseline cell | derived mathematical property *[REV 110.REV2: by construction of `toCoGround`]* |
 | coercion: counterfactual baseline | one free datum (which of the other's cells is the baseline); existential reading over-generates | independent extension; normative reading is an unresolved philosophical choice |
 | understanding | a definable reading in knowledge, by construction | unresolved philosophical choice (106.OPEN1) |
 | genuineness | unchanged: free data | unresolved philosophical choice |
@@ -374,7 +374,7 @@ absence and ceasing to exist are the same event.
 
 *Class:* derived mathematical property.
 
-**109.THM7 (`dead_promiser_bond`) [general; from 101.THM9].** ✓L Assume:
+**109.THM7 (`dead_promiser_bond`) [general; from 101.THM9]** *[REV 110.REV8: the "no revocation hypothesis" clause is by construction of `Dead`]*. ✓L Assume:
 - the mode is not cont;
 - the promiser is dead from t;
 - there is no release by the promisee and no realisation of the content.
@@ -416,7 +416,7 @@ construction of `Dead`.
 **109.CEX5 (`dead_vs_left`) [model].** ✓L A party that is never present still releases a bond, and
 the bond ends. Acts are not gated by presence. Such a party is therefore not `Dead`.
 
-So ceasing to exist and leaving coincide for agreement (THM3) and differ for entitlement. The
+So ceasing to exist and leaving coincide for agreement (THM3 *[REV 110.REV7: read THM6]*) and differ for entitlement. The
 difference lies entirely in the act record.
 
 *Class:* derived mathematical property.
@@ -508,7 +508,7 @@ The attitude half of 107.ARG3 is now proved. The bond half was already covered b
 **109.ARG3 (knowledge under split) [argued].** Partitions are given for each holder. A successor's
 partition is a free datum, not inherited from its predecessor. Common knowledge in a pre-split
 group can therefore fail among the successors by the same mechanism as CEX6. No separate Lean model
-was built, because it would repeat CEX6 under another name.
+was built, because it would repeat CEX6 under another name. *[REV 110.REV7: read CEX7 for CEX6 in this paragraph.]*
 
 *Class:* derived (argued).
 
@@ -540,6 +540,7 @@ present at the earlier time.
   (CEX3).
 - 107.OPEN2 is partly answered by CEX7. 107.OPEN3 is unchanged. 107.OPEN5 is answered for the
   static model by THM8 and CEX6.
+- *[REV 110.REV7: read CEX4 for CEX3, CEX8 for CEX7, and THM11 and CEX7 for THM8 and CEX6, in the three items above.]*
 
 ## C. Classification (audit B7)
 
@@ -556,7 +557,7 @@ recorded there as limits.
 
 - (a) Free vs derived: the presence record, role assignment, succession relation, heir rules and
   coercion's baseline are free data; capacity as ability and coercion given a baseline are derived from
-  B and W; understanding is a reading set by construction; genuineness is free.
+  B and W *[REV 110.REV1–2: given further free data: outcome map; acceptable set, refusal cell, baseline]*; understanding is a reading set by construction; genuineness is free.
 - (b) Hypotheses restored: surjectivity and at least one party (105), `hR` (107.THM8), n ≥ 2 for c < 0
   (104), IA and a history for `unable_of_preventable`.
 - (c) No Greek or Hebrew.

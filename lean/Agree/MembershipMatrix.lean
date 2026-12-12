@@ -13,6 +13,9 @@ permanently silent party.
 
 Tags in docstrings follow the notes: [immediate], [by construction], [elementary], [general],
 [model].
+
+Labels: the docstring labels MX.* below are internal to this file. The log's labels are 109.THM6–14
+and 109.CEX4–10 (notes/109; cross-reference by theorem name in notes/110).
 -/
 import Mathlib
 import Agree.Membership

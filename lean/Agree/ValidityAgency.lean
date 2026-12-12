@@ -18,6 +18,12 @@ Integration layer. Three parts:
   3. the baseline is not fixed by B and W: one moment, one outcome map, one acceptability set and
      one actual history give coercion under one baseline and not under another (`baseline_free`);
      the existential baseline ("had the other chosen anything else") over-generates.
+
+Labels: the docstring labels VA.* below are internal to this file. The log's labels are 109.THM1–3
+and 109.CEX1 (notes/109; cross-reference by theorem name in notes/110). [110] Capacity as ability
+and coercion are expressible in B only given an outcome map (and, for coercion, an acceptable set,
+a refusal cell and a baseline), none of which is in the core: an extension, with results derived
+over it.
 -/
 import Mathlib
 import Agree.Tree

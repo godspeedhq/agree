@@ -14,11 +14,16 @@ the core.*
 
 *Update at stage 108: the results of the bounded investigations 104–107 (user decisions after
 release 0.1.0) are entered here; every change is marked [108]. 108 classifies every remaining
-question. ~~No necessary foundational correction was found; the scope statement for fixed populations
+question ([110] the questions decided after 103 and SYNTHESIS §8; every open label is classified
+in consolidation/open-classification.md and 110). ~~No necessary foundational correction was found; the scope statement for fixed populations
 is corrected (§6).~~ [109] The stage-108 audit (109) found that the presence record is a new datum
 added to the primitive list, so changing parties required one **minimal necessary foundational
 correction** (a conditional datum; no law changed; nothing proved before is false). Passages
-corrected by 109 are marked [109].*
+corrected by 109 are marked [109].* *[110] The verification audit of 109
+([consolidation/audit-109.md](consolidation/audit-109.md)) found that "derived from B" overstated
+capacity as ability and coercion: both are expressible in B only given data CORE lacks (an outcome
+map; for coercion also an acceptable set, a refusal cell and a baseline). Passages corrected by 110
+are marked [110].*
 
 **The aim** is irreducible complexity, not artificial simplicity. A component is kept separate when
 a machine-checked pair (or a stated law) separates it from the others. It is merged only when a
@@ -267,7 +272,8 @@ A component can be U in its primitive and D in most of its theorems.
 - **Assumptions.** A1; identification as a permutation per time (constant population); T.
   [108] For a variable population: a **presence record** Pres : ℕ → Set ι over a fixed universe of
   possible parties (107.DEF1) — [109] a **new datum** (§4.1 row 19), not derived; the fixed population is `Pres t = univ` (`jcon_univ_iff`). For
-  splitting and merging: a **succession relation** and, at splits only, an **heir rule** (107.DEF3–4),
+  splitting and merging: a **succession relation** and, at splits only ([110] among total rules; with extinction, at
+  every succession), an **heir rule** (107.DEF3–4),
   an extension (component E).
 - **Guarantees.** 81.THM1 (whole group, fixed population: `agr_relabel`), 81.THM2, 83.REV1, 88.THM7,
   90.CEX3, 96.THM4 (SYNTHESIS §5.6).
@@ -354,15 +360,18 @@ A component can be U in its primitive and D in most of its theorems.
   *Understanding* ~~derives from I~~ [109] **can be read** in I: the promiser knows which content the
   act commits it to (`und_derived`, a definable reading set by construction; adopting it is UPC,
   106.OPEN1). *Capacity* read as a power is redundant with E (`cap_power_idle`); read as ability
-  it is a real condition ~~needing a minimal extension~~ (`cap_ability_bound`) [109] **derived from
-  B**: a real cell of the promiser's choice partition guaranteeing the content, given the map from
-  histories to outcomes (`canSee_abilityOf`, `ability_representable_iff`, `bound_iff_ableB`). *Freedom from coercion*
+  it is a real condition ~~needing a minimal extension~~ (`cap_ability_bound`) [109] ~~**derived from
+  B**~~ [110] **expressible in B given an outcome map**: a real cell of the promiser's choice partition
+  guaranteeing the content, given a map from histories to outcomes and a B moment for the act,
+  neither of which is in CORE (`canSee_abilityOf` [an unfolding], `ability_representable_iff`,
+  `bound_iff_ableB` [by construction]). Class: IE (the map) + DP over it. *Freedom from coercion*
   is not derivable from 34's freedoms (`coerced_with_all_freedoms`; [109] by construction, since
-  `Coerced` does not read 34's data). [109] Against B and W it **derives given a baseline**: "refusing
-  is unacceptable" from B, the outcome map and the will's acceptable set; attribution from the other
-  agent's cells, and redundant given the baseline (`coerced_toCoGround`, `coercedB_iff`,
-  `not_coercedB_of_no_dm`). Which of the other's alternatives is the baseline is **free**
-  (`baseline_free`); adding it is an extension, choosing it an unresolved (normative) choice. *Genuineness* stays free data
+  `Coerced` does not read 34's data). [109] Against B and W it ~~derives given a baseline~~ [110] is
+  **definable over B given further data**: an outcome map, an acceptable set (a reading of W, not
+  formally tied to it), a refusal cell and a baseline cell. Attribution, defined from the baseline in
+  `toCoGround`, is then redundant (`coerced_toCoGround` [by construction], `coercedB_iff`
+  [immediate], `not_coercedB_of_no_dm`). The baseline is the datum argued to be normative
+  (`baseline_free`, by construction; 109.ARG1). Class: IE (those data) + DP over them. *Genuineness* stays free data
   (`gen_free`). Actual validity is fact, not anyone's assessment: the promisee can be wrong about it
   and it can be unobservable to everyone while the bond is fixed (`fact_vs_knowledge`,
   `validity_unobservable`). A bond that tracks the promisee's assessment is a named variant, not
@@ -527,7 +536,7 @@ the cited result actually shows (stage-102 audit, A4):
 | 12 | P4ˢ joint will (F-S only) | J | `shared_padoa` (by construction), `hysteresis_padoa`, `wsel_irreducible` (near by construction) | **partly genuine**: `hysteresis_padoa` shows history-dependence; the rest definitional | free under F-S; absent under F-I |
 | 13 | initial normative state R₀ (incl. P7) | N | `tn_padoa`, `indep_not_determined`; `natural_power_any_rule` | definitional (by construction: `eff` never produces `.indep`, so unreachability of an `indep` bond is a tag, `reachability_is_tag`). `natural_power_any_rule` is not a separation pair | free; fixes T_S vs T_N |
 | 14 | direction datum (T_N) | N | `tn_direction_padoa` | definitional | free under T_N; under T_S the addressee |
-| 15 | validity record | C | `defect_vs_insincerity`; `sinc_eq_ext_fold`; [108] `und_derived`, `cap_power_idle`, `coerced_with_all_freedoms`, `gen_free` | **mixed** [108, corrected 109]: understanding **admits a reading** in I (by construction); capacity-as-power reduces to E; coercion and genuineness are definitional (`coerced_with_all_freedoms` holds by construction) | free data (101) for genuineness; coercion derived from B and W except a free **baseline** (`baseline_free`); understanding a reading whose adoption is UPC; capacity redundant as power and derived from B as ability (109) |
+| 15 | validity record | C | `defect_vs_insincerity`; `sinc_eq_ext_fold`; [108] `und_derived`, `cap_power_idle`, `coerced_with_all_freedoms`, `gen_free` | **mixed** [108, corrected 109]: understanding **admits a reading** in I (by construction); capacity-as-power reduces to E; coercion and genuineness are definitional (`coerced_with_all_freedoms` holds by construction) | free data (101) for genuineness; coercion [110] definable over B given an outcome map, acceptable set, refusal cell and baseline (IE + DP); understanding a reading whose adoption is UPC; capacity redundant as power, and [110] expressible in B as ability given an outcome map (IE + DP) |
 | 16 | acceptance flags `ac`, `accP` | N, J | `acceptance_padoa`, `procedure_padoa`, `forks_distinct` | definitional (the flags are parameters of `eff`) | fork parameters |
 | 17 | power levels | N | `natural_delegation_ungrounded` | none (not a separation pair: it shows that groundedness depends on R₀) | parameter (96) |
 | 18 | common scale | W | `common_graded_not_ordinal`, `degree_needs_common_scale`; [108] `minStrong_not_ordinal`, `sumStrong_not_ordinal` | **genuine separation**, elementary: orderings do not fix the common graded set | **hypothesis**, interpersonal comparison only (99); [108] an alignment that may be supplied, established or agreed (104) |
@@ -536,8 +545,9 @@ the cited result actually shows (stage-102 audit, A4):
 **The count, stated once** [108]. The table lists **nineteen primitive data**. By kind of evidence:
 twelve definitional (rows 1, 2, 4, 5, 7, 8, 9, 10, 13, 14, 16, 19), two genuine separations (P6, the
 common scale), one partly genuine (P4ˢ), one mixed (the validity record [109]: understanding read in I by
-construction; capacity reduced to E as power and to B as ability; coercion reduced to B and W but for a
-free baseline (`baseline_free`, a Padoa pair by construction: the baseline is a parameter); genuineness definitional), and three with none (the attitude clock,
+construction; capacity reduced to E as power and, [110] given an outcome map, expressible in B as ability; coercion
+[110] definable over B given an outcome map, an acceptable set, a refusal cell and a baseline
+(`baseline_free`, a Padoa pair by construction: the baseline is a parameter); genuineness definitional), and three with none (the attitude clock,
 plausibility, power levels). Five of the nineteen are present only on a branch or for some targets:
 P4ˢ (F-S), the direction datum (T_N), the common scale (a hypothesis, for interpersonal comparison),
 plausibility (belief only) and the presence record (variable populations only). At stage 103 the
@@ -629,7 +639,11 @@ The laws are listed once, in §4.2 (L1–L6). This section says what each costs.
    (`sinc_eq_ext_fold`) and a definitional pair. *[108: partly resolved by 106. "Understood" does
    belong to I (`und_derived`) — [109] can be read in I, by construction; capacity as power duplicates E (`cap_power_idle`); "uncoerced" does
    not reduce to 34's freedoms and needs a baseline-and-attribution extension; genuineness stays free.
-   What still does not fit: coercion and genuineness remain free normative data in C.]*
+   What still does not fit: coercion and genuineness remain free normative data in C.]* *[110: after
+   109–110, capacity as ability and coercion are expressible in B given extension data (outcome map;
+   for coercion also acceptable set, refusal cell, baseline); attribution is then redundant. What does
+   not fit C: genuineness, and the coercion baseline, remain free; the outcome map from B's histories
+   to X is not in CORE.]*
 3. **"Own act" in N.** Acts in `Powers` and `BindingNorm` have no actor and no simultaneity, so
    T_S-reachability characterises a provenance tag (`Challenge.reachability_is_tag`). N is not yet
    linked to B's choice cells (challenge item 8; 97 doubts).

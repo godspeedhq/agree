@@ -49,6 +49,7 @@ it lies inside "same name" (107.THM5).
 - That choice arises **exactly** at splits (107.THM6b). When two **companies merge**, no choice
   arises: the merged company carries both sets of duties. Two duties that conflicted between two
   companies become one company's incoherent duties (107.CEX6).
+  *[REV 110.REV3: "exactly at splits" and "no choice at merges" hold only among total heir rules; with extinction admitted, carry vs extinguish is a choice at every succession, merges included (109.THM5, CEX3).]*
 
 **What makes a collective the same collective is not unique.** Under gradual replacement, sameness
 of membership fails at every step while overlapping membership holds throughout (107.THM9). Overlap
@@ -322,7 +323,7 @@ heir rule. *Argued.*
 |---|---|---|---|
 | 1 join | agreement | CEX1, THM2b, THM2c | derived mathematical property (present-set filter; no new primitive) |
 | 1 join | obligation / commitment | THM4, CEX4 | derived (inheritance needs an act; membership duties automatic) |
-| 1 join | knowledge | ARG2 | unresolved (argued) |
+| 1 join | knowledge | ARG2 | unresolved (argued) *[REV 110.REV10: open mathematics (107.OPEN5), not UPC; superseded by 109's matrix: `ck_join_fails` (1/knowledge)]* |
 | 1 join | identity | PHIL1 | derived; "who joined" is an attribution needing P6 |
 | 2 leave | agreement | THM2a, CEX1 | derived |
 | 2 leave | obligation, entitlement | CEX3 | derived (bond and claim persist; membership duty ends) |
@@ -331,7 +332,7 @@ heir rule. *Argued.*
 | 4 ceasing | obligation, entitlement | THM3 | derived; ending orphaned bonds needs a succession rule (independent extension) |
 | 5 split | identity, obligation | THM6b, CEX5, CEX5′ | independent extension (succession relation) + supported model variation (heir rule: duplicate / designate / extinguish) |
 | 5 split | agreement | THM8 | derived over the extension |
-| 6 merge | obligation | THM6a, CEX6 | independent extension (no rule choice) |
+| 6 merge | obligation | THM6a, CEX6 | independent extension (no rule choice) *[REV 110.REV3: no choice among total rules only]* |
 | 5/6 | recovery of 81 | THM5, THM7, THM8′ | bijective case recovers P exactly |
 | collective | identity | THM9, CEX7, CEX8 | unresolved philosophical choice (non-unique continuity criteria) |
 | 7 role | authority vs bond | THM10, CEX9 | derived (by construction); roles a separate time-indexed datum |
@@ -354,10 +355,12 @@ heir rule. *Argued.*
   relations and of heir rules, and whether duplication then extinction commute with fulfilment.
 - **107.OPEN2.** Fission of the **promisee**: does a claim duplicate, and can one successor release
   alone? Under duplication of claims, release by one successor vs both is a further choice.
+  *[REV 110.REV11: partly answered by 109.CEX8 (`promisee_fission`).]*
 - **107.OPEN3.** Absence vs leaving as an act: add resignation and leave of absence to `PAct`. Do
   membership duties during absence follow?
 - **107.OPEN4.** Covenants with later generations (CORE A15) need a succession rule across ceasing
   to exist. Is it the same heir-rule choice?
 - **107.OPEN5.** Knowledge on joining (ARG2) in `Common`.
+  *[REV 110.REV11: answered for the static partition model by 109.THM11 and 109.CEX7 (`ck_subgroup`, `ck_join_fails`); learning over time is 109.OPEN1.]*
 - **107.OPEN6.** Whether the presence record is itself derivable (from available acts, or from
   holding a stake). It is taken here as a free datum.

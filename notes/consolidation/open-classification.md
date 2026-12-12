@@ -40,7 +40,7 @@ Codes per 108.DEF1: NFC, DP, SV, IE, UPC; NTQ = not a theory question; OPEN-M �
 | 05.OPEN3 | One structure for asymmetric and impartial relations? | OPEN | OPEN-M → DP | 09 already makes ε a one-difference-maker profile; may be answered (uncertain). |
 | 05.OPEN4 | Which layer is "agreement"? | CLOSED (31.REV2; 44) | SV | Senses named and kept apart, separated level by level (44). |
 | 05.OPEN5 | When is each kind of restoration possible? | PARTLY (07, 13.THM5, 15.THM3) | DP | Structural side proved; moral side NTQ (deferred). |
-| 06.OPEN | (06.OPEN-note) awareness as a fifth dimension | CLOSED (16.REV2) | DP | Same question as 06.OPEN4; awareness independent. |
+| 06.OPEN | (06.OPEN-note) awareness as a fifth dimension | CLOSED (16.REV2) | DP | Same question as 06.OPEN4; awareness independent. [110: a pseudo-label, not an `NN.OPENk` label; genuine labels number 213 and DP 90] |
 | 06.OPEN1 | Which legitimacy criterion (G, C, W) is fundamental? | CLOSED (52.THM2) | DP | Independence built ✓L. |
 | 06.OPEN2 | What anchors a fully mutual good? | CLOSED (08.THM1, 09.REV2, 73.THM5) | DP | Anchor list. |
 | 06.OPEN3 | Does 06.THM7 survive non-linear regard? | OPEN | OPEN-M → DP | Generalisation of a specialised model (S). |
@@ -65,7 +65,7 @@ Codes per 108.DEF1: NFC, DP, SV, IE, UPC; NTQ = not a theory question; OPEN-M �
 | 09.OPEN3 | Joint version of the perfections | CLOSED (16.CEX4) | DP | Merged with 08.OPEN4. |
 | 09.OPEN4 | Restate breach jointly | CLOSED (13 §2) | DP | Joint breach restated. |
 | 09.OPEN5 | n ≥ 3 DeGroot: equal effective authority | OPEN | OPEN-M → DP | Many-party refinement of a specialised model. |
-| 09.OPEN6 | Anonymous agreement not reducible to intersection? | CLOSED (12; 88, 92) | SV | Shared will P4ˢ under F-S vs F-I, kept as a supported variation. |
+| 09.OPEN6 | Anonymous agreement not reducible to intersection? | CLOSED (12; 88, 92) | SV [110: and NFC (historical): its answer introduced P4ˢ, CORE row 12] | Shared will P4ˢ under F-S vs F-I, kept as a supported variation. |
 | 10.OPEN1 | When does an anonymous, neutral, resolute rule exist? | CLOSED (17.THM1) | DP | Never when the outcome set has ≥ 2 elements. SYNTHESIS §8.4 still lists it open. |
 | 10.OPEN2 | Does weak discernibility ground distinctness? | OPEN | UPC | Metaphysical; 83.REV3: it discerns, does not ground; DEPENDENCIES §9 keeps it open. |
 | 10.OPEN3 | Is the default history neutral among parties? | OPEN | OPEN-M → DP | Probably answered by 75–76 (determinate rules non-neutral at moving symmetries); uncertain. |
@@ -213,7 +213,7 @@ Codes per 108.DEF1: NFC, DP, SV, IE, UPC; NTQ = not a theory question; OPEN-M �
 | 88.OPEN1 | When is a joint will irreducible? | CLOSED (92.THM8) | DP | Iff choice is underdetermined by will, relative to the record. |
 | 89.OPEN1 | Is accepting a decision a committing act? | CLOSED (92.CEX4) | SV | `ac` fork kept. |
 | 89.OPEN2 | Exit and withdrawal from a procedure | CLOSED (92.THM5–6) | DP | Prospective; past outputs kept. |
-| 90.OPEN1 | Semantics of powers | CLOSED (92) | IE | Operational semantics built, now in CORE N (uncertain: IE or historical NFC). |
+| 90.OPEN1 | Semantics of powers | CLOSED (92) | IE [110: NFC (historical) by this file's own rule: 92's `eff` is CORE N's operational semantics] | Operational semantics built, now in CORE N. |
 | 90.OPEN2 | Collective duties reduced to members' conditional duties? | OPEN | IE | 108.THM2. |
 | 92.OPEN1 | Voting rules, scope, delegation in the powers model | PARTLY (96, delegation) | IE | 108.THM2; voting integration with `decide` missing. |
 
@@ -231,18 +231,23 @@ Codes per 108.DEF1: NFC, DP, SV, IE, UPC; NTQ = not a theory question; OPEN-M �
 | 105.OPEN3 | Partial, will-relative adequacy | OPEN | IE | Undefined notion over the purpose extension. |
 | 105.OPEN4 | Heterogeneous spaces per party under the three readings | OPEN | OPEN-M → DP | Via common refinement (100 case 6); uncertain. |
 | 106.OPEN1 | Objective vs subjective understanding/genuineness | OPEN | UPC | 109.REV2: adopting the knowledge reading is UPC. |
-| 106.OPEN2 | Capacity: drop, ability, or legal status? | OPEN | UPC | Power reading idle (DP), ability IE; choosing among them UPC. |
-| 106.OPEN3 | Coercion: counterfactual structure in the core, or free data? | OPEN | IE | `CoGround` extension; NFC only if a target needs coercion derived. |
+| 106.OPEN2 | Capacity: drop, ability, or legal status? | OPEN | UPC | Power reading idle (DP), ability IE (110: expressible in B given an outcome map, IE + DP); choosing among them UPC. |
+| 106.OPEN3 | Coercion: counterfactual structure in the core, or free data? | PARTLY (109 §A) | IE | 110: definable over B given outcome map, acceptable set, refusal cell, baseline (IE + DP); attribution redundant; baseline free and argued normative. |
 | 106.OPEN4 | Long lapse of resolve; cont surviving regretted lapses | OPEN | OPEN-M → DP | Within the existing cont and resolve variants. |
 | 106.OPEN5 | Validity records for release and revocation | OPEN | IE | Release absent from N; links challenge item 10. |
 | 106.OPEN6 | Non-introspective understanding | OPEN | IE | Varies I; would remove 106.THM5d. |
 | 107.OPEN1 | Heir rules over 101's multi-step Bound | OPEN | OPEN-M → DP | Composition and commutation questions. |
-| 107.OPEN2 | Fission of the promisee: claim duplication, release | OPEN | SV | A further rule choice like the heir rules. |
+| 107.OPEN2 | Fission of the promisee: claim duplication, release | PARTLY (109.CEX8) | SV | A further rule choice like the heir rules (`promisee_fission`: release by any vs every carrier). |
 | 107.OPEN3 | Absence vs leaving as acts in PAct | OPEN | IE | 109.REV13: missing data, not a philosophical choice. |
 | 107.OPEN4 | Covenants with later generations | OPEN | OPEN-M → DP | Is it the same heir-rule choice? uncertain. |
-| 107.OPEN5 | Knowledge on joining in `Common` | OPEN | OPEN-M → DP | Existing I machinery. |
+| 107.OPEN5 | Knowledge on joining in `Common` | PARTLY (109.THM11, CEX7) | DP | Static partition model answered (`ck_subgroup`, `ck_join_fails`); learning over time is 109.OPEN1. |
 | 107.OPEN6 | Is the presence record derivable? | OPEN | OPEN-M → DP | If yes, row 19 leaves the list (reverses 109.REV1's NFC). |
 | 108.OPEN1 | = 107.OPEN6 | OPEN | OPEN-M → DP | Duplicate. |
+| 109.OPEN1 | Knowledge over time (time-indexed partitions) | OPEN | IE | `Common` is static; needs time-indexed partitions. [added 110] |
+| 109.OPEN2 | Attitudes of a party that has ceased to exist | OPEN | UPC | Whether death ends intention is not a theorem; affects cont only. [added 110] |
+| 109.OPEN3 | The merged holder's knowledge | OPEN | SV | Pooled, either predecessor's, or free: named options. [added 110] |
+| 109.OPEN4 | Merger of promiser and promisee (self-bond) | OPEN | OPEN-M → DP | Statable over the succession extension; not formalised. [added 110] |
+| 109.OPEN5 | Fulfilment attributed to the promiser | OPEN | NFC? | 101's fulfilment is an outcome; attributing it to the promiser's act changes C's bond semantics (links to challenge item 8). [added 110] |
 
 ## SYNTHESIS §8 (unnumbered; plus the non-OPEN rows of §8.1, and §8.7)
 
@@ -346,6 +351,8 @@ Split for the 214 labels: CLOSED 108 (DP 85, SV 7, NFC-historical 6, IE 4, NTQ 3
 10. **24.OPEN1**: choosing a definition of agreement for infinitely many parties would change JC's definition for infinite ι.
 
 ## Apparent mis-recordings in SYNTHESIS §8
+
+*[110] Historical: the items below were found while 109 was in progress. Those concerning 81.OPEN1, CORE §6's scope text, SYNTHESIS's update and this file's existence were repaired in 109; the rest are marked [109] in SYNTHESIS §8.*
 
 - §8.4 lists "10.OPEN1–4" as open E items. 10.OPEN1 was closed by 17.THM1. 10.OPEN2 is philosophical (X/UPC). 10.OPEN4 is partly answered (48).
 - §8.4 groups 70.OPEN3 ("70.OPEN1–3") as E. It is a user definitional decision (X/UPC).

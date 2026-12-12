@@ -60,7 +60,7 @@ the bond lapses under one lapse rule and not the other.
 **Which validity conditions come from existing structure (106.THM5).**
 - **Capacity as power** duplicates the self-binding rule E exactly: reading it that way changes
   nothing. **Capacity as ability** (Ade can actually bring about repayment) is a real further
-  condition, but it needs a small new structure (options and their results). *[REV 109.REV4: not so. Ability is B's choice structure in another form: a real cell of the promiser's partition guaranteeing the content, given the map from histories to outcomes (`canSee_abilityOf`, `ability_representable_iff`, 109). Capacity as ability is derived from B.]*
+  condition, but it needs a small new structure (options and their results). *[REV 109.REV4: not so. Ability is B's choice structure in another form: a real cell of the promiser's partition guaranteeing the content, given the map from histories to outcomes (`canSee_abilityOf`, `ability_representable_iff`, 109). Capacity as ability is derived from B.]* *[REV 110.REV1: overstated: it is expressible in B **given** an outcome map from histories to contents and a B moment for the act, neither in CORE; IE (the map) + DP over it.]*
 - **Freedom from coercion** is not fixed by the five freedoms of 34. The gunman's victim has every
   freedom; he could refuse. Coercion needs two further data *[REV 109.REV3: three Boolean data in `CoGround`: `refuseOk0`, `refuseOk1`, `byOther`; and "not fixed by the five freedoms" holds by construction, since `Coerced` does not read 34's data]*: what would have been acceptable
   without the other's intervention, and whether the change was caused by another. A needy borrower
@@ -188,12 +188,12 @@ With capacity read as ability:
 
 **106.CEX6 (`coerced_with_all_freedoms`) [model]** *[REV 109.REV3: [by construction]; the all-true freedom model is a toy, not a model of the gunman case]*. ✓L A coerced promise with all five freedoms of 34.
 
-**106.THM5d (`undK_cell`, `undK_introspect`) [general].** ✓L Understanding derived from knowledge is
+**106.THM5d (`undK_cell`, `undK_introspect`) [general].** ✓L Understanding derived from knowledge *[REV 110.REV4: read "understanding read as knowledge"]* is
 constant on the promiser's cells. The promiser always knows whether it understands. This is an
 artefact of the partition (S5) model; a non-introspective model would lose it.
 
 **106.THM5e (`undK_read`, `und_derived`) [model; matching by construction]** *[REV 109.REV2: a definable reading, not a derivation]*. ✓L In the loan example
-(currency unknown unless the document was read), the derived understanding sits in the `und` field.
+(currency unknown unless the document was read), the derived understanding *[REV 110.REV4: the reading]* sits in the `und` field.
 It is non-trivial, and the bond follows it in every mode.
 
 **106.THM5f (`und_private`) [model].** ✓L Two states the promisee cannot tell apart share the act,
@@ -260,8 +260,8 @@ private.
 | `BoundAssess` | supported model variation (named, not adopted) |
 | THM4: intention vs resolve sincerity, lapse forms | supported model variation (conservative extension of 101's modes) |
 | THM5a: capacity as power duplicates E | derived mathematical property: under the power reading, `cap` is redundant with E; so if `cap` is to do work it must be read otherwise (e.g. ability, THM5b). Nothing in the foundation is false. *[Adjusted on review: the draft said "necessary foundational correction (minor)".]* |
-| THM5b: capacity as ability | independent extension (new minimal structure); which reading is right is an unresolved philosophical choice *[REV 109.REV4: capacity as ability is DP from B (109.THM1); which reading of capacity is right remains UPC]* |
-| THM5c / CEX6: coercion not from 34's freedoms | derived mathematical property (independence); the baseline-and-attribution derivation is an independent extension *[REV 109.REV3/REV4: the independence from 34 is by construction (free field). Against B and W, coercion is DP given a baseline; the baseline is free (`baseline_free`): adding it is IE, choosing it UPC (109.THM2)]* |
+| THM5b: capacity as ability | independent extension (new minimal structure); which reading is right is an unresolved philosophical choice *[REV 109.REV4: capacity as ability is DP from B (109.THM1); which reading of capacity is right remains UPC]* *[REV 110.REV1: IE (outcome map) + DP over it]* |
+| THM5c / CEX6: coercion not from 34's freedoms | derived mathematical property (independence); the baseline-and-attribution derivation is an independent extension *[REV 109.REV3/REV4: the independence from 34 is by construction (free field). Against B and W, coercion is DP given a baseline; the baseline is free (`baseline_free`): adding it is IE, choosing it UPC (109.THM2)]* *[REV 110.REV2: overstated: 106's coercion data are definable over B given an outcome map, an acceptable set (a reading of W, not formalised), a refusal cell and a baseline; attribution is then redundant. IE (those data) + DP over them.]* |
 | THM5d–f: understanding from knowledge | derived mathematical property; whether to adopt the subjective reading is an unresolved philosophical choice *[REV 109.REV2: the reading itself is by construction; its consequences are DP; its adoption UPC]* |
 | THM5g–h, ARG1: genuineness | unresolved philosophical choice; stays free data |
 

@@ -40,11 +40,12 @@ foundational correction. See 109.]*
 **Examples of each kind from these stages.**
 - *Derived:* "a high total does not mean everyone is keen" (104); "the grain-respecting reading never
   manufactures a verdict, it can only refuse one" (105); "understanding a promise is knowing what it
-  commits you to" (106); "leaving never ends agreement among those who stay" (107).
+  commits you to" (106) *[REV 110.REV4: not derived; a reading set by construction (109.REV2)]*; "leaving never ends agreement among those who stay" (107).
 - *Supported variation:* the three meanings of "strong agreement"; the three readings of a fine will
   at a coarse grain; the three binding modes; the two kinds of sincerity; the heir rules at a split.
 - *Independent extension:* agreement about a common scale; legitimacy of a grain relative to a
   purpose; capacity read as ability; coercion with a baseline; splitting and merging.
+  *[REV 110.REV1–2: capacity as ability and coercion are expressible in B's choice structure given further data (an outcome map; for coercion also an acceptable set and a baseline); they stay IE, with DP over those data (110).]*
 - *Unresolved choice:* which "strong" a speaker means; what purpose an agreement serves; whether
   insincere promises bind (the user prefers yes; the mathematics does not decide); what makes a club
   the same club.
@@ -68,7 +69,7 @@ among its branches are DP. Each row below gives every class that applies, with t
 |---|---|---|---|
 | 95.Q1 binary or graded will | both kept; neither is the nature of will | SV | 95.DEF1; `jc_iff_agreeDeg_top` (binary = Bool-graded) |
 | 99.Q1 meaning of "strong agreement" | three named properties S1, S2, S3 | SV | 104.DEF1 |
-| — relations among S1–S3 | S1 ⇔ S2 under calibration; S2 ⇒ S3 only for c ≥ 0; S3 ⇏ S2 | DP | 104.THM4, THM8, CEX1–2 |
+| — relations among S1–S3 | S1 ⇔ S2 under calibration; S2 ⇒ S3 only for c ≥ 0 *[REV 110.REV10: guaranteed for c ≥ 0; fails for every c < 0 with ≥ 2 parties (109.REV11)]*; S3 ⇏ S2 | DP | 104.THM4, THM8, CEX1–2 |
 | — which "strong" a given use means | not decided by mathematics | UPC | 104 classification |
 | 99.Q2 degrees beyond ranking | optional cardinal structure; S1 with anchors is ordinal; S2, S3 are not | SV + DP | 104.THM2, CEX3; 99.THM5 (act law sees only the ordering) *[REV 109.REV10: read 99.THM4, `guidesG_rescale`]* |
 | 99.Q3 where a common scale comes from | supplied, established, or agreed; no universal prior agreement | SV + DP | 104.THM5, THM9, `external_without_agreement` |
@@ -98,7 +99,7 @@ among its branches are DP. Each row below gives every class that applies, with t
 | — absence vs leaving | not fixed by the record so far | UPC (needs an act or a status datum; IE if added) | 107.CEX2 *[REV 109.REV13: IE: it is missing data, not a philosophical choice]* |
 | — ceasing to exist | bonds orphaned without a succession rule | DP | 107.THM3 |
 | — splitting | succession relation plus heir rule (duplicate, designate, extinguish) | IE + SV | 107.THM5–6, CEX5 |
-| — merging | succession, no rule choice; conflicts become incoherence | IE + DP | 107.THM6a, CEX6 |
+| — merging | succession, no rule choice *[REV 110.REV3: among total rules only]*; conflicts become incoherence | IE + DP | 107.THM6a, CEX6 |
 | — collective identity | continuity criteria non-unique | UPC | 107.THM9, CEX7–8 |
 | — role change | bonds follow the person, role authority the role | DP [by construction] | 107.THM10, CEX9 *[REV 109.REV1: role assignment is a datum: IE, with the results DP by construction over it]* |
 
@@ -134,7 +135,7 @@ The user's boundary was to reopen foundational research only where a substantive
 demonstrated. Stages 104–107 demonstrated none:
 - 104 and 105 work entirely inside F and W, over existing definitions (`rescale`, `cut`, `push`,
   `inner`, `Saturated`).
-- 106 works inside C. Of the four validity fields, one derives (understanding), one is redundant in
+- 106 works inside C. Of the four validity fields, one derives (understanding) *[REV 110.REV4: is a reading set by construction, 109.REV2]*, one is redundant in
   one reading and an extension in another (capacity), and two stay free (coercion, genuineness). The
   validity record's place in the primitive list changes in kind of evidence, not in count.
 - 107 adds a presence record. It is a datum of the same kind as the wills, and the root applies to it
@@ -166,7 +167,7 @@ presence record, for variable-population targets only), and its scope statement 
 ## Standing check
 
 - (a) Free vs derived: the presence record is free data (107.OPEN6 asks whether it can be derived).
-  The heir rule and the purpose are free data. Understanding is derived; genuineness is free.
+  The heir rule and the purpose are free data. Understanding is derived *[REV 110.REV4: read: understanding is a reading set by construction]*; genuineness is free.
 - (b) Hypotheses: surjectivity of the grain (105.THM1–3), c ≥ 0 (104.THM8), clean start (107.THM4),
   `m ≠ .cont` where 101's results are reused (106.THM1, 107.THM3). *[REV 109.REV13: 106.THM1 (`coreLaws_hold`) holds for every mode, with no such hypothesis.]*
 - (c) No Greek or Hebrew is used.
