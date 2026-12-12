@@ -39,7 +39,7 @@ Holy Spirit. The mathematics must stand on its own:
 
 ## Status
 
-The research log has reached stage 103 (provisional release 0.1.0; see [RELEASE.md](RELEASE.md)). For an overview, start with the [synthesis](notes/SYNTHESIS.md)
+The research log has reached stage 107 (provisional release 0.1.0 at stage 103, see [RELEASE.md](RELEASE.md); stages 104–107 are bounded investigations after the user's decisions on that release). For an overview, start with the [synthesis](notes/SYNTHESIS.md)
 and the [candidate core](notes/CORE.md) (stage 102, revised after an adversarial audit). The older
 [synthesis of stages 00–56](notes/57-synthesis.md) is kept as part of the log.
 - Stage 08 audited the foundations.

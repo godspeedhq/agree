@@ -377,6 +377,45 @@ is divided, and how a finer will is read at that grain: *outer* (acceptable if s
 or *inner* (if every refinement is). Coarsening under the outer reading can turn conflict into
 agreement.
 
+**Strong agreement S1 / S2 / S3** [104] — Three different things, never interchangeable. *S1*: each
+party is above its own reference point (a level or an outcome on its own scale); needs no
+comparison between people. *S2*: the least keen party is above a threshold on a common scale; needs
+common levels. *S3*: the total is above a threshold; needs a common unit. A high total does not mean
+everyone is keen. Example: ratings of 10 and 0 average 5, yet one person is not keen at all.
+
+**Alignment** [104] — The maps that put each person's degrees on one common scale. It is data: it may
+be supplied from outside, established independently (a calibrating case), or itself agreed (a second
+agreement, about alignments).
+
+**Lenient / strict / grain-respecting reading** [105] — Three ways of reading a fine will at a coarser
+grain. *Lenient*: a coarse outcome is acceptable if some fine outcome in it is (the outer reading).
+*Strict*: if every fine outcome in it is (the inner reading). *Grain-respecting*: defined only when
+the will draws no distinction finer than the grain, and then all three agree; otherwise it answers
+"incomparable" rather than manufacture a verdict.
+
+**Adequate grain (for a purpose)** [105] — A grain that merges no distinction the stated purpose
+requires. Coarsening is not illegitimate as such; it is inadequate only if it merges what the
+purpose needs.
+
+**Understanding, genuineness, sincerity** [106] — Three different conditions on a promise.
+*Understanding*: the promiser knows what the promise commits them to. *Genuineness*: the act really
+is a promise (not a joke or a quotation). *Sincerity*: the promiser intends to keep it. A borrower
+can promise genuinely, understanding the terms, and not intend to repay. Under the preferred model
+(ext) that promise still binds.
+
+**Present intention vs resolve** [106] — Sincerity of the second-order will (intending now to keep
+the promise) vs of the third-order will (willing to keep that intention). They can come apart both ways.
+
+**Presence record; joining; leaving; absence** [107] — Who is present at each time, over a fixed
+universe of possible parties. Agreement at a time concerns present parties only. Joining can end
+agreement and leaving can create it, with no one changing their will. Absence and leaving look the
+same in the record up to that time.
+
+**Succession relation; heir rule** [107] — Which later holders continue which earlier ones. When one
+splits into two, a rule must say what happens to its obligations: duplicate, designate one heir, or
+extinguish. Breach after a split is relative to that rule. A merger needs no rule but can make one
+holder's duties jointly impossible.
+
 **Common scale; common unit** [99] — Lining up different people's degrees of will. It is needed only
 to compare degrees *between* people. Agreement on what is acceptable, on the ranking or on the
 favourite needs none.

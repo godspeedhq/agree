@@ -138,6 +138,7 @@ The persistence half is what remains, and it is primitive only for attribution.
 
 **81.OPEN1.** Fission and fusion: re-identification by relations rather than bijections. What
 replaces "breach" when one earlier holder has two successors?
+*[REV 107.REV1: investigated in 107. Joining and leaving need only a presence record (derived); splitting and merging need a succession relation and, at splits only, an heir rule (independent extension; the bijective case recovers this note). After a split, breach is relative to the heir rule (107.THM6b).]*
 
 *[REV 94.REV2: THM1's "idle for agreement" holds for the whole group in a fixed population only;
 for subgroups it fails (`Challenge.pair_endures_not_persistence_free`).]*

@@ -133,6 +133,7 @@ models].** ✓L Exact characterisation of the possible (intention, bond) histori
   persist?
 - **101.Q4.** Should the validity record be investigated for derivation from freedom (21, 34) and
   knowledge (27, 33), or kept as free data?
+*[REV 106.REV1: Q1–Q4 decided after 103. Q1: ext preferred, sinc and cont kept, preference not a mathematical necessity (106.THM1). Q2: understanding, genuineness and sincerity distinguished; actual validity separated from knowledge and assessment (106.THM2–3). Q3: present intention vs resolve kept apart (106.THM4). Q4: understanding derives from knowledge; capacity derives only as ability (as power it is idle); coercion and genuineness stay independent (106.THM5).]*
 
 *Standing check.*
 - **By definition or construction:** `intends_iff`, `claim_iff_bound`, `undertakes_binds`,

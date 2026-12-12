@@ -62,3 +62,7 @@ import Agree.AgreementLayers
 import Agree.Scales
 import Agree.OutcomeSpace
 import Agree.AttitudeBond
+import Agree.StrongAgreement
+import Agree.Readings
+import Agree.ValidityConditions
+import Agree.Membership

@@ -152,6 +152,10 @@ the adversarial audit ([consolidation/audit-102.md](consolidation/audit-102.md))
 - [101 — Commitment as attitude and as bond](101-attitude-and-bond.md) (report in [consolidation/attitude-bond.md](consolidation/attitude-bond.md))
 - [102 — Synthesis and candidate core (draft)](102-synthesis-and-core-draft.md): [SYNTHESIS.md](SYNTHESIS.md), [CORE.md](CORE.md)
 - [103 — Adversarial audit of the synthesis; repairs; provisional release 0.1.0](103-audit-repairs-and-release.md) (audit in [consolidation/audit-102.md](consolidation/audit-102.md); [RELEASE.md](../RELEASE.md))
+- [104 — Three strong agreements, ordinal and cardinal, and the source of a common scale](104-strong-agreement-and-scales.md)
+- [105 — Three readings, relative incomparability, and grain relative to purpose](105-readings-and-purpose.md)
+- [106 — Validity, sincerity and the preferred model of promising](106-validity-and-sincerity.md)
+- [107 — Changing parties: joining, leaving, absence, ending, splitting, merging, role change](107-changing-parties.md)
 - [Dependency map](DEPENDENCIES.md) — primitives, assumptions, derived notions, results, imports, machine-checked, conjectures, open questions
 
 **From stage 09:** agreement is defined jointly and anonymously for n parties by default. Following
